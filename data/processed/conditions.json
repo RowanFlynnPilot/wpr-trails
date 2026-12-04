@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T15:28:46.394596+00:00",
+  "fetched_at": "2026-12-04T08:49:13.292539+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -18,34 +18,23 @@
   "forecast": {
     "periods": [
       {
-        "name": "Today",
-        "start_time": "2026-12-03T09:00:00-06:00",
-        "end_time": "2026-12-03T18:00:00-06:00",
-        "is_daytime": true,
-        "temp_f": 50,
-        "wind_mph_low": 2.0,
-        "wind_mph_high": 6.0,
-        "precip_chance": 0,
-        "short_forecast": "Patchy Fog then Mostly Cloudy"
-      },
-      {
-        "name": "Tonight",
-        "start_time": "2026-12-03T18:00:00-06:00",
+        "name": "Overnight",
+        "start_time": "2026-12-04T01:00:00-06:00",
         "end_time": "2026-12-04T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 36,
-        "wind_mph_low": 7.0,
+        "temp_f": 38,
+        "wind_mph_low": 14.0,
         "wind_mph_high": 14.0,
-        "precip_chance": 57,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "precip_chance": 39,
+        "short_forecast": "Chance Light Rain"
       },
       {
         "name": "Friday",
         "start_time": "2026-12-04T06:00:00-06:00",
         "end_time": "2026-12-04T18:00:00-06:00",
         "is_daytime": true,
-        "temp_f": 47,
-        "wind_mph_low": 3.0,
+        "temp_f": 46,
+        "wind_mph_low": 5.0,
         "wind_mph_high": 14.0,
         "precip_chance": 100,
         "short_forecast": "Light Rain"
@@ -55,10 +44,21 @@
         "start_time": "2026-12-04T18:00:00-06:00",
         "end_time": "2026-12-05T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 38,
+        "temp_f": 36,
         "wind_mph_low": 6.0,
         "wind_mph_high": 6.0,
-        "precip_chance": 14,
+        "precip_chance": 38,
+        "short_forecast": "Chance Light Rain then Mostly Cloudy"
+      },
+      {
+        "name": "Saturday",
+        "start_time": "2026-12-05T06:00:00-06:00",
+        "end_time": "2026-12-05T18:00:00-06:00",
+        "is_daytime": true,
+        "temp_f": 43,
+        "wind_mph_low": 5.0,
+        "wind_mph_high": 9.0,
+        "precip_chance": 4,
         "short_forecast": "Mostly Cloudy"
       }
     ]
@@ -66,10 +66,10 @@
   "scoring_context": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
-    "forecast_temp_f": 50,
-    "forecast_wind_mph": 6.0,
-    "forecast_precip_chance": 0,
-    "daylight_remaining_minutes": 412,
+    "forecast_temp_f": 46,
+    "forecast_wind_mph": 14.0,
+    "forecast_precip_chance": 100,
+    "daylight_remaining_minutes": 811,
     "active_closure_ids": []
   }
 }
