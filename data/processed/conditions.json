@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T17:36:57.474219+00:00",
+  "fetched_at": "2026-12-05T00:27:06.571820+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -18,22 +18,11 @@
   "forecast": {
     "periods": [
       {
-        "name": "Today",
-        "start_time": "2026-12-04T11:00:00-06:00",
-        "end_time": "2026-12-04T18:00:00-06:00",
-        "is_daytime": true,
-        "temp_f": 46,
-        "wind_mph_low": 2.0,
-        "wind_mph_high": 9.0,
-        "precip_chance": 86,
-        "short_forecast": "Light Rain"
-      },
-      {
         "name": "Tonight",
         "start_time": "2026-12-04T18:00:00-06:00",
         "end_time": "2026-12-05T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 36,
+        "temp_f": 38,
         "wind_mph_low": 3.0,
         "wind_mph_high": 7.0,
         "precip_chance": 25,
@@ -44,21 +33,32 @@
         "start_time": "2026-12-05T06:00:00-06:00",
         "end_time": "2026-12-05T18:00:00-06:00",
         "is_daytime": true,
-        "temp_f": 43,
+        "temp_f": 44,
         "wind_mph_low": 6.0,
         "wind_mph_high": 9.0,
         "precip_chance": 14,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Slight Chance Drizzle then Mostly Cloudy"
       },
       {
         "name": "Saturday Night",
         "start_time": "2026-12-05T18:00:00-06:00",
         "end_time": "2026-12-06T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 36,
-        "wind_mph_low": 2.0,
+        "temp_f": 37,
+        "wind_mph_low": 1.0,
         "wind_mph_high": 7.0,
-        "precip_chance": 37,
+        "precip_chance": 21,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      {
+        "name": "Sunday",
+        "start_time": "2026-12-06T06:00:00-06:00",
+        "end_time": "2026-12-06T18:00:00-06:00",
+        "is_daytime": true,
+        "temp_f": 44,
+        "wind_mph_low": 1.0,
+        "wind_mph_high": 17.0,
+        "precip_chance": 49,
         "short_forecast": "Chance Light Rain"
       }
     ]
@@ -66,10 +66,10 @@
   "scoring_context": {
     "recent_precip_in_24h": 0.04,
     "recent_precip_in_72h": 0.04,
-    "forecast_temp_f": 46,
+    "forecast_temp_f": 44,
     "forecast_wind_mph": 9.0,
-    "forecast_precip_chance": 86,
-    "daylight_remaining_minutes": 283,
+    "forecast_precip_chance": 14,
+    "daylight_remaining_minutes": 1313,
     "active_closure_ids": []
   }
 }
