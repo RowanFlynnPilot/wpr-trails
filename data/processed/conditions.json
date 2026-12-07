@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T22:17:04.429818+00:00",
+  "fetched_at": "2026-12-07T03:56:09.659566+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -18,24 +18,13 @@
   "forecast": {
     "periods": [
       {
-        "name": "This Afternoon",
-        "start_time": "2026-12-06T16:00:00-06:00",
-        "end_time": "2026-12-06T18:00:00-06:00",
-        "is_daytime": true,
-        "temp_f": 41,
-        "wind_mph_low": 17.0,
-        "wind_mph_high": 17.0,
-        "precip_chance": 23,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      {
         "name": "Tonight",
-        "start_time": "2026-12-06T18:00:00-06:00",
+        "start_time": "2026-12-06T21:00:00-06:00",
         "end_time": "2026-12-07T06:00:00-06:00",
         "is_daytime": false,
         "temp_f": 26,
-        "wind_mph_low": 15.0,
-        "wind_mph_high": 18.0,
+        "wind_mph_low": 17.0,
+        "wind_mph_high": 17.0,
         "precip_chance": 5,
         "short_forecast": "Mostly Cloudy"
       },
@@ -60,16 +49,27 @@
         "wind_mph_high": 6.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Clear"
+      },
+      {
+        "name": "Tuesday",
+        "start_time": "2026-12-08T06:00:00-06:00",
+        "end_time": "2026-12-08T18:00:00-06:00",
+        "is_daytime": true,
+        "temp_f": 40,
+        "wind_mph_low": 6.0,
+        "wind_mph_high": 9.0,
+        "precip_chance": 0,
+        "short_forecast": "Sunny"
       }
     ]
   },
   "scoring_context": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
-    "forecast_temp_f": 41,
-    "forecast_wind_mph": 17.0,
-    "forecast_precip_chance": 23,
-    "daylight_remaining_minutes": 2,
+    "forecast_temp_f": 37,
+    "forecast_wind_mph": 15.0,
+    "forecast_precip_chance": 0,
+    "daylight_remaining_minutes": 1103,
     "active_closure_ids": []
   }
 }
