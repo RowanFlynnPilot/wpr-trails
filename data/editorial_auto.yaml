@@ -9835,3 +9835,173 @@ osmway-wintergreen-loop-b:
     mud_susceptibility: 'SSURGO: 4 mukeys, 0 poorly-drained / 4 well-drained (top
       class: Excessively drained)'
     drainage: modal soil texture from SSURGO hydrologic group
+osmway-forest-trail-316-taylor:
+  family_friendly: true
+  dog_policy: leashed
+  bike_allowed: false
+  parking: none
+  accessibility: easy_terrain
+  scenery_tags:
+  - water
+  seasonality:
+  - wildflower
+  mud_susceptibility: moderate
+  exposure: sheltered
+  drainage: loamy
+  notes: null
+  last_field_check: null
+  validated: false
+  _provenance:
+    scenery_tags: 'OSM: {''water'': 1} features within 100m'
+    parking: 'OSM: 0 amenity=parking within 300m'
+    dog_policy: WI public-land default; trail has no managing authority (OSM-only),
+      assumed public per regional pattern
+    accessibility: "easy / 0.7mi / 36ft gain \u2014 gentle walking"
+    exposure: 100% of sample points in OSM forest polygons
+    family_friendly: difficulty=easy, length=0.7mi
+    seasonality: derived from activities + scenery_tags
+    bike_allowed: state-trail default; others conservative=false
+    mud_susceptibility: 'SSURGO: 4 mukeys, 1 poorly-drained / 1 well-drained (top
+      class: Moderately well drained)'
+    drainage: modal soil texture from SSURGO hydrologic group
+osmway-jeep-trail-forest:
+  family_friendly: true
+  dog_policy: leashed
+  bike_allowed: false
+  parking: none
+  accessibility: easy_terrain
+  scenery_tags: []
+  seasonality: []
+  mud_susceptibility: high
+  exposure: sheltered
+  drainage: loamy
+  notes: null
+  last_field_check: null
+  validated: false
+  _provenance:
+    scenery_tags: 'OSM: {} features within 100m'
+    parking: 'OSM: 0 amenity=parking within 300m'
+    dog_policy: WI public-land default; trail has no managing authority (OSM-only),
+      assumed public per regional pattern
+    accessibility: "easy / 0.9mi / 68ft gain \u2014 gentle walking"
+    exposure: 100% of sample points in OSM forest polygons
+    family_friendly: difficulty=easy, length=0.9mi
+    seasonality: derived from activities + scenery_tags
+    bike_allowed: state-trail default; others conservative=false
+    mud_susceptibility: 'SSURGO: 5 mukeys, 2 poorly-drained / 3 well-drained (top
+      class: Well drained)'
+    drainage: modal soil texture from SSURGO hydrologic group
+osmway-snowmobile-trail-forest:
+  family_friendly: true
+  dog_policy: leashed
+  bike_allowed: false
+  parking: none
+  accessibility: varied
+  scenery_tags:
+  - water
+  seasonality:
+  - wildflower
+  mud_susceptibility: high
+  exposure: sheltered
+  drainage: loamy
+  notes: null
+  last_field_check: null
+  validated: false
+  _provenance:
+    scenery_tags: 'OSM: {''water'': 1} features within 100m'
+    parking: 'OSM: 0 amenity=parking within 300m'
+    dog_policy: WI public-land default; trail has no managing authority (OSM-only),
+      assumed public per regional pattern
+    accessibility: diff=easy / 1.3mi / 162ft gain
+    exposure: 100% of sample points in OSM forest polygons
+    family_friendly: difficulty=easy, length=1.3mi
+    seasonality: derived from activities + scenery_tags
+    bike_allowed: state-trail default; others conservative=false
+    mud_susceptibility: 'SSURGO: 5 mukeys, 2 poorly-drained / 1 well-drained (top
+      class: Moderately well drained)'
+    drainage: modal soil texture from SSURGO hydrologic group
+osmway-snowmobile-trail-langlade:
+  family_friendly: false
+  dog_policy: leashed
+  bike_allowed: false
+  parking: none
+  accessibility: varied
+  scenery_tags:
+  - water
+  seasonality:
+  - wildflower
+  mud_susceptibility: moderate
+  exposure: sheltered
+  drainage: loamy
+  notes: null
+  last_field_check: null
+  validated: false
+  _provenance:
+    scenery_tags: 'OSM: {''water'': 2} features within 100m'
+    parking: 'OSM: 0 amenity=parking within 300m'
+    dog_policy: WI public-land default; trail has no managing authority (OSM-only),
+      assumed public per regional pattern
+    accessibility: diff=moderate / 2.2mi / 321ft gain
+    exposure: 100% of sample points in OSM forest polygons
+    family_friendly: difficulty=moderate, length=2.2mi
+    seasonality: derived from activities + scenery_tags
+    bike_allowed: state-trail default; others conservative=false
+    mud_susceptibility: 'SSURGO: 7 mukeys, 2 poorly-drained / 4 well-drained (top
+      class: Well drained)'
+    drainage: modal soil texture from SSURGO hydrologic group
+osmway-snowmobile-trail-marathon:
+  family_friendly: true
+  dog_policy: leashed
+  bike_allowed: false
+  parking: roadside
+  accessibility: easy_terrain
+  scenery_tags: []
+  seasonality: []
+  mud_susceptibility: high
+  exposure: sheltered
+  drainage: sandy
+  notes: null
+  last_field_check: null
+  validated: false
+  _provenance:
+    scenery_tags: 'OSM: {} features within 100m'
+    parking: 'OSM: 1 amenity=parking within 300m'
+    dog_policy: WI public-land default; trail has no managing authority (OSM-only),
+      assumed public per regional pattern
+    accessibility: "easy / 1.5mi / 50ft gain \u2014 gentle walking"
+    exposure: default for central WI; OSM forest data sparse (0%)
+    family_friendly: difficulty=easy, length=1.5mi
+    seasonality: derived from activities + scenery_tags
+    bike_allowed: state-trail default; others conservative=false
+    mud_susceptibility: 'SSURGO: 3 mukeys, 1 poorly-drained / 2 well-drained (top
+      class: Well drained)'
+    drainage: modal soil texture from SSURGO hydrologic group
+osmway-snowmobile-trail-shawano:
+  family_friendly: true
+  dog_policy: leashed
+  bike_allowed: false
+  parking: none
+  accessibility: varied
+  scenery_tags:
+  - water
+  seasonality:
+  - wildflower
+  mud_susceptibility: high
+  exposure: sheltered
+  drainage: sandy
+  notes: null
+  last_field_check: null
+  validated: false
+  _provenance:
+    scenery_tags: 'OSM: {''water'': 3} features within 100m'
+    parking: 'OSM: 0 amenity=parking within 300m'
+    dog_policy: WI public-land default; trail has no managing authority (OSM-only),
+      assumed public per regional pattern
+    accessibility: diff=easy / 1.9mi / 7ft gain
+    exposure: default for central WI; OSM forest data sparse (0%)
+    family_friendly: difficulty=easy, length=1.9mi
+    seasonality: derived from activities + scenery_tags
+    bike_allowed: state-trail default; others conservative=false
+    mud_susceptibility: 'SSURGO: 6 mukeys, 2 poorly-drained / 4 well-drained (top
+      class: Well drained)'
+    drainage: modal soil texture from SSURGO hydrologic group

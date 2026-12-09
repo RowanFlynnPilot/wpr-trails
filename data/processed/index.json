@@ -740,7 +740,7 @@
       "taylor"
     ],
     "length_m": 10299.8,
-    "elevation_gain_m": 103.4,
+    "elevation_gain_m": 100.6,
     "elevation_max_m": 521.9,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -943,7 +943,7 @@
       "lincoln"
     ],
     "length_m": 13518.5,
-    "elevation_gain_m": 248.2,
+    "elevation_gain_m": 215.9,
     "elevation_max_m": 488.2,
     "difficulty_estimated": "difficult",
     "centroid": [
@@ -1043,7 +1043,7 @@
       "marathon"
     ],
     "length_m": 12463.8,
-    "elevation_gain_m": 115.2,
+    "elevation_gain_m": 78.5,
     "elevation_max_m": 367.2,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -1143,7 +1143,7 @@
       "marathon"
     ],
     "length_m": 1168.0,
-    "elevation_gain_m": 8.8,
+    "elevation_gain_m": 8.2,
     "elevation_max_m": 367.3,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -1207,7 +1207,7 @@
       "marathon"
     ],
     "length_m": 2068.7,
-    "elevation_gain_m": 125.8,
+    "elevation_gain_m": 59.4,
     "elevation_max_m": 528.8,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -1591,7 +1591,7 @@
     "length_m": 61958.0,
     "elevation_gain_m": 531.0,
     "elevation_max_m": 414.3,
-    "difficulty_estimated": "strenuous",
+    "difficulty_estimated": "difficult",
     "centroid": [
       -90.93776314228876,
       45.07904260144353
@@ -1876,7 +1876,7 @@
       "forest"
     ],
     "length_m": 5479.2,
-    "elevation_gain_m": 41.2,
+    "elevation_gain_m": 37.3,
     "elevation_max_m": 525.2,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -1977,7 +1977,7 @@
     "length_m": 28120.8,
     "elevation_gain_m": 21.5,
     "elevation_max_m": 391.5,
-    "difficulty_estimated": "difficult",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -89.13412059474487,
       44.80390481890912
@@ -2074,7 +2074,7 @@
       "marathon"
     ],
     "length_m": 1310.0,
-    "elevation_gain_m": 38.5,
+    "elevation_gain_m": 23.6,
     "elevation_max_m": 546.6,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -2140,7 +2140,7 @@
       "oneida"
     ],
     "length_m": 2694.0,
-    "elevation_gain_m": 64.3,
+    "elevation_gain_m": 36.8,
     "elevation_max_m": 526.2,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -2201,7 +2201,7 @@
       "marathon"
     ],
     "length_m": 1052.7,
-    "elevation_gain_m": 4.3,
+    "elevation_gain_m": 3.9,
     "elevation_max_m": 356.9,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -2268,7 +2268,7 @@
       "marathon"
     ],
     "length_m": 2207.5,
-    "elevation_gain_m": 143.9,
+    "elevation_gain_m": 140.6,
     "elevation_max_m": 524.7,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -2299,7 +2299,7 @@
       "marathon"
     ],
     "length_m": 2152.9,
-    "elevation_gain_m": 25.3,
+    "elevation_gain_m": 22.0,
     "elevation_max_m": 360.6,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -2327,7 +2327,7 @@
       "marathon"
     ],
     "length_m": 7664.0,
-    "elevation_gain_m": 375.0,
+    "elevation_gain_m": 343.5,
     "elevation_max_m": 581.4,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -2393,7 +2393,7 @@
       "wood"
     ],
     "length_m": 5284.1,
-    "elevation_gain_m": 14.6,
+    "elevation_gain_m": 8.6,
     "elevation_max_m": 315.4,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -2427,7 +2427,7 @@
       "wood"
     ],
     "length_m": 2124.8,
-    "elevation_gain_m": 14.9,
+    "elevation_gain_m": 14.7,
     "elevation_max_m": 308.6,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -2493,7 +2493,7 @@
       "forest"
     ],
     "length_m": 1877.8,
-    "elevation_gain_m": 26.6,
+    "elevation_gain_m": 24.9,
     "elevation_max_m": 523.4,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -2559,7 +2559,7 @@
       "forest"
     ],
     "length_m": 1127.4,
-    "elevation_gain_m": 22.7,
+    "elevation_gain_m": 19.4,
     "elevation_max_m": 493.3,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -2865,41 +2865,6 @@
     }
   },
   {
-    "id": "osmway-canoe-portage",
-    "name": "Canoe Portage",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1048.8,
-    "elevation_gain_m": 6.5,
-    "elevation_max_m": 448.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.32693713650937,
-      45.317907780136395
-    ],
-    "drive_minutes_from_wausau": 106,
-    "trailhead_coords": [
-      -90.4480512,
-      45.9141499
-    ],
-    "editorial": {
-      "scenery_tags": [
-        "prairie",
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
     "id": "osmway-championship-trail",
     "name": "Championship Trail",
     "activities": [
@@ -3031,18 +2996,18 @@
     "counties": [
       "clark"
     ],
-    "length_m": 1766.1,
-    "elevation_gain_m": 121.2,
-    "elevation_max_m": 419.0,
+    "length_m": 1304.9,
+    "elevation_gain_m": 11.5,
+    "elevation_max_m": 365.5,
     "difficulty_estimated": "easy",
     "centroid": [
-      -90.07976115272463,
-      44.807933827691556
+      -90.7279788013421,
+      44.47293932569577
     ],
-    "drive_minutes_from_wausau": 38,
+    "drive_minutes_from_wausau": 99,
     "trailhead_coords": [
-      -88.0916266,
-      45.8366658
+      -90.72477,
+      44.471545
     ],
     "editorial": {
       "scenery_tags": [
@@ -3069,7 +3034,7 @@
       "lincoln"
     ],
     "length_m": 8125.3,
-    "elevation_gain_m": 175.1,
+    "elevation_gain_m": 174.5,
     "elevation_max_m": 484.2,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -3215,7 +3180,7 @@
       "lincoln"
     ],
     "length_m": 1026.3,
-    "elevation_gain_m": 14.2,
+    "elevation_gain_m": 2.8,
     "elevation_max_m": 470.8,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -3281,7 +3246,7 @@
       "wood"
     ],
     "length_m": 5288.4,
-    "elevation_gain_m": 42.4,
+    "elevation_gain_m": 42.1,
     "elevation_max_m": 310.9,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -3312,7 +3277,7 @@
       "marathon"
     ],
     "length_m": 2182.1,
-    "elevation_gain_m": 7.2,
+    "elevation_gain_m": 4.7,
     "elevation_max_m": 367.0,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -3347,7 +3312,7 @@
       "marathon"
     ],
     "length_m": 15157.1,
-    "elevation_gain_m": 99.8,
+    "elevation_gain_m": 63.8,
     "elevation_max_m": 411.5,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -3408,7 +3373,7 @@
       "portage"
     ],
     "length_m": 1998.9,
-    "elevation_gain_m": 4.6,
+    "elevation_gain_m": 2.2,
     "elevation_max_m": 343.3,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -3439,7 +3404,7 @@
     "length_m": 17522.5,
     "elevation_gain_m": 103.1,
     "elevation_max_m": 478.7,
-    "difficulty_estimated": "difficult",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -90.18510578294608,
       45.89944126252833
@@ -3560,9 +3525,9 @@
       "price"
     ],
     "length_m": 19929.7,
-    "elevation_gain_m": 108.6,
+    "elevation_gain_m": 107.8,
     "elevation_max_m": 484.9,
-    "difficulty_estimated": "difficult",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -90.2219113687743,
       45.86375428161965
@@ -3595,15 +3560,15 @@
     "counties": [
       "clark"
     ],
-    "length_m": 2032.3,
-    "elevation_gain_m": 156.0,
-    "elevation_max_m": 457.6,
+    "length_m": 1715.1,
+    "elevation_gain_m": 12.7,
+    "elevation_max_m": 315.1,
     "difficulty_estimated": "easy",
     "centroid": [
-      -90.32451974743974,
-      44.69966189186001
+      -90.75237703100005,
+      44.48313936555805
     ],
-    "drive_minutes_from_wausau": 60,
+    "drive_minutes_from_wausau": 100,
     "trailhead_coords": null,
     "editorial": {
       "scenery_tags": [
@@ -4060,7 +4025,7 @@
       "price"
     ],
     "length_m": 2977.2,
-    "elevation_gain_m": 19.3,
+    "elevation_gain_m": 16.1,
     "elevation_max_m": 466.1,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -5406,15 +5371,15 @@
     "counties": [
       "price"
     ],
-    "length_m": 2622.6,
-    "elevation_gain_m": 28.8,
+    "length_m": 1641.4,
+    "elevation_gain_m": 18.6,
     "elevation_max_m": 526.9,
     "difficulty_estimated": "easy",
     "centroid": [
-      -89.31364669176443,
-      45.67851339265166
+      -90.13356888876532,
+      45.76831070054005
     ],
-    "drive_minutes_from_wausau": 81,
+    "drive_minutes_from_wausau": 95,
     "trailhead_coords": null,
     "editorial": {
       "scenery_tags": [
@@ -5551,15 +5516,15 @@
     "counties": [
       "price"
     ],
-    "length_m": 6149.6,
-    "elevation_gain_m": 46.4,
+    "length_m": 5244.8,
+    "elevation_gain_m": 42.6,
     "elevation_max_m": 482.1,
     "difficulty_estimated": "moderate",
     "centroid": [
-      -89.97148695366442,
-      45.907243229429845
+      -90.27188585868365,
+      45.96436039109607
     ],
-    "drive_minutes_from_wausau": 105,
+    "drive_minutes_from_wausau": 119,
     "trailhead_coords": null,
     "editorial": {
       "scenery_tags": [
@@ -5583,15 +5548,15 @@
     "counties": [
       "price"
     ],
-    "length_m": 4448.3,
-    "elevation_gain_m": 37.8,
+    "length_m": 3529.2,
+    "elevation_gain_m": 21.4,
     "elevation_max_m": 484.2,
-    "difficulty_estimated": "moderate",
+    "difficulty_estimated": "easy",
     "centroid": [
-      -89.77211403771535,
-      45.804201913001585
+      -90.21154961020673,
+      45.864027547853574
     ],
-    "drive_minutes_from_wausau": 92,
+    "drive_minutes_from_wausau": 107,
     "trailhead_coords": null,
     "editorial": {
       "scenery_tags": [
@@ -5902,7 +5867,7 @@
       "taylor"
     ],
     "length_m": 4754.7,
-    "elevation_gain_m": 83.0,
+    "elevation_gain_m": 67.6,
     "elevation_max_m": 425.7,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -6422,7 +6387,7 @@
       "taylor"
     ],
     "length_m": 11515.1,
-    "elevation_gain_m": 165.8,
+    "elevation_gain_m": 165.2,
     "elevation_max_m": 452.5,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -6455,7 +6420,7 @@
       "taylor"
     ],
     "length_m": 19371.0,
-    "elevation_gain_m": 189.5,
+    "elevation_gain_m": 145.9,
     "elevation_max_m": 464.5,
     "difficulty_estimated": "difficult",
     "centroid": [
@@ -6566,6 +6531,36 @@
     }
   },
   {
+    "id": "osmway-forest-trail-316-taylor",
+    "name": "Forest Trail 316",
+    "activities": [
+      "hiking"
+    ],
+    "counties": [
+      "taylor"
+    ],
+    "length_m": 1200.2,
+    "elevation_gain_m": 11.0,
+    "elevation_max_m": 430.3,
+    "difficulty_estimated": "easy",
+    "centroid": [
+      -90.64836447299618,
+      45.17915303263113
+    ],
+    "drive_minutes_from_wausau": 81,
+    "trailhead_coords": null,
+    "editorial": {
+      "scenery_tags": [
+        "water"
+      ],
+      "dog_policy": "leashed",
+      "family_friendly": true,
+      "exposure": "sheltered",
+      "mud_susceptibility": "moderate",
+      "accessibility": "easy_terrain"
+    }
+  },
+  {
     "id": "osmway-forest-trail-316",
     "name": "Forest Trail 316",
     "activities": [
@@ -6574,15 +6569,15 @@
     "counties": [
       "taylor"
     ],
-    "length_m": 3944.4,
-    "elevation_gain_m": 24.7,
+    "length_m": 2744.2,
+    "elevation_gain_m": 5.0,
     "elevation_max_m": 434.6,
     "difficulty_estimated": "easy",
     "centroid": [
-      -90.52293244083103,
-      45.248119104773544
+      -90.46198181468908,
+      45.28163147961967
     ],
-    "drive_minutes_from_wausau": 75,
+    "drive_minutes_from_wausau": 72,
     "trailhead_coords": null,
     "editorial": {
       "scenery_tags": [
@@ -6753,7 +6748,7 @@
       "taylor"
     ],
     "length_m": 11044.4,
-    "elevation_gain_m": 141.6,
+    "elevation_gain_m": 133.7,
     "elevation_max_m": 469.2,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -6842,7 +6837,7 @@
       "langlade"
     ],
     "length_m": 5088.0,
-    "elevation_gain_m": 38.3,
+    "elevation_gain_m": 24.2,
     "elevation_max_m": 382.2,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -6994,7 +6989,7 @@
       "marathon"
     ],
     "length_m": 1168.0,
-    "elevation_gain_m": 8.8,
+    "elevation_gain_m": 8.2,
     "elevation_max_m": 367.3,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -7057,7 +7052,7 @@
       "clark"
     ],
     "length_m": 5963.5,
-    "elevation_gain_m": 129.2,
+    "elevation_gain_m": 114.4,
     "elevation_max_m": 370.9,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -7188,7 +7183,7 @@
       "portage"
     ],
     "length_m": 7398.7,
-    "elevation_gain_m": 57.9,
+    "elevation_gain_m": 16.3,
     "elevation_max_m": 341.7,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -7317,7 +7312,7 @@
       "forest"
     ],
     "length_m": 21726.0,
-    "elevation_gain_m": 340.2,
+    "elevation_gain_m": 334.4,
     "elevation_max_m": 538.4,
     "difficulty_estimated": "difficult",
     "centroid": [
@@ -7414,7 +7409,7 @@
       "marathon"
     ],
     "length_m": 2068.7,
-    "elevation_gain_m": 125.8,
+    "elevation_gain_m": 59.4,
     "elevation_max_m": 528.8,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -7538,6 +7533,34 @@
     }
   },
   {
+    "id": "osmway-jeep-trail-forest",
+    "name": "Jeep Trail",
+    "activities": [
+      "hiking"
+    ],
+    "counties": [
+      "forest"
+    ],
+    "length_m": 1432.0,
+    "elevation_gain_m": 20.6,
+    "elevation_max_m": 415.8,
+    "difficulty_estimated": "easy",
+    "centroid": [
+      -88.44782193728004,
+      45.49117514497325
+    ],
+    "drive_minutes_from_wausau": 107,
+    "trailhead_coords": null,
+    "editorial": {
+      "scenery_tags": [],
+      "dog_policy": "leashed",
+      "family_friendly": true,
+      "exposure": "sheltered",
+      "mud_susceptibility": "high",
+      "accessibility": "easy_terrain"
+    }
+  },
+  {
     "id": "osmway-jeep-trail",
     "name": "Jeep Trail",
     "activities": [
@@ -7546,15 +7569,15 @@
     "counties": [
       "forest"
     ],
-    "length_m": 3485.4,
-    "elevation_gain_m": 33.5,
+    "length_m": 1507.9,
+    "elevation_gain_m": 8.4,
     "elevation_max_m": 540.0,
     "difficulty_estimated": "easy",
     "centroid": [
-      -88.59990746285409,
-      45.51064090740758
+      -88.80067838708416,
+      45.560728788112435
     ],
-    "drive_minutes_from_wausau": 98,
+    "drive_minutes_from_wausau": 90,
     "trailhead_coords": null,
     "editorial": {
       "scenery_tags": [
@@ -7641,7 +7664,7 @@
       "langlade"
     ],
     "length_m": 2765.6,
-    "elevation_gain_m": 23.4,
+    "elevation_gain_m": 21.3,
     "elevation_max_m": 472.2,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -7830,7 +7853,7 @@
       "price"
     ],
     "length_m": 4958.6,
-    "elevation_gain_m": 75.5,
+    "elevation_gain_m": 43.2,
     "elevation_max_m": 477.3,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -7990,9 +8013,9 @@
       "wood"
     ],
     "length_m": 56504.4,
-    "elevation_gain_m": 369.5,
+    "elevation_gain_m": 228.3,
     "elevation_max_m": 389.0,
-    "difficulty_estimated": "strenuous",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -90.52523861358945,
       44.57114776629118
@@ -8665,7 +8688,7 @@
     "length_m": 41566.8,
     "elevation_gain_m": 207.4,
     "elevation_max_m": 486.9,
-    "difficulty_estimated": "difficult",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -90.31349315695,
       45.32870390248351
@@ -8695,7 +8718,7 @@
       "clark"
     ],
     "length_m": 1462.2,
-    "elevation_gain_m": 16.7,
+    "elevation_gain_m": 15.3,
     "elevation_max_m": 320.1,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -9070,7 +9093,7 @@
       "portage"
     ],
     "length_m": 6923.6,
-    "elevation_gain_m": 92.8,
+    "elevation_gain_m": 67.2,
     "elevation_max_m": 354.3,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -9231,7 +9254,7 @@
     "length_m": 103017.5,
     "elevation_gain_m": 561.8,
     "elevation_max_m": 497.1,
-    "difficulty_estimated": "strenuous",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -88.80972015064967,
       45.16229284481622
@@ -9317,7 +9340,37 @@
     }
   },
   {
-    "id": "osmway-snowmobile-trail",
+    "id": "osmway-snowmobile-trail-forest",
+    "name": "Snowmobile Trail",
+    "activities": [
+      "snowmobile"
+    ],
+    "counties": [
+      "forest"
+    ],
+    "length_m": 2016.5,
+    "elevation_gain_m": 49.3,
+    "elevation_max_m": 517.5,
+    "difficulty_estimated": "easy",
+    "centroid": [
+      -88.89813660632973,
+      45.4246133290179
+    ],
+    "drive_minutes_from_wausau": 75,
+    "trailhead_coords": null,
+    "editorial": {
+      "scenery_tags": [
+        "water"
+      ],
+      "dog_policy": "leashed",
+      "family_friendly": true,
+      "exposure": "sheltered",
+      "mud_susceptibility": "high",
+      "accessibility": "varied"
+    }
+  },
+  {
+    "id": "osmway-snowmobile-trail-langlade",
     "name": "snowmobile trail",
     "activities": [
       "snowmobile"
@@ -9325,19 +9378,111 @@
     "counties": [
       "langlade"
     ],
-    "length_m": 5085.9,
-    "elevation_gain_m": 103.6,
-    "elevation_max_m": 510.0,
+    "length_m": 3560.7,
+    "elevation_gain_m": 97.8,
+    "elevation_max_m": 453.8,
     "difficulty_estimated": "moderate",
     "centroid": [
-      -88.96984694657121,
-      45.49509755310249
+      -88.69308391898743,
+      45.257018270599936
     ],
-    "drive_minutes_from_wausau": 76,
+    "drive_minutes_from_wausau": 78,
+    "trailhead_coords": null,
+    "editorial": {
+      "scenery_tags": [
+        "water"
+      ],
+      "dog_policy": "leashed",
+      "family_friendly": false,
+      "exposure": "sheltered",
+      "mud_susceptibility": "moderate",
+      "accessibility": "varied"
+    }
+  },
+  {
+    "id": "osmway-snowmobile-trail-marathon",
+    "name": "Snowmobile Trail",
+    "activities": [
+      "biking",
+      "hiking",
+      "snowmobile"
+    ],
+    "counties": [
+      "marathon"
+    ],
+    "length_m": 2409.0,
+    "elevation_gain_m": 15.2,
+    "elevation_max_m": 417.6,
+    "difficulty_estimated": "easy",
+    "centroid": [
+      -89.39025104737836,
+      44.89024873607767
+    ],
+    "drive_minutes_from_wausau": 20,
     "trailhead_coords": [
-      -89.5331013,
-      45.9891274
+      -89.3980093,
+      44.8844859
     ],
+    "editorial": {
+      "scenery_tags": [],
+      "dog_policy": "leashed",
+      "family_friendly": true,
+      "exposure": "sheltered",
+      "mud_susceptibility": "high",
+      "accessibility": "easy_terrain"
+    }
+  },
+  {
+    "id": "osmway-snowmobile-trail-shawano",
+    "name": "Snowmobile Trail",
+    "activities": [
+      "hiking",
+      "snowmobile"
+    ],
+    "counties": [
+      "shawano"
+    ],
+    "length_m": 3018.4,
+    "elevation_gain_m": 2.1,
+    "elevation_max_m": 336.5,
+    "difficulty_estimated": "easy",
+    "centroid": [
+      -89.08675149734009,
+      44.758004837666
+    ],
+    "drive_minutes_from_wausau": 47,
+    "trailhead_coords": null,
+    "editorial": {
+      "scenery_tags": [
+        "water"
+      ],
+      "dog_policy": "leashed",
+      "family_friendly": true,
+      "exposure": "sheltered",
+      "mud_susceptibility": "high",
+      "accessibility": "varied"
+    }
+  },
+  {
+    "id": "osmway-snowmobile-trail",
+    "name": "Snowmobile Trail",
+    "activities": [
+      "hiking",
+      "snowmobile"
+    ],
+    "counties": [
+      "lincoln"
+    ],
+    "length_m": 11230.7,
+    "elevation_gain_m": 45.8,
+    "elevation_max_m": 469.2,
+    "difficulty_estimated": "moderate",
+    "centroid": [
+      -89.9255489217391,
+      45.44468002327931
+    ],
+    "drive_minutes_from_wausau": 57,
+    "trailhead_coords": null,
     "editorial": {
       "scenery_tags": [
         "prairie",
@@ -9455,7 +9600,7 @@
       "langlade"
     ],
     "length_m": 11643.5,
-    "elevation_gain_m": 172.1,
+    "elevation_gain_m": 170.1,
     "elevation_max_m": 398.7,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -9862,7 +10007,7 @@
       "forest"
     ],
     "length_m": 2256.4,
-    "elevation_gain_m": 13.5,
+    "elevation_gain_m": 12.6,
     "elevation_max_m": 521.0,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -9895,7 +10040,7 @@
       "portage"
     ],
     "length_m": 1274.1,
-    "elevation_gain_m": 19.1,
+    "elevation_gain_m": 15.8,
     "elevation_max_m": 329.3,
     "difficulty_estimated": "easy",
     "centroid": [
@@ -9983,40 +10128,6 @@
     }
   },
   {
-    "id": "osmway-wilderness-trail",
-    "name": "Wilderness Trail",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "portage"
-    ],
-    "length_m": 4856.4,
-    "elevation_gain_m": 7.7,
-    "elevation_max_m": 342.0,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -88.61026926584783,
-      44.37097830518405
-    ],
-    "drive_minutes_from_wausau": 101,
-    "trailhead_coords": [
-      -88.0868754,
-      44.6619543
-    ],
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
     "id": "osmway-wildwood-station-trail",
     "name": "Wildwood Station Trail",
     "activities": [
@@ -10058,7 +10169,7 @@
       "price"
     ],
     "length_m": 9270.2,
-    "elevation_gain_m": 71.9,
+    "elevation_gain_m": 54.8,
     "elevation_max_m": 481.9,
     "difficulty_estimated": "moderate",
     "centroid": [
@@ -10154,18 +10265,18 @@
     "counties": [
       "shawano"
     ],
-    "length_m": 36906.7,
-    "elevation_gain_m": 72.9,
+    "length_m": 26842.0,
+    "elevation_gain_m": 42.7,
     "elevation_max_m": 391.5,
-    "difficulty_estimated": "difficult",
+    "difficulty_estimated": "moderate",
     "centroid": [
-      -89.00585141015868,
-      44.67222246264397
+      -89.13089640229455,
+      44.801341863425414
     ],
-    "drive_minutes_from_wausau": 57,
+    "drive_minutes_from_wausau": 42,
     "trailhead_coords": [
-      -88.6328459,
-      44.3266125
+      -89.1648833,
+      44.8231017
     ],
     "editorial": {
       "scenery_tags": [
@@ -10187,22 +10298,18 @@
       "hiking"
     ],
     "counties": [
-      "clark",
-      "oneida"
+      "clark"
     ],
-    "length_m": 2193.4,
-    "elevation_gain_m": 220.6,
-    "elevation_max_m": 511.6,
-    "difficulty_estimated": "moderate",
+    "length_m": 1815.1,
+    "elevation_gain_m": 18.1,
+    "elevation_max_m": 323.1,
+    "difficulty_estimated": "easy",
     "centroid": [
-      -90.53987949498065,
-      44.656845885094995
+      -90.75225774367111,
+      44.483698041277464
     ],
-    "drive_minutes_from_wausau": 77,
-    "trailhead_coords": [
-      -89.3493538,
-      45.6287726
-    ],
+    "drive_minutes_from_wausau": 100,
+    "trailhead_coords": null,
     "editorial": {
       "scenery_tags": [
         "overlook",
@@ -10355,7 +10462,7 @@
       "oneida"
     ],
     "length_m": 35515.1,
-    "elevation_gain_m": 274.7,
+    "elevation_gain_m": 238.8,
     "elevation_max_m": 502.1,
     "difficulty_estimated": "difficult",
     "centroid": [
@@ -10393,9 +10500,9 @@
       "portage"
     ],
     "length_m": 32568.3,
-    "elevation_gain_m": 134.5,
+    "elevation_gain_m": 107.3,
     "elevation_max_m": 341.9,
-    "difficulty_estimated": "difficult",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -89.55929655828346,
       44.523368277821184
@@ -10437,7 +10544,7 @@
     "length_m": 129750.7,
     "elevation_gain_m": 456.7,
     "elevation_max_m": 412.5,
-    "difficulty_estimated": "strenuous",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -88.79127116764886,
       44.79654416628639
@@ -10477,7 +10584,7 @@
     "length_m": 143272.8,
     "elevation_gain_m": 775.3,
     "elevation_max_m": 493.2,
-    "difficulty_estimated": "strenuous",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -88.57163625387231,
       45.44400897451262
@@ -10514,7 +10621,7 @@
     "length_m": 46445.1,
     "elevation_gain_m": 149.0,
     "elevation_max_m": 363.4,
-    "difficulty_estimated": "difficult",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -89.2292488349309,
       44.45999269971331
@@ -10553,7 +10660,7 @@
     "length_m": 99053.2,
     "elevation_gain_m": 483.3,
     "elevation_max_m": 461.9,
-    "difficulty_estimated": "strenuous",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -91.02071913795437,
       45.823319162208925
@@ -10591,7 +10698,7 @@
     "length_m": 66836.7,
     "elevation_gain_m": 99.7,
     "elevation_max_m": 391.4,
-    "difficulty_estimated": "strenuous",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -88.87985047915151,
       44.49820006986071
@@ -10635,7 +10742,7 @@
     "length_m": 56445.2,
     "elevation_gain_m": 329.8,
     "elevation_max_m": 500.0,
-    "difficulty_estimated": "strenuous",
+    "difficulty_estimated": "moderate",
     "centroid": [
       -88.82383038438391,
       45.339329946633285
