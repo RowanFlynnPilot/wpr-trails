@@ -3,12 +3,16 @@ import { useTrailIndex } from "./hooks/useTrailIndex";
 import { useScores } from "./hooks/useScores";
 import { useTrail } from "./hooks/useTrail";
 import { useFavorites } from "./hooks/useFavorites";
+import { useLines } from "./hooks/useLines";
+import { bestBets } from "./lib/conditions";
+import { BestBetsList, BestBetsStrip } from "./components/BestBets";
 import FilterBar, { LENGTH_MAX_MI, type FilterState } from "./components/FilterBar";
 import MapView from "./components/MapView";
 import DetailPanel from "./components/DetailPanel";
 import WeatherBanner from "./components/WeatherBanner";
 import ChromeBar from "./components/ChromeBar";
 import SponsorStrip from "./components/SponsorStrip";
+import type { RankedTrail } from "./types/trail";
 
 const INITIAL_FILTERS: FilterState = {
   search: "",
@@ -29,7 +33,9 @@ export default function App() {
   const [filters, setFilters] = useState<FilterState>(INITIAL_FILTERS);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [hoverFraction, setHoverFraction] = useState<number | null>(null);
   const trailState = useTrail(selectedId);
+  const lines = useLines();
 
   const allTrails = indexState.status === "ready" ? indexState.trails : [];
 
@@ -52,7 +58,8 @@ export default function App() {
       if (filters.maxDriveMin !== null && t.drive_minutes_from_wausau > filters.maxDriveMin) {
         return false;
       }
-      if (t.length_m < loM || t.length_m > hiM) return false;
+      // The top stop of the length slider means "no upper limit": a few trails run past it.
+      if (t.length_m < loM || (hiMi < LENGTH_MAX_MI && t.length_m > hiM)) return false;
       if (filters.scenery.size > 0) {
         const tags = t.editorial.scenery_tags ?? [];
         if (!tags.some((s) => filters.scenery.has(s))) return false;
@@ -64,9 +71,20 @@ export default function App() {
   }, [allTrails, filters, favorites]);
 
   const rankedById = useMemo(() => {
-    if (scoresState.status !== "ready") return new Map();
+    if (scoresState.status !== "ready") return new Map<string, RankedTrail>();
     return new Map(scoresState.scores.ranked.map((r) => [r.trail_id, r]));
   }, [scoresState]);
+
+  const bets = useMemo(() => bestBets(filtered, rankedById, 5), [filtered, rankedById]);
+  const sunDown =
+    scoresState.status === "ready" &&
+    scoresState.scores.conditions_summary.daylight_remaining_minutes === 0;
+
+  const select = useCallback((id: string | null) => {
+    setSelectedId(id);
+    setHoverFraction(null);
+    setSidebarOpen(false);
+  }, []);
 
   const selectedTrail = trailState.status === "ready" ? trailState.trail : null;
   const computedAt =
@@ -75,9 +93,8 @@ export default function App() {
   const pickRandom = useCallback(() => {
     if (filtered.length === 0) return;
     const pick = filtered[Math.floor(Math.random() * filtered.length)];
-    setSelectedId(pick.id);
-    setSidebarOpen(false);
-  }, [filtered]);
+    select(pick.id);
+  }, [filtered, select]);
 
   return (
     <div className="flex h-full w-full flex-col">
@@ -94,6 +111,15 @@ export default function App() {
           onClose={() => setSidebarOpen(false)}
           onPickRandom={pickRandom}
           randomDisabled={filtered.length === 0}
+          lead={
+            <BestBetsList
+              bets={bets}
+              selectedId={selectedId}
+              onSelect={select}
+              sunDown={sunDown}
+              filtered={filtered.length < allTrails.length}
+            />
+          }
         />
         <main className="relative flex-1">
           {indexState.status === "loading" && (
@@ -110,11 +136,15 @@ export default function App() {
             <>
               <MapView
                 trails={filtered}
+                rankedById={rankedById}
+                lines={lines}
                 selectedId={selectedId}
                 selectedTrail={selectedTrail}
                 favorites={favorites}
-                onSelect={setSelectedId}
+                hoverFraction={hoverFraction}
+                onSelect={select}
               />
+              {!selectedId && <BestBetsStrip bets={bets} onSelect={select} sunDown={sunDown} />}
               {scoresState.status === "ready" && (
                 <WeatherBanner
                   conditions={scoresState.scores.conditions_summary}
@@ -127,7 +157,9 @@ export default function App() {
                   trailId={selectedId}
                   trailState={trailState}
                   ranked={rankedById.get(selectedId)}
-                  onClose={() => setSelectedId(null)}
+                  onClose={() => select(null)}
+                  onChartHover={setHoverFraction}
+                  sunDown={sunDown}
                   isFavorite={isFavorite(selectedId)}
                   onToggleFavorite={() => toggleFavorite(selectedId)}
                 />

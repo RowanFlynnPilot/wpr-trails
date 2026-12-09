@@ -1,4 +1,5 @@
 import type { ConditionsSummary } from "../types/trail";
+import { clockTime, sunsetAt } from "../lib/conditions";
 
 interface Props {
   conditions: ConditionsSummary;
@@ -10,9 +11,10 @@ export default function WeatherBanner({ conditions, alertCount, computedAt }: Pr
   const c = conditions;
   const precip = c.recent_precip_in_72h;
   const wet = precip !== null && precip >= 0.5;
+  const sunset = sunsetAt(new Date());
 
   return (
-    <div className="pointer-events-none absolute right-3 top-3 z-[400] flex max-w-[60vw] flex-wrap items-center gap-x-3 gap-y-1 rounded-md border border-gray-200 bg-white/95 px-3 py-2 text-xs shadow-sm backdrop-blur sm:left-4 sm:right-auto sm:top-4 sm:max-w-md sm:gap-x-4">
+    <div className="pointer-events-none absolute left-14 right-16 top-2.5 z-[400] flex flex-wrap items-center gap-x-3 gap-y-1 rounded-md border border-gray-200 bg-white/95 px-3 py-2 text-xs shadow-sm backdrop-blur sm:right-auto sm:max-w-md sm:gap-x-4">
       {c.forecast_temp_f !== null && (
         <Stat label="Temp" value={`${Math.round(c.forecast_temp_f)}°F`} />
       )}
@@ -29,6 +31,7 @@ export default function WeatherBanner({ conditions, alertCount, computedAt }: Pr
           tone={wet ? "warn" : "neutral"}
         />
       )}
+      {sunset && <Stat label="Sunset" value={clockTime(sunset)} />}
       {alertCount > 0 && (
         <Stat label="Alerts" value={String(alertCount)} tone="warn" />
       )}

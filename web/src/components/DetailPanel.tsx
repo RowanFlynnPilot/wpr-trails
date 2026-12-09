@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { RankedTrail, Trail } from "../types/trail";
+import { bandFor, whyLine } from "../lib/conditions";
+import ElevationChart from "./ElevationChart";
 
 type TrailState =
   | { status: "idle" }
@@ -14,6 +16,10 @@ interface Props {
   onClose: () => void;
   isFavorite: boolean;
   onToggleFavorite: () => void;
+  /** Fraction along the trail under the elevation chart's pointer. */
+  onChartHover: (fraction: number | null) => void;
+  /** True when the scorer had no daylight left to work with. */
+  sunDown: boolean;
 }
 
 const FACTOR_LABELS: Record<string, string> = {
@@ -32,6 +38,8 @@ export default function DetailPanel({
   onClose,
   isFavorite,
   onToggleFavorite,
+  onChartHover,
+  sunDown,
 }: Props) {
   const [isMobile, setIsMobile] = useState(
     typeof window !== "undefined" && window.matchMedia("(max-width: 639px)").matches,
@@ -74,7 +82,7 @@ export default function DetailPanel({
       className={
         "absolute z-[1000] flex flex-col border-gray-200 bg-white shadow-lg " +
         // Desktop: right-anchored full-height drawer
-        "sm:right-0 sm:top-0 sm:h-full sm:w-96 sm:border-l sm:rounded-none " +
+        "sm:left-auto sm:right-0 sm:top-0 sm:h-full sm:max-h-none sm:w-96 sm:border-l sm:rounded-none " +
         // Mobile: bottom-anchored sheet, default max ~75% viewport height
         "inset-x-0 bottom-0 max-h-[75vh] rounded-t-xl border-t"
       }
@@ -94,21 +102,35 @@ export default function DetailPanel({
       <header className="flex items-start justify-between gap-2 border-b border-gray-200 p-4">
         <div className="min-w-0">
           {trailState.status === "ready" ? (
-            <h2 className="truncate text-base font-semibold text-gray-900">
+            <h2 className="font-display text-xl font-black leading-tight text-wpr-ink">
               {trailState.trail.name}
             </h2>
           ) : (
-            <h2 className="truncate text-base font-semibold text-gray-400">
+            <h2 className="font-display text-xl font-black leading-tight text-wpr-ink-muted">
               {ranked?.name ?? trailId}
             </h2>
           )}
           {ranked && (
-            <div className="mt-1 flex items-baseline gap-1">
-              <span className="text-2xl font-semibold text-wpr-teal">
-                {ranked.score.toFixed(0)}
-              </span>
-              <span className="text-xs text-gray-500">/ 100 today</span>
-            </div>
+            <>
+              <div className="mt-2 flex items-center gap-2">
+                <span
+                  className="flex h-10 w-10 items-center justify-center rounded-full font-display text-base font-bold text-white"
+                  style={{ backgroundColor: bandFor(ranked.score).color }}
+                >
+                  {ranked.score.toFixed(0)}
+                </span>
+                <span>
+                  <span
+                    className="block text-sm font-bold"
+                    style={{ color: bandFor(ranked.score).text }}
+                  >
+                    {bandFor(ranked.score).label}
+                  </span>
+                  <span className="block text-xs text-wpr-ink-muted">out of 100</span>
+                </span>
+              </div>
+              <p className="mt-2 text-sm leading-snug text-wpr-ink-light">{whyLine(ranked, sunDown)}</p>
+            </>
           )}
         </div>
         <div className="flex items-center gap-1">
@@ -143,7 +165,7 @@ export default function DetailPanel({
           <div className="text-sm text-red-600">Failed to load: {trailState.message}</div>
         )}
         {trailState.status === "ready" && (
-          <TrailBody trail={trailState.trail} ranked={ranked} />
+          <TrailBody trail={trailState.trail} ranked={ranked} onChartHover={onChartHover} />
         )}
       </div>
     </aside>
@@ -153,9 +175,11 @@ export default function DetailPanel({
 function TrailBody({
   trail,
   ranked,
+  onChartHover,
 }: {
   trail: Trail;
   ranked: RankedTrail | undefined;
+  onChartHover: (fraction: number | null) => void;
 }) {
   const a = trail.attributes;
   const d = trail.derived;
@@ -164,15 +188,21 @@ function TrailBody({
 
   return (
     <>
+      <div className="mb-5 grid grid-cols-3 divide-x divide-wpr-rule border-y border-wpr-rule py-2 text-center">
+        <Figure value={lengthMi} unit="miles" />
+        <Figure value={gainFt.toLocaleString()} unit="ft of climb" />
+        <Figure value={String(d.drive_minutes_from_wausau)} unit="min from Wausau" />
+      </div>
+
+      {a.elevation_profile && a.elevation_profile.length > 1 && (
+        <Section title="Elevation">
+          <ElevationChart profile={a.elevation_profile} onHover={onChartHover} />
+        </Section>
+      )}
+
       <Section title="At a glance">
-        <Stat label="Length" value={`${lengthMi} mi`} />
-        <Stat label="Elevation gain" value={`${gainFt} ft`} />
         <Stat label="Difficulty" value={titleCase(a.difficulty_estimated)} />
         <Stat label="Loop" value={a.is_loop ? "Yes" : "Out & back"} />
-        <Stat
-          label="Drive from Wausau"
-          value={`${d.drive_minutes_from_wausau} min`}
-        />
         {a.managing_authority && (
           <Stat label="Managed by" value={a.managing_authority} />
         )}
@@ -227,10 +257,13 @@ function TrailBody({
                       {(f.weight * 100).toFixed(0)}% weight
                     </span>
                   </div>
-                  <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-gray-100">
+                  <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-wpr-cream-dark">
                     <div
-                      className="h-full bg-wpr-teal"
-                      style={{ width: `${f.value * 100}%` }}
+                      className="h-full"
+                      style={{
+                        width: `${f.value * 100}%`,
+                        backgroundColor: bandFor(f.value * 100).color,
+                      }}
                     />
                   </div>
                   <div className="mt-1 text-xs text-gray-500">{f.note}</div>
@@ -279,6 +312,15 @@ function Section({ title, children }: { title: string; children: React.ReactNode
       </h3>
       {children}
     </section>
+  );
+}
+
+function Figure({ value, unit }: { value: string; unit: string }) {
+  return (
+    <div className="px-1">
+      <div className="font-display text-xl font-bold tabular-nums text-wpr-ink">{value}</div>
+      <div className="text-[11px] leading-tight text-wpr-ink-muted">{unit}</div>
+    </div>
   );
 }
 

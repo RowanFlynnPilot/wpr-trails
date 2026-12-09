@@ -141,3 +141,6 @@ export interface Scores {
   ranked: RankedTrail[];
   filtered_out: FilteredOutTrail[];
 }
+
+/** Every trail's line, thinned for the overview map: id -> pieces of [lng, lat]. */
+export type TrailLines = Record<string, [number, number][][]>;

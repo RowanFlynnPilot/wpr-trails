@@ -1,5 +1,4 @@
 import type { Activity, County, Difficulty, SceneryTag } from "../types/trail";
-import { DIFFICULTY_COLORS } from "./TrailPin";
 
 const ALL_ACTIVITIES: Activity[] = [
   "hiking",
@@ -11,6 +10,17 @@ const ALL_ACTIVITIES: Activity[] = [
   "atv",
   "utv",
 ];
+
+const WINTER_ACTIVITIES: Activity[] = ["snowshoe", "xc_ski", "snowmobile"];
+
+/** December through March the snow activities lead the row; the rest keep their order. */
+function activitiesInSeason(month: number): Activity[] {
+  if (month > 2 && month < 11) return ALL_ACTIVITIES;
+  return [
+    ...WINTER_ACTIVITIES,
+    ...ALL_ACTIVITIES.filter((a) => !WINTER_ACTIVITIES.includes(a)),
+  ];
+}
 
 const ALL_COUNTIES: County[] = [
   "marathon",
@@ -111,6 +121,8 @@ interface Props {
   onClose: () => void;
   onPickRandom: () => void;
   randomDisabled: boolean;
+  /** Best bets, shown above the filters. */
+  lead: React.ReactNode;
 }
 
 export default function FilterBar({
@@ -123,6 +135,7 @@ export default function FilterBar({
   onClose,
   onPickRandom,
   randomDisabled,
+  lead,
 }: Props) {
   const toggle = <T,>(set: Set<T>, value: T): Set<T> => {
     const next = new Set(set);
@@ -143,13 +156,13 @@ export default function FilterBar({
       )}
       <aside
         className={
-          "z-[1100] flex flex-col overflow-y-auto border-gray-200 bg-white p-4 transition-transform sm:relative sm:z-auto sm:w-72 sm:shrink-0 sm:translate-x-0 sm:border-r " +
+          "z-[1100] flex flex-col overflow-y-auto border-gray-200 bg-white p-4 transition-transform sm:relative sm:z-auto sm:w-80 sm:shrink-0 sm:translate-x-0 sm:border-r " +
           "fixed inset-y-0 left-0 w-80 border-r shadow-xl sm:shadow-none " +
           (open ? "translate-x-0" : "-translate-x-full sm:translate-x-0")
         }
       >
       <div className="flex items-center justify-between sm:hidden">
-        <h2 className="font-display text-base font-bold text-wpr-ink">Filters</h2>
+        <h2 className="font-display text-base font-bold text-wpr-ink">Trails</h2>
         <button
           type="button"
           onClick={onClose}
@@ -160,7 +173,10 @@ export default function FilterBar({
         </button>
       </div>
 
-      <div className="mt-1 sm:mt-0">
+      <div className="mt-2 sm:mt-0">{lead}</div>
+
+      <h2 className="mt-6 font-display text-base font-bold text-wpr-ink">Find a trail</h2>
+      <div className="mt-2">
         <input
           type="search"
           value={state.search}
@@ -181,7 +197,7 @@ export default function FilterBar({
       </button>
 
       <ChipSection title="Activity">
-        {ALL_ACTIVITIES.map((a) => (
+        {activitiesInSeason(new Date().getMonth()).map((a) => (
           <Chip
             key={a}
             label={ACTIVITY_LABELS[a]}
@@ -209,7 +225,6 @@ export default function FilterBar({
             label={DIFFICULTY_LABELS[d]}
             active={state.difficulties.has(d)}
             onClick={() => onChange({ ...state, difficulties: toggle(state.difficulties, d) })}
-            swatch={DIFFICULTY_COLORS[d]}
           />
         ))}
       </ChipSection>
@@ -316,12 +331,10 @@ function Chip({
   label,
   active,
   onClick,
-  swatch,
 }: {
   label: string;
   active: boolean;
   onClick: () => void;
-  swatch?: string;
 }) {
   return (
     <button
@@ -334,13 +347,6 @@ function Chip({
           : "border-gray-300 bg-white text-gray-700 hover:border-gray-400")
       }
     >
-      {swatch && (
-        <span
-          className="inline-block h-2 w-2 rounded-full"
-          style={{ backgroundColor: swatch }}
-          aria-hidden
-        />
-      )}
       {label}
     </button>
   );
@@ -418,7 +424,7 @@ function RangeSection({
           {title}
         </h2>
         <span className="text-xs tabular-nums text-gray-700">
-          {lo}–{hi} {unit}
+          {lo}–{hi}{hi >= max ? "+" : ""} {unit}
         </span>
       </div>
       <div className="mt-2 flex items-center gap-2">

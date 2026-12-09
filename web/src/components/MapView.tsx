@@ -1,23 +1,42 @@
-import { useEffect, useRef } from "react";
-import { MapContainer, Polyline, TileLayer, useMap } from "react-leaflet";
+import { useEffect, useMemo, useRef } from "react";
+import {
+  CircleMarker,
+  LayersControl,
+  MapContainer,
+  Polyline,
+  TileLayer,
+  useMap,
+} from "react-leaflet";
 import L from "leaflet";
 import "leaflet.markercluster";
-import type { Trail, TrailIndexEntry } from "../types/trail";
-import { DIFFICULTY_COLORS } from "./TrailPin";
+import type { RankedTrail, Trail, TrailIndexEntry, TrailLines } from "../types/trail";
+import { BANDS, UNSCORED, bandFor } from "../lib/conditions";
 
 interface Props {
   trails: TrailIndexEntry[];
+  rankedById: Map<string, RankedTrail>;
+  lines: TrailLines | null;
   selectedId: string | null;
   selectedTrail: Trail | null;
   favorites: Set<string>;
+  /** Fraction along the selected trail under the elevation chart's pointer. */
+  hoverFraction: number | null;
   onSelect: (id: string) => void;
+}
+
+function colorFor(id: string, rankedById: Map<string, RankedTrail>): string {
+  const ranked = rankedById.get(id);
+  return ranked ? bandFor(ranked.score).color : UNSCORED;
 }
 
 export default function MapView({
   trails,
+  rankedById,
+  lines,
   selectedId,
   selectedTrail,
   favorites,
+  hoverFraction,
   onSelect,
 }: Props) {
   return (
@@ -27,24 +46,114 @@ export default function MapView({
       scrollWheelZoom
       className="h-full w-full"
     >
-      <TileLayer
-        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-      />
+      <LayersControl position="topright">
+        <LayersControl.BaseLayer checked name="Terrain">
+          <TileLayer
+            attribution='Terrain: <a href="https://www.usgs.gov/programs/national-geospatial-program/national-map">USGS The National Map</a>'
+            url="https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}"
+            maxNativeZoom={16}
+            maxZoom={18}
+          />
+        </LayersControl.BaseLayer>
+        <LayersControl.BaseLayer name="Streets">
+          <TileLayer
+            attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+            maxZoom={18}
+          />
+        </LayersControl.BaseLayer>
+      </LayersControl>
+      {lines && (
+        <TrailLinesLayer
+          trails={trails}
+          lines={lines}
+          rankedById={rankedById}
+          onSelect={onSelect}
+        />
+      )}
       <ClusteredTrailMarkers
         trails={trails}
+        rankedById={rankedById}
         selectedId={selectedId}
         favorites={favorites}
         onSelect={onSelect}
       />
       {selectedTrail && (
         <>
-          <TrailPolyline trail={selectedTrail} />
+          <TrailPolyline trail={selectedTrail} color={colorFor(selectedTrail.id, rankedById)} />
           <FitToTrail trail={selectedTrail} />
+          {hoverFraction !== null && (
+            <SpotMarker trail={selectedTrail} fraction={hoverFraction} />
+          )}
         </>
       )}
+      <Legend />
     </MapContainer>
   );
+}
+
+function Legend() {
+  return (
+    <div className="pointer-events-none absolute bottom-6 right-2 z-[400] hidden rounded-md border border-wpr-rule bg-white/95 px-2.5 py-2 text-xs text-wpr-ink-light shadow-sm sm:block">
+      <div className="mb-1 font-semibold uppercase tracking-wide text-[10px] text-wpr-ink-muted">
+        Today&rsquo;s score
+      </div>
+      {[
+        [BANDS.good.color, "Good, 80 and up"],
+        [BANDS.fair.color, "Fair, 65 to 79"],
+        [BANDS.poor.color, "Poor, under 65"],
+      ].map(([color, label]) => (
+        <div key={label} className="flex items-center gap-1.5">
+          <span className="inline-block h-1 w-5 rounded-full" style={{ backgroundColor: color }} />
+          {label}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/**
+ * Every trail's thinned line, colored by today's score. Drawn on one canvas:
+ * 346 SVG paths made panning sluggish.
+ */
+function TrailLinesLayer({
+  trails,
+  lines,
+  rankedById,
+  onSelect,
+}: {
+  trails: TrailIndexEntry[];
+  lines: TrailLines;
+  rankedById: Map<string, RankedTrail>;
+  onSelect: (id: string) => void;
+}) {
+  const map = useMap();
+  const onSelectRef = useRef(onSelect);
+  useEffect(() => {
+    onSelectRef.current = onSelect;
+  }, [onSelect]);
+
+  useEffect(() => {
+    const renderer = L.canvas({ tolerance: 6 });
+    const group = L.layerGroup();
+    for (const trail of trails) {
+      const pieces = lines[trail.id];
+      if (!pieces) continue;
+      const line = L.polyline(
+        pieces.map((piece) => piece.map(([lng, lat]) => [lat, lng] as [number, number])),
+        { renderer, color: colorFor(trail.id, rankedById), weight: 3, opacity: 0.9 },
+      );
+      line.on("click", () => onSelectRef.current(trail.id));
+      line.bindTooltip(trail.name, { sticky: true });
+      group.addLayer(line);
+    }
+    group.addTo(map);
+    return () => {
+      map.removeLayer(group);
+    };
+  }, [map, trails, lines, rankedById]);
+
+  return null;
 }
 
 /**
@@ -55,11 +164,13 @@ export default function MapView({
  */
 function ClusteredTrailMarkers({
   trails,
+  rankedById,
   selectedId,
   favorites,
   onSelect,
 }: {
   trails: TrailIndexEntry[];
+  rankedById: Map<string, RankedTrail>;
   selectedId: string | null;
   favorites: Set<string>;
   onSelect: (id: string) => void;
@@ -82,10 +193,19 @@ function ClusteredTrailMarkers({
       showCoverageOnHover: false,
       maxClusterRadius: 50,
       disableClusteringAtZoom: 12,
+      // The stock green-to-orange bubbles count trails; here color means
+      // the score for today, so a count stays ink-colored.
+      iconCreateFunction: (cluster) =>
+        L.divIcon({
+          html: `<div class="trail-cluster">${cluster.getChildCount()}</div>`,
+          className: "",
+          iconSize: [30, 30],
+          iconAnchor: [15, 15],
+        }),
     });
     for (const trail of trails) {
       const [lon, lat] = trail.centroid;
-      const color = DIFFICULTY_COLORS[trail.difficulty_estimated];
+      const color = colorFor(trail.id, rankedById);
       const isSelected = trail.id === selectedId;
       const isFav = favorites.has(trail.id);
       const size = isSelected ? 20 : 14;
@@ -103,6 +223,7 @@ function ClusteredTrailMarkers({
           iconSize: [size, size],
           iconAnchor: [size / 2, size / 2],
         }),
+        title: trail.name,
       });
       marker.on("click", () => onSelectRef.current(trail.id));
       group.addLayer(marker);
@@ -115,29 +236,66 @@ function ClusteredTrailMarkers({
     return () => {
       map.removeLayer(group);
     };
-  }, [map, trails, selectedId, favorites]);
+  }, [map, trails, rankedById, selectedId, favorites]);
 
   return null;
 }
 
-function TrailPolyline({ trail }: { trail: Trail }) {
-  const lines: [number, number][][] =
+function trailPieces(trail: Trail): [number, number][][] {
+  const pieces =
     trail.geometry.type === "LineString"
-      ? [trail.geometry.coordinates.map(([lng, lat]) => [lat, lng])]
-      : trail.geometry.coordinates.map((line) =>
-          line.map(([lng, lat]) => [lat, lng]),
-        );
-  const color = DIFFICULTY_COLORS[trail.attributes.difficulty_estimated];
+      ? [trail.geometry.coordinates]
+      : trail.geometry.coordinates;
+  return pieces.map((line) => line.map(([lng, lat]) => [lat, lng] as [number, number]));
+}
+
+function TrailPolyline({ trail, color }: { trail: Trail; color: string }) {
+  const lines = trailPieces(trail);
   return (
     <>
       {lines.map((line, i) => (
         <Polyline
+          key={`casing-${i}`}
+          positions={line}
+          pathOptions={{ color: "#ffffff", weight: 9, opacity: 0.95, interactive: false }}
+        />
+      ))}
+      {lines.map((line, i) => (
+        <Polyline
           key={i}
           positions={line}
-          pathOptions={{ color, weight: 4, opacity: 0.85 }}
+          pathOptions={{ color, weight: 5, opacity: 1, interactive: false }}
         />
       ))}
     </>
+  );
+}
+
+/** The point a given fraction of the way along the trail, pieces taken in order. */
+function SpotMarker({ trail, fraction }: { trail: Trail; fraction: number }) {
+  const spot = useMemo(() => {
+    const flat: { at: [number, number]; d: number }[] = [];
+    let total = 0;
+    for (const piece of trailPieces(trail)) {
+      piece.forEach((pt, i) => {
+        if (i > 0) total += L.latLng(piece[i - 1]).distanceTo(L.latLng(pt));
+        flat.push({ at: pt, d: total });
+      });
+    }
+    const target = fraction * total;
+    let best = flat[0];
+    for (const p of flat) {
+      if (Math.abs(p.d - target) < Math.abs(best.d - target)) best = p;
+    }
+    return best.at;
+  }, [trail, fraction]);
+
+  return (
+    <CircleMarker
+      center={spot}
+      radius={7}
+      pathOptions={{ color: "#ffffff", weight: 3, fillColor: "#1c1917", fillOpacity: 1, interactive: false }}
+    />
   );
 }
 

@@ -310,10 +310,36 @@ body {
 }
 
 /* ==========================================================================
-   Trail pin selected state (legacy hue-rotate kept harmless for any
-   non-clustered fallback marker — clustering replaces this in practice)
+   Best bets strip (phones): clear of the home indicator, no scrollbar
    ========================================================================== */
 
-.trail-pin-selected {
-  filter: hue-rotate(140deg) saturate(2);
+.best-bets-strip {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.best-bets-strip ol {
+  scrollbar-width: none;
+}
+
+.best-bets-strip ol::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==========================================================================
+   Map: a cluster of trails. Ink, because color on this map means the score.
+   ========================================================================== */
+
+.trail-cluster {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  background: var(--wpr-ink);
+  color: white;
+  border: 2px solid white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 26px;
+  text-align: center;
 }

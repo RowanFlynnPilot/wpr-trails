@@ -136,6 +136,7 @@ python -m scrapers.county_boundaries
 Outputs land in `data/processed/`:
 - `trails/{id}.json` — per-trail records, one file each
 - `index.json` — lightweight list for the map view
+- `lines.json` — every trail's line thinned to about 30 m, so the map can draw all of them at once
 - `conditions.json` — current weather + scoring context
 - `scores.json` — ranked trails for today, plus filtered-out reasons
 
