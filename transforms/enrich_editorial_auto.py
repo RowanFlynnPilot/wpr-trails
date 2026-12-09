@@ -19,24 +19,19 @@ import time
 from collections import Counter
 from pathlib import Path
 
-import requests
 import yaml
 
+from scrapers import overpass
 from transforms.forest_coverage import ForestIndex
 
 TRAILS_DIR = Path("data/processed/trails")
 OUTPUT_PATH = Path("data/editorial_auto.yaml")
 SSURGO_PATH = Path("data/raw/ssurgo.json")
 
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
-USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
-
 SEARCH_RADIUS_M = 100             # scenery features within this distance count
 PARKING_RADIUS_M = 300            # parking can be slightly further from trail line
 SAMPLE_COUNT = 10                 # evenly-spaced points along each trail
 RATE_LIMIT_SEC = 5.0              # Overpass fair-use buffer between queries
-BACKOFF_SEC = 60.0                # wait on transient errors before retrying
-MAX_RETRIES = 3
 
 
 # --- Geometry sampling ----------------------------------------------------
@@ -63,11 +58,7 @@ def trail_sample_points(trail: dict) -> list:
 # --- OSM query ------------------------------------------------------------
 
 def fetch_nearby_features(trail: dict) -> list:
-    """Single Overpass query for all feature types we care about along the trail.
-
-    Retries up to MAX_RETRIES times on 429 (Overpass tracks slot-time per IP,
-    not just request count, so long queries can saturate even with paced calls).
-    """
+    """Single Overpass query for all feature types we care about along the trail."""
     points = trail_sample_points(trail)
     around = ",".join(f"{lat},{lng}" for lng, lat in points)
     near = f"around:{SEARCH_RADIUS_M},{around}"
@@ -90,20 +81,7 @@ def fetch_nearby_features(trail: dict) -> list:
     );
     out tags center;"""
 
-    for attempt in range(MAX_RETRIES):
-        response = requests.post(
-            OVERPASS_URL,
-            data={"data": q},
-            headers={"User-Agent": USER_AGENT},
-            timeout=180,
-        )
-        if response.status_code in (429, 504):
-            print(f"    ({response.status_code} - waiting {BACKOFF_SEC:.0f}s before retry)")
-            time.sleep(BACKOFF_SEC)
-            continue
-        response.raise_for_status()
-        return response.json().get("elements", [])
-    raise RuntimeError(f"Overpass kept returning transient errors after {MAX_RETRIES} attempts")
+    return overpass.post(q).get("elements", [])
 
 
 # --- Per-field derivation -------------------------------------------------

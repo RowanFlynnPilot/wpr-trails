@@ -1,6 +1,6 @@
 """Build schema-shaped Trail records from raw OSM + DNR sources.
 
-Source precedence: DNR State Trails > DNR Ice Age Trail > OSM hiking routes.
+Source precedence: DNR State Trails > IATA Ice Age Trail segments > OSM hiking routes.
 OSM relations that duplicate DNR-authoritative trails are dropped.
 
 Outputs one JSON per trail to data/processed/trails/{id}.json
@@ -16,11 +16,11 @@ from typing import Iterable
 from shapely.geometry import LineString, mapping, shape
 from shapely.ops import linemerge, unary_union
 
-from transforms.county_filter import counties_for
+from transforms.county_filter import TARGET_COUNTIES, counties_for
 from transforms.build_index import write_index
 
 OSM_RAW = Path("data/raw/osm_hiking_routes.json")
-DNR_IAT_RAW = Path("data/raw/dnr_ice_age.geojson")
+IATA_RAW = Path("data/raw/iata_segments.geojson")
 DNR_STATE_RAW = Path("data/raw/dnr_state_trails.geojson")
 TRAILS_DIR = Path("data/processed/trails")
 INDEX_PATH = Path("data/processed/index.json")
@@ -76,25 +76,38 @@ def merge_lines(lines: list):
     return linemerge(unioned) if unioned.geom_type == "MultiLineString" else unioned
 
 
-def derive_state_trail_activities(props: dict) -> list:
-    """Map DNR Y/N/U activity flags to our canonical activities list."""
+def derive_state_trail_activities(feats: list) -> list:
+    """Map DNR Y/N/U activity flags to our canonical activities list.
+
+    DNR flags each stretch of a trail on its own (the Tuscobia allows winter
+    ATVs in Sawyer County but not in Price), so an activity counts when any
+    stretch inside the coverage counties allows it.
+    """
+    props = {}
+    for feat in feats:
+        p = feat["properties"]
+        if (p.get("COUNTY_NAME") or "").strip().lower() not in TARGET_COUNTIES:
+            continue
+        for field, value in p.items():
+            if value == "Y":
+                props[field] = "Y"
     activities = []
-    if props.get("WALK_HIKE_CODE") == "Y":
+    if props.get("HIKE_WALK") == "Y":
         activities.append("hiking")
-    if props.get("SNOWSHOE_CODE") == "Y":
+    if props.get("SNOWSHOE") == "Y":
         activities.append("snowshoe")
     if any(props.get(f) == "Y" for f in
-           ("XSKI_GRMCL_CODE", "XSKI_GRMSK_CODE", "XSKI_UNGRM_CODE")):
+           ("XC_SKI_GROOMED_CLASSIC", "XC_SKI_GROOMED_SKATE", "XC_SKI_UNGROOMED")):
         activities.append("xc_ski")
-    if props.get("SNOWMO_CODE") == "Y":
+    if props.get("SNOWMOBILE") == "Y":
         activities.append("snowmobile")
-    if props.get("BIKE_OFFRD_CODE") == "Y":
+    if props.get("BIKE_OFFROAD") == "Y":
         activities.append("biking")
-    if props.get("HORSE_CODE") == "Y":
+    if props.get("HORSE") == "Y":
         activities.append("horseback")
     # ATV access on a state trail also permits UTVs by WI 2014 statute
     # (the legal definitions overlap — most trails open to one open to both).
-    if props.get("ATV_WINTER_CODE") == "Y":
+    if props.get("ATV_WINTER") == "Y":
         activities.extend(["atv", "utv"])
     return activities
 
@@ -102,9 +115,9 @@ def derive_state_trail_activities(props: dict) -> list:
 def is_osm_duplicate(osm_name: str, state_trail_names: set) -> bool:
     """Drop OSM relations that duplicate DNR-authoritative records.
 
-    - Exact (case-insensitive) match against State Trail PROP_NAMEs
-    - IAT 'Segment' relations duplicate DNR IAT layer entries
-    - IAT 'connector' relations are kept (DNR doesn't track between-segment gaps)
+    - Exact (case-insensitive) match against State Trail TRAIL_NAMEs
+    - IAT 'Segment' relations duplicate the Alliance's segment layer
+    - IAT 'connector' relations are kept (that layer leaves out between-segment gaps)
     """
     n = osm_name.lower()
     if n in {s.lower() for s in state_trail_names}:
@@ -114,12 +127,12 @@ def is_osm_duplicate(osm_name: str, state_trail_names: set) -> bool:
     return False
 
 
-# --- DNR State Trail -> Trail (group by PROP_NAME) -------------------------
+# --- DNR State Trail -> Trail (group by TRAIL_NAME) ------------------------
 
 def build_from_dnr_state_trails(fc: dict) -> Iterable[dict]:
     by_trail: dict = {}
     for feat in fc["features"]:
-        name = (feat["properties"].get("PROP_NAME") or "").strip()
+        name = (feat["properties"].get("TRAIL_NAME") or "").strip()
         if not name:
             continue
         by_trail.setdefault(name, []).append(feat)
@@ -130,9 +143,7 @@ def build_from_dnr_state_trails(fc: dict) -> Iterable[dict]:
         centroid = merged.centroid
         geom_mapping = mapping(merged)
 
-        # Activity codes are typically uniform per trail; sample the first feature
-        props_sample = feats[0]["properties"]
-        activities = derive_state_trail_activities(props_sample)
+        activities = derive_state_trail_activities(feats)
         if not activities:
             continue  # if no activity is 'Y', this trail isn't relevant to our app
 
@@ -155,7 +166,7 @@ def build_from_dnr_state_trails(fc: dict) -> Iterable[dict]:
                 "elevation_min_m": None,
                 "elevation_profile": None,
                 "difficulty_estimated": None,
-                "surface": [],   # SURFACE_TYPE empty in current DNR data; editorial fills
+                "surface": [],   # editorial fills; DNR's SURFACE_TYPE is free text, not our surface terms
                 "is_loop": False,  # state trails are linear rail-to-trails
                 "osm_network_class": None,
                 "blaze_color": None,
@@ -173,12 +184,12 @@ def build_from_dnr_state_trails(fc: dict) -> Iterable[dict]:
         }
 
 
-# --- DNR IAT -> Trail (group by SEGMENT_NAME_TEXT) -------------------------
+# --- IATA segments -> Trail (group by Segment) -----------------------------
 
-def build_from_dnr_iat(fc: dict) -> Iterable[dict]:
+def build_from_iata(fc: dict) -> Iterable[dict]:
     by_segment: dict = {}
     for feat in fc["features"]:
-        name = (feat["properties"].get("SEGMENT_NAME_TEXT") or "").strip()
+        name = (feat["properties"].get("Segment") or "").strip()
         if not name:
             continue
         by_segment.setdefault(name, []).append(feat)
@@ -194,16 +205,17 @@ def build_from_dnr_iat(fc: dict) -> Iterable[dict]:
             "name": f"Ice Age Trail - {name}",
             "activities": ["hiking", "snowshoe"],
             "sources": {
-                "dnr": {
+                "iata": {
                     "object_ids": [f["properties"]["OBJECTID"] for f in feats],
-                    "layer": "ice_age",
+                    "layer": "segments",
                     "last_fetched": "",
                 }
             },
             "geometry": geom_mapping,
             "attributes": {
+                # The Alliance's published mileage for each piece, to a tenth of a mile
                 "length_m": round(
-                    sum(f["properties"].get("LENGTH_METER_AMT", 0) for f in feats), 1
+                    sum(f["properties"]["length_mi"] for f in feats) * 1609.344, 1
                 ),
                 "elevation_gain_m": None,
                 "elevation_max_m": None,
@@ -461,12 +473,12 @@ def build_from_osm_named_ways(
 # --- Main -------------------------------------------------------------------
 
 def main() -> None:
-    for path in (OSM_RAW, DNR_IAT_RAW, DNR_STATE_RAW):
+    for path in (OSM_RAW, IATA_RAW, DNR_STATE_RAW):
         if not path.exists():
             raise FileNotFoundError(f"{path} missing - run the corresponding scraper")
 
     osm_data = json.loads(OSM_RAW.read_text())
-    dnr_iat = json.loads(DNR_IAT_RAW.read_text())
+    iata = json.loads(IATA_RAW.read_text())
     dnr_state = json.loads(DNR_STATE_RAW.read_text())
     named_paths = (
         json.loads(OSM_NAMED_PATHS_RAW.read_text())
@@ -476,14 +488,14 @@ def main() -> None:
 
     # State Trail names feed the OSM relation dedup pass
     state_trail_names = {
-        f["properties"]["PROP_NAME"]
+        f["properties"]["TRAIL_NAME"]
         for f in dnr_state["features"]
-        if f["properties"].get("PROP_NAME")
+        if f["properties"].get("TRAIL_NAME")
     }
 
     trails: list = []
     trails.extend(build_from_dnr_state_trails(dnr_state))
-    trails.extend(build_from_dnr_iat(dnr_iat))
+    trails.extend(build_from_iata(iata))
     trails.extend(build_from_osm(osm_data.get("elements", []), state_trail_names))
 
     # Named-way pass: exclude anything already represented above by name

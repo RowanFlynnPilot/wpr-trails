@@ -16,7 +16,7 @@ is planned (currently scaffolded but conditions-only, not planning).
 Network sources             Local pipeline           Frontend (planned)
 ────────────────────       ──────────────────       ────────────────────
 OSM Overpass        ─┐                          ┌─ trails.{wpr}.com
-WI DNR ArcGIS REST  ─┤    scrapers/    →        │  (Vite/React/Leaflet)
+WI DNR + IATA ArcGIS─┤    scrapers/    →        │  (Vite/React/Leaflet)
 USGS 3DEP elevation ─┼─→  (Python)              │
 NWS API             ─┤              ↓           │  Consumes static JSON
 Census TIGER        ─┘    transforms/  →        │  via GitHub Pages
@@ -50,9 +50,11 @@ Two cron tiers:
    - `derived` — computed at build (centroid, bbox, drive time)
 
 4. **OSM ↔ DNR deduplication**. State Trails and IAT segments appear in both
-   OSM (as `route=hiking` relations) and DNR (as authoritative geometry).
+   OSM (as `route=hiking` relations) and the authoritative layers (WI DNR for
+   State Trails; the Ice Age Trail Alliance for IAT segments, since the DNR
+   dropped segment names from its own layer in fall 2026).
    `build_trails.py` drops OSM duplicates by name match; keeps connector
-   relations since DNR doesn't track between-segment gaps.
+   relations since the Alliance's layer leaves out between-segment gaps.
 
 5. **Scoring is transparent**. `transforms/score.py` is a pure function returning
    six factors, each with a `(value, note)` tuple. The UI is intended to
@@ -67,7 +69,7 @@ python -m scrapers.county_boundaries     # one-time
 python -m scrapers.osm_trails
 python -m scrapers.osm_named_paths       # catches county-forest trails OSM
                                          # mappers tagged as ways, not relations
-python -m scrapers.dnr_ice_age
+python -m scrapers.iata_segments
 python -m scrapers.dnr_state_trails
 python -m scrapers.osm_landcover
 python -m transforms.build_trails
@@ -121,7 +123,9 @@ python -m transforms.build_scores
 ## File-level pointers
 
 - `scrapers/`: one file per external source. Outputs to `data/raw/`. No
-  cross-dependencies between scrapers.
+  cross-dependencies between scrapers, except that everything asking
+  Overpass (three scrapers, two transforms) goes through
+  `scrapers/overpass.py`, which waits out busy answers.
 - `transforms/`: read from `data/raw/`, write to `data/processed/`. May
   depend on each other (see import statements).
 - `transforms/build_index.py`: factored helper called by both `build_trails`

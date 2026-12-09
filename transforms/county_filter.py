@@ -26,6 +26,7 @@ def _load_counties() -> dict:
 
 
 _COUNTIES = _load_counties()
+TARGET_COUNTIES = frozenset(_COUNTIES)
 
 
 def counties_for(geometry: dict) -> list:

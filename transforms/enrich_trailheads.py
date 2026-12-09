@@ -18,12 +18,8 @@ import math
 import time
 from pathlib import Path
 
-import requests
-
+from scrapers import overpass
 from transforms.build_index import write_index
-
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
-USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
 
 TRAILS_DIR = Path("data/processed/trails")
 INDEX_PATH = Path("data/processed/index.json")
@@ -36,8 +32,6 @@ MAX_TRAILHEAD_DISTANCE_M = 1500   # if nearest parking is farther from any trail
                                   # points in between
 SAMPLE_COUNT = 10                 # points along trail used for "around:" query
 RATE_LIMIT_SEC = 5.0              # Overpass fair-use
-BACKOFF_SEC = 60.0
-MAX_RETRIES = 3
 
 
 def _haversine_m(a: tuple, b: tuple) -> float:
@@ -97,29 +91,13 @@ def fetch_parking_near(trail: dict) -> list:
     );
     out center tags;"""
 
-    for attempt in range(MAX_RETRIES):
-        res = requests.post(
-            OVERPASS_URL,
-            data={"data": q},
-            headers={"User-Agent": USER_AGENT},
-            timeout=180,
-        )
-        if res.status_code in (429, 504):
-            print(f"    ({res.status_code} - waiting {BACKOFF_SEC:.0f}s before retry)")
-            time.sleep(BACKOFF_SEC)
-            continue
-        res.raise_for_status()
-        elements = res.json().get("elements", [])
-        parking = []
-        for el in elements:
-            if el["type"] == "node":
-                parking.append((el["lon"], el["lat"]))
-            elif el["type"] == "way" and "center" in el:
-                parking.append((el["center"]["lon"], el["center"]["lat"]))
-        return parking
-    raise RuntimeError(
-        f"Overpass kept returning transient errors after {MAX_RETRIES} attempts"
-    )
+    parking = []
+    for el in overpass.post(q).get("elements", []):
+        if el["type"] == "node":
+            parking.append((el["lon"], el["lat"]))
+        elif el["type"] == "way" and "center" in el:
+            parking.append((el["center"]["lon"], el["center"]["lat"]))
+    return parking
 
 
 def pick_trailhead(endpoints: list, parking: list) -> tuple:

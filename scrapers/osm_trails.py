@@ -3,10 +3,7 @@
 import json
 from pathlib import Path
 
-import requests
-
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
-USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
+from scrapers import overpass
 
 # (south, west, north, east) — 11-county bbox:
 # Marathon, Lincoln, Langlade, Taylor, Shawano, Portage,
@@ -23,14 +20,7 @@ OUTPUT_PATH = Path("data/raw/osm_hiking_routes.json")
 
 
 def fetch() -> dict:
-    response = requests.post(
-        OVERPASS_URL,
-        data={"data": QUERY},
-        headers={"User-Agent": USER_AGENT},
-        timeout=180,
-    )
-    response.raise_for_status()
-    return response.json()
+    return overpass.post(QUERY, timeout=180)
 
 
 def main() -> None:

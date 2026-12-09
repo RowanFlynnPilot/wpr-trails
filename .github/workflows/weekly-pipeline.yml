@@ -14,11 +14,11 @@ permissions:
 jobs:
   rebuild:
     runs-on: ubuntu-latest
-    # Overpass-bound enrichment scales with trail count. At 341 trails the
-    # editorial + trailheads passes each take ~28 min at the polite 5s
-    # rate-limit. 120 leaves headroom for future growth and transient
-    # rate-limit backoffs.
-    timeout-minutes: 120
+    # Overpass-bound enrichment scales with trail count. At 342 trails the
+    # trailheads pass takes ~28 min at the polite 5s rate-limit when Overpass
+    # is well, and hours when it is not: on Dec. 8, 2026 it needed 2.5 hours
+    # for the first 100 trails. 240 leaves room for a slow Sunday.
+    timeout-minutes: 240
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -37,7 +37,7 @@ jobs:
           python -m scrapers.county_boundaries
           python -m scrapers.osm_trails
           python -m scrapers.osm_named_paths
-          python -m scrapers.dnr_ice_age
+          python -m scrapers.iata_segments
           python -m scrapers.dnr_state_trails
           python -m scrapers.osm_landcover
 

@@ -12,7 +12,7 @@ import requests
 
 DNR_URL = (
     "https://dnrmaps.wi.gov/arcgis/rest/services/LF_DML/"
-    "LF_DNR_MGD_Recreational_Opp_WTM_Ext/MapServer/1/query"
+    "LF_DNR_REC_OPPS_WTM_Ext/MapServer/1/query"
 )
 USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
 # (west, south, east, north) - 11-county bbox.
@@ -25,20 +25,20 @@ PARAMS = {
     "spatialRel": "esriSpatialRelIntersects",
     "outFields": ",".join([
         "OBJECTID",
-        "PROP_NAME",
-        "TRAIL_SEG_NAME",
+        "TRAIL_NAME",
+        "TRAIL_SEGMENT_NAME",
         "COUNTY_NAME",
-        "LENGTH_MI",
+        "GIS_MILES",
         "SURFACE_TYPE",
-        "WALK_HIKE_CODE",
-        "SNOWMO_CODE",
-        "SNOWSHOE_CODE",
-        "XSKI_GRMCL_CODE",
-        "XSKI_GRMSK_CODE",
-        "XSKI_UNGRM_CODE",
-        "BIKE_OFFRD_CODE",
-        "HORSE_CODE",
-        "ATV_WINTER_CODE",
+        "HIKE_WALK",
+        "SNOWMOBILE",
+        "SNOWSHOE",
+        "XC_SKI_GROOMED_CLASSIC",
+        "XC_SKI_GROOMED_SKATE",
+        "XC_SKI_UNGROOMED",
+        "BIKE_OFFROAD",
+        "HORSE",
+        "ATV_WINTER",
     ]),
     "returnGeometry": "true",
     "outSR": "4326",
@@ -93,6 +93,10 @@ def fetch() -> dict:
 
 def main() -> None:
     fc = fetch()
+    # ArcGIS answers a query it can't run (a renamed field, a retired layer)
+    # with HTTP 200 and an error body.
+    if "error" in fc:
+        raise RuntimeError(f"DNR State Trail query was refused: {fc['error']}")
     features = fc.get("features", [])
     if not features:
         raise RuntimeError("DNR returned no State Trail features")

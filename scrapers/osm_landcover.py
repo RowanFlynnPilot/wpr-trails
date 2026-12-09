@@ -7,10 +7,7 @@ sample points fall under forest canopy. One-time fetch; cache locally.
 import json
 from pathlib import Path
 
-import requests
-
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
-USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
+from scrapers import overpass
 
 # 11-county bbox (south, west, north, east):
 # Marathon + Lincoln + Langlade + Taylor + Shawano + Portage
@@ -32,14 +29,7 @@ OUTPUT_PATH = Path("data/raw/osm_forest.json")
 
 
 def fetch() -> dict:
-    response = requests.post(
-        OVERPASS_URL,
-        data={"data": QUERY},
-        headers={"User-Agent": USER_AGENT},
-        timeout=300,
-    )
-    response.raise_for_status()
-    return response.json()
+    return overpass.post(QUERY, timeout=300)
 
 
 def main() -> None:

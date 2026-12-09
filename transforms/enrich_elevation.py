@@ -28,6 +28,9 @@ USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
 SAMPLE_INTERVAL_M = 100
 BATCH_SIZE = 100              # Open Topo Data public limit
 RATE_LIMIT_SEC = 1.0          # Open Topo Data public rate cap
+MAX_RETRIES = 4
+BACKOFF_SEC = 30.0
+TRANSIENT = (429, 502, 503, 504)
 
 
 # --- Geometry helpers -----------------------------------------------------
@@ -81,20 +84,38 @@ def all_samples(geom: dict) -> list:
 
 # --- Elevation API --------------------------------------------------------
 
+def get_batch(loc_str: str) -> dict:
+    """One Open Topo Data request, retried when the service drops the
+    connection or answers with a transient status."""
+    last_err = None
+    for attempt in range(1, MAX_RETRIES + 1):
+        try:
+            response = requests.get(
+                ENDPOINT,
+                params={"locations": loc_str},
+                headers={"User-Agent": USER_AGENT},
+                timeout=30,
+            )
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            last_err = exc
+        else:
+            if response.status_code not in TRANSIENT:
+                response.raise_for_status()
+                return response.json()
+            last_err = f"HTTP {response.status_code}"
+        if attempt < MAX_RETRIES:
+            print(f"    (Open Topo Data attempt {attempt}/{MAX_RETRIES} failed: {last_err}; waiting {BACKOFF_SEC:.0f}s)")
+            time.sleep(BACKOFF_SEC)
+    raise RuntimeError(f"Open Topo Data failed after {MAX_RETRIES} attempts: {last_err}")
+
+
 def fetch_elevations(points: list) -> list:
     """Query Open Topo Data in batches. Returns elevations in input order."""
     elevations = []
     for i in range(0, len(points), BATCH_SIZE):
         batch = points[i:i + BATCH_SIZE]
         loc_str = "|".join(f"{lat:.5f},{lng:.5f}" for lng, lat in batch)
-        response = requests.get(
-            ENDPOINT,
-            params={"locations": loc_str},
-            headers={"User-Agent": USER_AGENT},
-            timeout=30,
-        )
-        response.raise_for_status()
-        data = response.json()
+        data = get_batch(loc_str)
         if data.get("status") != "OK":
             raise RuntimeError(f"Open Topo Data returned non-OK status: {data}")
         for result in data["results"]:

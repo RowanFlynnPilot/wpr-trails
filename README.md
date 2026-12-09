@@ -37,7 +37,7 @@ Two cron tiers:
 ```
 python -m scrapers.county_boundaries     # one-time
 python -m scrapers.osm_trails
-python -m scrapers.dnr_ice_age
+python -m scrapers.iata_segments
 python -m scrapers.dnr_state_trails
 python -m scrapers.osm_landcover              # ~1 min, 6500+ forest polygons
 python -m transforms.build_trails
@@ -60,7 +60,7 @@ python -m transforms.build_scores
 |--------|---------|----------------|
 | Census TIGERweb | 6-county polygon boundaries | One-time |
 | OpenStreetMap (Overpass API) | Named hiking-route relations | Weekly |
-| WI DNR ArcGIS REST (Ice Age Trail layer) | Authoritative IAT segments | Weekly |
+| Ice Age Trail Alliance ArcGIS (official existing-sections layer) | Authoritative IAT segments | Weekly |
 | WI DNR ArcGIS REST (State Trail layer) | State recreational trails + activity codes | Weekly |
 | Open Topo Data (USGS 3DEP NED10m) | Per-point elevation for profile + gain | Weekly |
 | NWS API (forecast + observations) | Forecast, recent precip from KCWA | Hourly |
@@ -142,8 +142,9 @@ Trail and basemap data:
   via Overpass API. Data made available under
   [ODbL](https://opendatacommons.org/licenses/odbl/). Any frontend or
   published output of this project must credit OpenStreetMap visibly.
-- **Wisconsin DNR** — Ice Age Trail and State Trail GIS, via public
-  ArcGIS REST services.
+- **Wisconsin DNR** — State Trail GIS, via public ArcGIS REST services.
+- **Ice Age Trail Alliance and National Park Service** — Ice Age Trail
+  segments, from the Alliance's official ArcGIS layer.
 - **U.S. Geological Survey 3DEP** — 10m DEM elevation data, sampled via
   [Open Topo Data](https://www.opentopodata.org/). Public domain.
 - **NOAA / National Weather Service** — forecast, observations, alerts.
