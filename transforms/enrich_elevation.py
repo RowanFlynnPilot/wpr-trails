@@ -31,6 +31,7 @@ RATE_LIMIT_SEC = 1.0          # Open Topo Data public rate cap
 MAX_RETRIES = 4
 BACKOFF_SEC = 30.0
 TRANSIENT = (429, 502, 503, 504)
+DAY_OUTING_MILES = 10         # difficulty rates at most this much of a trail
 
 
 # --- Geometry helpers -----------------------------------------------------
@@ -164,11 +165,13 @@ def compute_profile(pieces: list, elevations: list) -> tuple:
 def estimate_difficulty(length_m: float, gain_m: float) -> str:
     """Difficulty bucket derived from length + cumulative elevation gain.
 
-    Score: sqrt(miles)*2 + gain_ft/500. The sqrt(miles) term gives
-    diminishing returns on length so long flat rail-trails don't overrate;
-    the linear gain term captures vertical effort cleanly. Thresholds
-    calibrated against ~10 trails with known local difficulty consensus
-    in central Wisconsin.
+    Score: sqrt(miles)*2 + gain_ft/500, for a day's outing on the trail:
+    length is capped at DAY_OUTING_MILES and the climb is the share of the
+    trail's gain that falls in those miles. Nobody walks the 89-mile Nicolet
+    State Trail end to end in a day, and rated on its whole length a flat
+    rail trail came out "strenuous". Thresholds calibrated against ~10
+    trails with known local difficulty consensus in central Wisconsin, all
+    shorter than the cap.
 
     Disagreement with editorial.difficulty is acceptable - editorial
     captures terrain nuance (rocky, technical, well-graded) that
@@ -176,6 +179,9 @@ def estimate_difficulty(length_m: float, gain_m: float) -> str:
     """
     miles = length_m / 1609.34
     gain_ft = gain_m * 3.281
+    if miles > DAY_OUTING_MILES:
+        gain_ft *= DAY_OUTING_MILES / miles
+        miles = DAY_OUTING_MILES
     score = math.sqrt(miles) * 2 + gain_ft / 500
     if score < 3.5:
         return "easy"

@@ -81,7 +81,8 @@ UI can explain *why* a trail ranks where it does. See `transforms/score.py`.
 
 **Computed difficulty.** Every trail gets an `attributes.difficulty_estimated`
 field derived from length + elevation gain (formula: `sqrt(miles)*2 + gain_ft/500`,
-binned into easy/moderate/difficult/strenuous). When `editorial.difficulty` is
+binned into easy/moderate/difficult/strenuous; a trail longer than 10 miles is
+rated as a 10-mile outing at its average climb). When `editorial.difficulty` is
 present, it overrides the computed estimate — editorial captures terrain nuance
 (rocky, technical, well-graded) that mechanical length+gain cannot.
 
