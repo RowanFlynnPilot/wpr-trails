@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T14:01:25.917237+00:00",
+  "fetched_at": "2026-12-09T23:19:12.420871+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -18,15 +18,15 @@
   "forecast": {
     "periods": [
       {
-        "name": "Today",
-        "start_time": "2026-12-09T07:00:00-06:00",
+        "name": "This Afternoon",
+        "start_time": "2026-12-09T17:00:00-06:00",
         "end_time": "2026-12-09T18:00:00-06:00",
         "is_daytime": true,
-        "temp_f": 43,
-        "wind_mph_low": 5.0,
-        "wind_mph_high": 8.0,
+        "temp_f": 44,
+        "wind_mph_low": 6.0,
+        "wind_mph_high": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       {
         "name": "Tonight",
@@ -35,9 +35,9 @@
         "is_daytime": false,
         "temp_f": 29,
         "wind_mph_low": 2.0,
-        "wind_mph_high": 6.0,
-        "precip_chance": 38,
-        "short_forecast": "Chance Rain And Snow"
+        "wind_mph_high": 7.0,
+        "precip_chance": 24,
+        "short_forecast": "Slight Chance Light Snow then Slight Chance Light Rain"
       },
       {
         "name": "Thursday",
@@ -45,10 +45,10 @@
         "end_time": "2026-12-10T18:00:00-06:00",
         "is_daytime": true,
         "temp_f": 37,
-        "wind_mph_low": 7.0,
+        "wind_mph_low": 8.0,
         "wind_mph_high": 12.0,
-        "precip_chance": 5,
-        "short_forecast": "Mostly Cloudy"
+        "precip_chance": 13,
+        "short_forecast": "Slight Chance Snow Showers"
       },
       {
         "name": "Thursday Night",
@@ -57,7 +57,7 @@
         "is_daytime": false,
         "temp_f": 20,
         "wind_mph_low": 0.0,
-        "wind_mph_high": 7.0,
+        "wind_mph_high": 6.0,
         "precip_chance": 0,
         "short_forecast": "Partly Cloudy"
       }
@@ -66,10 +66,10 @@
   "scoring_context": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
-    "forecast_temp_f": 43,
-    "forecast_wind_mph": 8.0,
+    "forecast_temp_f": 44,
+    "forecast_wind_mph": 6.0,
     "forecast_precip_chance": 0,
-    "daylight_remaining_minutes": 496,
+    "daylight_remaining_minutes": 0,
     "active_closure_ids": []
   }
 }
