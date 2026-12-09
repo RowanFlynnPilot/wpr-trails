@@ -48,13 +48,17 @@ PARAMS = {
 OUTPUT_PATH = Path("data/raw/dnr_state_trails.geojson")
 
 
-MAX_RETRIES = 4
+MAX_RETRIES = 6
 BACKOFF_SEC = 15.0
 
 
 def fetch() -> dict:
     """GET with retry. WI DNR's ArcGIS endpoint returns transient 500s
-    under load; see scrapers/dnr_ice_age.py for the same pattern.
+    under load. It also answers HTTP 200 with an error body, both for a query
+    it can't run (a renamed field, a retired layer) and when one of its
+    servers has lost its database: on Dec. 9, 2026 about half the answers to
+    this same query were refusals. So an error body is retried too, and the
+    last one is reported if it never clears.
     """
     last_err = None
     for attempt in range(1, MAX_RETRIES + 1):
@@ -75,7 +79,16 @@ def fetch() -> dict:
                 time.sleep(BACKOFF_SEC)
                 continue
             response.raise_for_status()
-            return response.json()
+            fc = response.json()
+            if "error" not in fc:
+                return fc
+            last_err = f"query refused: {fc['error']}"
+            print(
+                f"  WI DNR refused the query on attempt {attempt}/{MAX_RETRIES}; "
+                f"sleeping {BACKOFF_SEC:.0f}s",
+                flush=True,
+            )
+            time.sleep(BACKOFF_SEC)
         except requests.exceptions.RequestException as exc:
             last_err = str(exc)
             if attempt == MAX_RETRIES:
@@ -93,10 +106,6 @@ def fetch() -> dict:
 
 def main() -> None:
     fc = fetch()
-    # ArcGIS answers a query it can't run (a renamed field, a retired layer)
-    # with HTTP 200 and an error body.
-    if "error" in fc:
-        raise RuntimeError(f"DNR State Trail query was refused: {fc['error']}")
     features = fc.get("features", [])
     if not features:
         raise RuntimeError("DNR returned no State Trail features")
