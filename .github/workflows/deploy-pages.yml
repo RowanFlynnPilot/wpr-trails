@@ -7,12 +7,19 @@ name: Deploy Pages
 # Site URL after first deploy: https://rowanflynnpilot.github.io/wpr-trails/
 #
 # Triggers:
-# - push to main (covers human edits AND hourly/weekly data refresh commits)
+# - push to main (human edits)
+# - the end of an Hourly Conditions or Weekly Pipeline run. Their commits are
+#   pushed with the workflow's own token, and GitHub starts no workflow for
+#   such a push, so until Dec. 9, 2026 refreshed data reached the live page
+#   only when a person next pushed.
 # - manual dispatch from the Actions tab
 
 on:
   push:
     branches: [main]
+  workflow_run:
+    workflows: [Hourly Conditions, Weekly Pipeline]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -27,6 +34,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
