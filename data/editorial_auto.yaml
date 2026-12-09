@@ -9775,3 +9775,63 @@ osmway-halley-creek-bird-trail:
     mud_susceptibility: 'SSURGO: 5 mukeys, 3 poorly-drained / 0 well-drained (top
       class: Somewhat poorly drained)'
     drainage: modal soil texture from SSURGO hydrologic group
+osmway-the-nicolet-roche:
+  family_friendly: false
+  dog_policy: leashed
+  bike_allowed: false
+  parking: none
+  accessibility: varied
+  scenery_tags:
+  - water
+  seasonality:
+  - wildflower
+  mud_susceptibility: low
+  exposure: sheltered
+  drainage: sandy
+  notes: null
+  last_field_check: null
+  validated: false
+  _provenance:
+    scenery_tags: 'OSM: {''water'': 2} features within 100m'
+    parking: 'OSM: 0 amenity=parking within 300m'
+    dog_policy: WI public-land default; trail has no managing authority (OSM-only),
+      assumed public per regional pattern
+    accessibility: diff=moderate / 7.2mi / 565ft gain
+    exposure: 30% of sample points in OSM forest polygons
+    family_friendly: difficulty=moderate, length=7.2mi
+    seasonality: derived from activities + scenery_tags
+    bike_allowed: state-trail default; others conservative=false
+    mud_susceptibility: 'SSURGO: 12 mukeys, 0 poorly-drained / 12 well-drained (top
+      class: Well drained)'
+    drainage: modal soil texture from SSURGO hydrologic group
+osmway-wintergreen-loop-b:
+  family_friendly: true
+  dog_policy: leashed
+  bike_allowed: false
+  parking: large
+  accessibility: easy_terrain
+  scenery_tags:
+  - water
+  - wetland
+  seasonality:
+  - wildflower
+  - winter_xc
+  mud_susceptibility: low
+  exposure: sheltered
+  drainage: sandy
+  notes: null
+  last_field_check: null
+  validated: false
+  _provenance:
+    scenery_tags: 'OSM: {''water'': 1, ''wetland'': 1} features within 100m'
+    parking: 'OSM: 1 amenity=parking within 300m'
+    dog_policy: WI public-land default; trail has no managing authority (OSM-only),
+      assumed public per regional pattern
+    accessibility: "easy / 1.4mi / 84ft gain \u2014 gentle walking"
+    exposure: default for central WI; OSM forest data sparse (0%)
+    family_friendly: difficulty=easy, length=1.4mi
+    seasonality: derived from activities + scenery_tags
+    bike_allowed: state-trail default; others conservative=false
+    mud_susceptibility: 'SSURGO: 4 mukeys, 0 poorly-drained / 4 well-drained (top
+      class: Excessively drained)'
+    drainage: modal soil texture from SSURGO hydrologic group
