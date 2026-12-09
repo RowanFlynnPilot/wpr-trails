@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # the failure issue below
 
 jobs:
   rebuild:
@@ -92,3 +93,27 @@ jobs:
           done
           echo "Push failed after 3 attempts"
           exit 1
+
+      # The run failed every Sunday from late June to December 2026 and nobody
+      # was told. One open issue says so now, and closes itself on recovery.
+      - name: Close the failure issue after a recovery
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --repo "$GITHUB_REPOSITORY" --state open               --search "Weekly trail pipeline failed in:title" --json number --jq '.[].number'); do
+            gh issue close "$n" --repo "$GITHUB_REPOSITORY"               --comment "Recovered: the weekly pipeline succeeded on $(date -u +%Y-%m-%d)."
+          done
+
+      - name: Open (or update) the failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open             --search "Weekly trail pipeline failed in:title" --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY"               --body "Failed again $(date -u +%Y-%m-%d): $run_url"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY"               --title "Weekly trail pipeline failed ($(date -u +%Y-%m-%d))"               --body "The weekly trail refresh failed. A source (WI DNR, the Ice Age Trail Alliance layer, Overpass, Open Topo Data or USDA soils) may be down or may have changed shape. Nothing was committed, so the page keeps last week's trails; hourly conditions are not affected. The run retries next Sunday and this issue closes itself once one succeeds. Run: $run_url"
+          fi

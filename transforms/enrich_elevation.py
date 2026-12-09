@@ -71,14 +71,18 @@ def sample_along_line(coords: list, interval_m: float) -> Iterator:
 
 
 def all_samples(geom: dict) -> list:
-    """Sample points across either a LineString or MultiLineString."""
+    """Sample points for each piece of a LineString or MultiLineString.
+
+    Returns one list of points per piece, so nothing downstream measures
+    distance or climb across the gap between two pieces.
+    """
     if geom["type"] == "LineString":
-        return list(sample_along_line(geom["coordinates"], SAMPLE_INTERVAL_M))
+        return [list(sample_along_line(geom["coordinates"], SAMPLE_INTERVAL_M))]
     if geom["type"] == "MultiLineString":
-        points = []
-        for line_coords in geom["coordinates"]:
-            points.extend(sample_along_line(line_coords, SAMPLE_INTERVAL_M))
-        return points
+        return [
+            list(sample_along_line(line_coords, SAMPLE_INTERVAL_M))
+            for line_coords in geom["coordinates"]
+        ]
     raise ValueError(f"Unexpected geometry type: {geom['type']}")
 
 
@@ -129,26 +133,31 @@ def fetch_elevations(points: list) -> list:
 
 # --- Profile computation --------------------------------------------------
 
-def compute_profile(points: list, elevations: list) -> tuple:
+def compute_profile(pieces: list, elevations: list) -> tuple:
     """Return (profile, gain_m, max_m, min_m).
 
-    profile: list of [distance_from_start_m, elevation_m] pairs.
+    pieces: one list of points per piece of the trail; elevations: one value
+    per point, in the same order.
+    profile: list of [distance_along_trail_m, elevation_m] pairs. Distance
+    and climb are counted inside each piece only: the gap between two pieces
+    of a trail is not trail, and the pieces aren't in walking order.
     gain_m: cumulative ascent (sum of positive deltas).
     """
-    if len(points) != len(elevations):
+    if sum(len(points) for points in pieces) != len(elevations):
         raise ValueError("points and elevations length mismatch")
 
-    profile = [[0.0, elevations[0]]]
+    profile = []
     cumulative = 0.0
-    for i in range(1, len(points)):
-        (x1, y1), (x2, y2) = points[i - 1], points[i]
-        cumulative += haversine_m(y1, x1, y2, x2)
-        profile.append([cumulative, elevations[i]])
-
-    gain = sum(
-        max(0.0, elevations[i] - elevations[i - 1])
-        for i in range(1, len(elevations))
-    )
+    gain = 0.0
+    k = 0
+    for points in pieces:
+        for i, (x, y) in enumerate(points):
+            if i > 0:
+                px, py = points[i - 1]
+                cumulative += haversine_m(py, px, y, x)
+                gain += max(0.0, elevations[k] - elevations[k - 1])
+            profile.append([cumulative, elevations[k]])
+            k += 1
     return profile, gain, max(elevations), min(elevations)
 
 
@@ -181,11 +190,12 @@ def estimate_difficulty(length_m: float, gain_m: float) -> str:
 
 def enrich_trail(trail: dict) -> int:
     """Populate elevation_* fields on a trail dict in place. Returns sample count."""
-    samples = all_samples(trail["geometry"])
+    pieces = all_samples(trail["geometry"])
+    samples = [point for points in pieces for point in points]
     if not samples:
         raise RuntimeError(f"No samples produced for {trail['id']}")
     elevations = fetch_elevations(samples)
-    profile, gain, hi, lo = compute_profile(samples, elevations)
+    profile, gain, hi, lo = compute_profile(pieces, elevations)
     trail["attributes"]["elevation_gain_m"] = round(gain, 1)
     trail["attributes"]["elevation_max_m"] = round(hi, 1)
     trail["attributes"]["elevation_min_m"] = round(lo, 1)

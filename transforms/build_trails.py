@@ -322,6 +322,41 @@ ROAD_NAME_SUFFIXES = (
 
 MIN_WAY_LENGTH_M = 1000  # below this, more likely a sidewalk / connector than a trail
 
+# Ways that share a name are one trail only when they sit near each other.
+# "Cliffhanger" is a bike trail in two county forests 160 miles apart; merged,
+# it was one pin in between. Long linear trails do break for a few km where
+# they follow a road, so the gap allowed is generous.
+SAME_TRAIL_GAP_M = 5000
+
+
+def split_by_place(lines: list) -> list:
+    """Group line indexes so that pieces within SAME_TRAIL_GAP_M chain together.
+
+    Returns lists of indexes, the longest group first.
+    """
+    squash = math.cos(math.radians(45))  # a degree of longitude at this latitude
+    flat = [LineString([(x * squash, y) for x, y in line.coords]) for line in lines]
+    parent = list(range(len(lines)))
+
+    def root(i: int) -> int:
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    for i in range(len(flat)):
+        for j in range(i + 1, len(flat)):
+            if flat[i].distance(flat[j]) * 111000 <= SAME_TRAIL_GAP_M:
+                parent[root(i)] = root(j)
+
+    groups: dict = {}
+    for i in range(len(lines)):
+        groups.setdefault(root(i), []).append(i)
+    return sorted(
+        groups.values(),
+        key=lambda idxs: -sum(length_m(lines[i]) for i in idxs),
+    )
+
 
 def _looks_like_road(name: str) -> bool:
     """Quick heuristic: name suffixed with a road-class word."""
@@ -387,11 +422,44 @@ def derive_named_way_activities(tags: dict) -> list:
     return sorted(set(activities))
 
 
+def _named_way_groups(by_name: dict) -> Iterable[tuple]:
+    """Yield (name, ways, trail_id) for each place a name is used.
+
+    trail_id(name, counties) hands out the id when the caller decides to keep
+    the group: the first one kept gets osmway-<name>, a later one with the
+    same slug (another place, or a name that differs only in capitals)
+    osmway-<name>-<county>, numbered if that is taken too.
+    """
+    taken: set = set()
+
+    def trail_id(name: str, counties: list) -> str:
+        base = f"osmway-{slugify(name)}"
+        if base in taken:
+            base = f"{base}-{counties[0]}"
+        candidate, n = base, 2
+        while candidate in taken:
+            candidate = f"{base}-{n}"
+            n += 1
+        taken.add(candidate)
+        return candidate
+
+    for name, all_ways in by_name.items():
+        lines = [
+            LineString([(pt["lon"], pt["lat"]) for pt in w["geometry"]])
+            for w in all_ways
+        ]
+        for idxs in split_by_place(lines):
+            yield name, [all_ways[i] for i in idxs], trail_id
+
+
 def build_from_osm_named_ways(
     elements: list,
     excluded_names: set,
 ) -> Iterable[dict]:
-    """Group ways by name, merge geometry, yield trail records.
+    """Group ways by name and place, merge geometry, yield trail records.
+
+    The longest group under a name keeps the plain id (osmway-<name>); any
+    other place with the same name gets its county added.
 
     excluded_names: lowercased names already covered by State Trail or OSM
     relation sources, to avoid double-counting popular trails that exist in
@@ -414,7 +482,7 @@ def build_from_osm_named_ways(
             continue
         by_name.setdefault(name, []).append(el)
 
-    for name, ways in by_name.items():
+    for name, ways, trail_id in _named_way_groups(by_name):
         lines = [
             LineString([(pt["lon"], pt["lat"]) for pt in w["geometry"]])
             for w in ways
@@ -432,9 +500,14 @@ def build_from_osm_named_ways(
         activities = derive_named_way_activities(sample_tags)
         if not activities:
             continue
+        # A place outside the coverage counties is dropped here, before it
+        # can take the plain id from the one inside them.
+        counties = counties_for(geom_mapping)
+        if not counties:
+            continue
 
         yield {
-            "id": f"osmway-{slugify(name)}",
+            "id": trail_id(name, counties),
             "name": name,
             "activities": sorted(set(activities)),
             "sources": {
@@ -456,7 +529,7 @@ def build_from_osm_named_ways(
                 "is_loop": False,
                 "osm_network_class": sample_tags.get("network"),
                 "blaze_color": sample_tags.get("colour") or sample_tags.get("color"),
-                "counties": counties_for(geom_mapping),
+                "counties": counties,
                 "park": None,
                 "managing_authority": sample_tags.get("operator") or "Unknown",
             },
