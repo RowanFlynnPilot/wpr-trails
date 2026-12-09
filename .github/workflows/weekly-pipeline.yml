@@ -15,10 +15,9 @@ permissions:
 jobs:
   rebuild:
     runs-on: ubuntu-latest
-    # Overpass-bound enrichment scales with trail count. At 342 trails the
-    # trailheads pass takes ~28 min at the polite 5s rate-limit when Overpass
-    # is well, and hours when it is not: on Dec. 8, 2026 it needed 2.5 hours
-    # for the first 100 trails. 240 leaves room for a slow Sunday.
+    # The auto-editorial pass asks Overpass once per new trail, at a polite 5s
+    # rate-limit when Overpass is well and with waits of up to 8 minutes when
+    # it is not (Dec. 8, 2026). 240 leaves room for a slow Sunday.
     timeout-minutes: 240
     steps:
       - name: Checkout
@@ -58,9 +57,12 @@ jobs:
         run: python -m transforms.enrich_editorial_auto
 
       - name: Snap trailhead coords
-        # One Overpass query per trail for nearby amenity=parking, snapped
-        # to the trail endpoint closest to the parking. ~6 min total.
-        run: python -m transforms.enrich_trailheads
+        # Matches each trail to the parking in osm_parking.json, snapped to
+        # the trail endpoint closest to the parking. One Overpass request for
+        # the parking around every built trail, then seconds.
+        run: |
+          python -m scrapers.osm_parking
+          python -m transforms.enrich_trailheads
 
       - name: Commit refreshed outputs
         run: |

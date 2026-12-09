@@ -76,6 +76,8 @@ python -m transforms.build_trails
 python -m transforms.enrich_elevation
 python -m scrapers.usda_ssurgo           # depends on built trails
 python -m transforms.enrich_editorial_auto
+python -m scrapers.osm_parking           # every parking lot around the built trails
+python -m transforms.enrich_trailheads   # matches trails to osm_parking.json
 ```
 
 Hourly (fast data):

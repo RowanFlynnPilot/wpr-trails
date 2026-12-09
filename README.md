@@ -43,6 +43,8 @@ python -m scrapers.osm_landcover              # ~1 min, 6500+ forest polygons
 python -m transforms.build_trails
 python -m transforms.enrich_elevation         # ~3 min, samples 10K+ points
 python -m transforms.enrich_editorial_auto    # ~10 min, OSM features per trail
+python -m scrapers.osm_parking                # every parking lot around the built trails
+python -m transforms.enrich_trailheads        # seconds, nearest parking per trail
 ```
 
 **Hourly** — fast-changing data + scoring
@@ -61,6 +63,7 @@ python -m transforms.build_scores
 | Census TIGERweb | 6-county polygon boundaries | One-time |
 | OpenStreetMap (Overpass API) | Named hiking-route relations | Weekly |
 | Ice Age Trail Alliance ArcGIS (official existing-sections layer) | Authoritative IAT segments | Weekly |
+| OpenStreetMap (Overpass API) | Every parking lot around the built trails, for trailheads | Weekly |
 | WI DNR ArcGIS REST (State Trail layer) | State recreational trails + activity codes | Weekly |
 | Open Topo Data (USGS 3DEP NED10m) | Per-point elevation for profile + gain | Weekly |
 | NWS API (forecast + observations) | Forecast, recent precip from KCWA | Hourly |
@@ -139,7 +142,7 @@ Outputs land in `data/processed/`:
 ## Data attribution
 
 Trail and basemap data:
-- **OpenStreetMap contributors** — hiking routes and landcover polygons,
+- **OpenStreetMap contributors** — hiking routes, parking and landcover polygons,
   via Overpass API. Data made available under
   [ODbL](https://opendatacommons.org/licenses/odbl/). Any frontend or
   published output of this project must credit OpenStreetMap visibly.

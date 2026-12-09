@@ -1,13 +1,13 @@
 """Snap a trailhead coordinate onto each trail using nearby OSM parking.
 
-For every trail in data/processed/trails/, queries Overpass for any
-amenity=parking within TRAILHEAD_SEARCH_RADIUS_M of the trail line. Picks the
+Reads every amenity=parking around the built trails from data/raw/osm_parking.json
+(scrapers/osm_parking.py) and, for every trail in data/processed/trails/, keeps
+the parking within TRAILHEAD_SEARCH_RADIUS_M of the trail line. Picks the
 parking closest to any trail endpoint and writes the matching endpoint into
-the trail's derived.trailhead_coords (lng, lat).
+the trail's derived.trailhead_coords (lng, lat), or null when there is none.
 
-Trail JSONs that already have a non-null trailhead_coords are skipped, so the
-script is resume-safe and idempotent. To force a refresh, set the field back
-to null in the trail JSON before running.
+Every trail is matched on every run: it costs no requests, and a trail whose
+parking lot was added to or removed from OSM picks that up.
 
 Also writes derived.parking_distance_m so reviewers can see how far the
 nearest lot actually is.
@@ -18,11 +18,14 @@ import math
 import time
 from pathlib import Path
 
-from scrapers import overpass
+from shapely.geometry import Point, shape
+from shapely.ops import transform
+
 from transforms.build_index import write_index
 
 TRAILS_DIR = Path("data/processed/trails")
 INDEX_PATH = Path("data/processed/index.json")
+PARKING_PATH = Path("data/raw/osm_parking.json")
 
 TRAILHEAD_SEARCH_RADIUS_M = 500   # parking must be within this distance of trail line
 MAX_TRAILHEAD_DISTANCE_M = 1500   # if nearest parking is farther from any trail endpoint
@@ -30,8 +33,7 @@ MAX_TRAILHEAD_DISTANCE_M = 1500   # if nearest parking is farther from any trail
                                   # linear trails like Wiouwash have parking miles away
                                   # from any endpoint but countless road-crossing access
                                   # points in between
-SAMPLE_COUNT = 10                 # points along trail used for "around:" query
-RATE_LIMIT_SEC = 5.0              # Overpass fair-use
+M_PER_DEG = 111320.0              # meters in a degree of latitude
 
 
 def _haversine_m(a: tuple, b: tuple) -> float:
@@ -60,44 +62,42 @@ def trail_endpoints(geom: dict) -> list:
     raise ValueError(f"Unexpected geometry type: {geom['type']}")
 
 
-def _sample_along(coords: list, n: int = SAMPLE_COUNT) -> list:
-    if len(coords) <= n:
-        return list(coords)
-    step = len(coords) / n
-    return [coords[int(i * step)] for i in range(n)]
+def load_parking() -> list:
+    """Return [(lng, lat), ...] for every parking lot around the trails.
 
-
-def trail_sample_points(geom: dict) -> list:
-    if geom["type"] == "LineString":
-        return _sample_along(geom["coordinates"])
-    if geom["type"] == "MultiLineString":
-        flat = [c for line in geom["coordinates"] for c in line]
-        return _sample_along(flat)
-    raise ValueError(f"Unexpected geometry type: {geom['type']}")
-
-
-def fetch_parking_near(trail: dict) -> list:
-    """Return [(lng, lat), ...] for amenity=parking features near the trail.
-
-    Ways use their tag-provided center; nodes use their own coords.
+    Ways use their center; nodes use their own coords.
     """
-    points = trail_sample_points(trail["geometry"])
-    around = ",".join(f"{lat},{lng}" for lng, lat in points)
-    near = f"around:{TRAILHEAD_SEARCH_RADIUS_M},{around}"
-    q = f"""[out:json][timeout:90];
-    (
-      node["amenity"="parking"]({near});
-      way["amenity"="parking"]({near});
-    );
-    out center tags;"""
-
+    if not PARKING_PATH.exists():
+        raise FileNotFoundError(f"{PARKING_PATH} missing - run scrapers/osm_parking.py first")
     parking = []
-    for el in overpass.post(q).get("elements", []):
+    for el in json.loads(PARKING_PATH.read_text())["elements"]:
         if el["type"] == "node":
             parking.append((el["lon"], el["lat"]))
         elif el["type"] == "way" and "center" in el:
             parking.append((el["center"]["lon"], el["center"]["lat"]))
+    if not parking:
+        raise RuntimeError(f"No parking in {PARKING_PATH}")
     return parking
+
+
+def parking_near(trail: dict, parking: list) -> list:
+    """Return the parking within TRAILHEAD_SEARCH_RADIUS_M of the trail line.
+
+    Distances are measured on a flat grid in meters, scaled at the trail's own
+    latitude; over 500 m the error is well under a meter.
+    """
+    west, south, east, north = trail["derived"]["bbox"]
+    kx = M_PER_DEG * math.cos(math.radians((south + north) / 2))
+    line = transform(lambda x, y: (x * kx, y * M_PER_DEG), shape(trail["geometry"]))
+    pad_y = TRAILHEAD_SEARCH_RADIUS_M / M_PER_DEG
+    pad_x = TRAILHEAD_SEARCH_RADIUS_M / kx
+    return [
+        (lng, lat)
+        for lng, lat in parking
+        if west - pad_x <= lng <= east + pad_x
+        and south - pad_y <= lat <= north + pad_y
+        and line.distance(Point(lng * kx, lat * M_PER_DEG)) <= TRAILHEAD_SEARCH_RADIUS_M
+    ]
 
 
 def pick_trailhead(endpoints: list, parking: list) -> tuple:
@@ -123,43 +123,38 @@ def main() -> None:
     if not trail_files:
         raise FileNotFoundError(f"No trails in {TRAILS_DIR} - run build_trails first")
 
+    parking = load_parking()
     print(f"Snapping trailheads for {len(trail_files)} trails")
     started = time.time()
     set_count = 0
-    skipped_existing = 0
     no_parking = 0
 
     for i, tp in enumerate(trail_files, 1):
         trail = json.loads(tp.read_text())
-        if trail["derived"].get("trailhead_coords") is not None:
-            skipped_existing += 1
-            continue
-
-        parking = fetch_parking_near(trail)
-        endpoints = trail_endpoints(trail["geometry"])
-        coords, dist_m = pick_trailhead(endpoints, parking)
+        coords, dist_m = pick_trailhead(
+            trail_endpoints(trail["geometry"]), parking_near(trail, parking)
+        )
+        label = f"  [{i:3d}/{len(trail_files)}] {trail['name'][:50]:50s}  "
         if coords is None:
             no_parking += 1
-            print(
-                f"  [{i:3d}/{len(trail_files)}] {trail['name'][:50]:50s}  "
-                f"(no parking within {TRAILHEAD_SEARCH_RADIUS_M}m)"
-            )
+            print(f"{label}(no parking within {TRAILHEAD_SEARCH_RADIUS_M}m)")
         elif dist_m > MAX_TRAILHEAD_DISTANCE_M:
+            coords = None
             no_parking += 1
             print(
-                f"  [{i:3d}/{len(trail_files)}] {trail['name'][:50]:50s}  "
-                f"(nearest parking {dist_m}m away — skipping, exceeds {MAX_TRAILHEAD_DISTANCE_M}m)"
+                f"{label}(nearest parking {dist_m}m away — skipping, "
+                f"exceeds {MAX_TRAILHEAD_DISTANCE_M}m)"
             )
         else:
-            trail["derived"]["trailhead_coords"] = coords
-            trail["derived"]["parking_distance_m"] = dist_m
-            tp.write_text(json.dumps(trail, indent=2))
             set_count += 1
-            print(
-                f"  [{i:3d}/{len(trail_files)}] {trail['name'][:50]:50s}  "
-                f"trailhead set, {dist_m}m to parking"
-            )
-        time.sleep(RATE_LIMIT_SEC)
+            print(f"{label}trailhead set, {dist_m}m to parking")
+
+        trail["derived"]["trailhead_coords"] = coords
+        if coords is None:
+            trail["derived"].pop("parking_distance_m", None)
+        else:
+            trail["derived"]["parking_distance_m"] = dist_m
+        tp.write_text(json.dumps(trail, indent=2))
 
     print("\nRebuilding index.json with trailhead_coords...")
     write_index(TRAILS_DIR, INDEX_PATH)
@@ -167,8 +162,7 @@ def main() -> None:
     elapsed = time.time() - started
     print(
         f"\nDone in {elapsed:.0f}s: "
-        f"{set_count} set, {skipped_existing} already had one, "
-        f"{no_parking} had no parking within {TRAILHEAD_SEARCH_RADIUS_M}m"
+        f"{set_count} set, {no_parking} with no parking close enough"
     )
 
 
