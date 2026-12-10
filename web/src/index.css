@@ -116,6 +116,13 @@ body {
   flex-shrink: 0;
 }
 
+.chrome-bar__names {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
 .chrome-bar__logo {
   font-family: var(--font-display);
   font-weight: 900;
@@ -148,14 +155,24 @@ body {
 }
 
 @media (max-width: 639px) {
+  /* One row on a phone: the tool's name sits under the wordmark, and the
+     "updated" stamp gives way to the conditions banner's own "as of" line. */
   .chrome-bar {
     padding: var(--space-xs) var(--space-sm);
-    flex-wrap: wrap;
   }
+  .chrome-bar__names {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .chrome-bar__divider,
   .chrome-bar__updated {
-    width: 100%;
-    text-align: center;
-    padding-top: 2px;
+    display: none;
+  }
+  .chrome-bar__section-name {
+    font-size: 0.65rem;
+    line-height: 1.2;
+    white-space: nowrap;
   }
 }
 

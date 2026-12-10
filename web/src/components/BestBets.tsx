@@ -165,35 +165,80 @@ export function BestBetsList({ bets, weekend, selectedId, onSelect, sunDown, fil
   );
 }
 
-/** Phone version: a strip of cards along the bottom of the map. */
-export function BestBetsStrip({ bets, onSelect, sunDown }: Pick<Props, "bets" | "onSelect" | "sunDown">) {
-  if (bets.length === 0) return null;
+/** Phone version: a strip of cards along the bottom of the map, today's or the weekend's. */
+export function BestBetsStrip({
+  bets,
+  weekend,
+  onSelect,
+  sunDown,
+}: Pick<Props, "bets" | "weekend" | "onSelect" | "sunDown">) {
+  const [tab, setTab] = useState<"today" | "weekend">("today");
+  const showWeekend = tab === "weekend" && weekend !== null;
+  const cards = showWeekend
+    ? weekend.picks.map((p) => ({
+        id: p.trail_id,
+        name: p.name,
+        score: p.score,
+        meta: `${miles(p.length_m)} · ${p.drive_minutes_from_wausau} min from Wausau`,
+        why: p.why,
+      }))
+    : bets.map(({ trail, ranked }) => ({
+        id: trail.id,
+        name: trail.name,
+        score: ranked.score,
+        meta: `${miles(trail.length_m)} · ${trail.drive_minutes_from_wausau} min from Wausau`,
+        why: whyLine(ranked, sunDown),
+      }));
+  if (cards.length === 0) return null;
   return (
     <section
-      aria-label="Best bets today"
+      aria-label="Best bets"
       className="best-bets-strip absolute inset-x-0 bottom-5 z-[500] sm:hidden"
     >
-      <h2 className="px-3 pb-1 font-display text-sm font-black text-wpr-ink [text-shadow:0_0_4px_#fff,0_0_4px_#fff,0_0_4px_#fff]">
-        Best bets today
-      </h2>
-      <ol className="flex snap-x snap-mandatory gap-2 overflow-x-auto px-3 pb-2">
-        {bets.map(({ trail, ranked }) => (
-          <li key={trail.id} className="w-[78%] shrink-0 snap-start">
+      <div className="flex items-center justify-between px-3 pb-1.5">
+        <h2 className="font-display text-sm font-black text-wpr-ink [text-shadow:0_0_4px_#fff,0_0_4px_#fff,0_0_4px_#fff]">
+          Best bets
+        </h2>
+        {weekend && (
+          <div className="flex rounded-full border border-wpr-rule bg-white p-0.5 text-xs shadow-sm" role="tablist">
+            {(
+              [
+                ["today", "Today"],
+                ["weekend", weekend.day],
+              ] as const
+            ).map(([key, label]) => (
+              <button
+                key={key}
+                type="button"
+                role="tab"
+                aria-selected={tab === key}
+                onClick={() => setTab(key)}
+                className={
+                  "rounded-full px-3 py-1 font-semibold " +
+                  (tab === key ? "bg-wpr-teal text-white" : "text-wpr-ink-light")
+                }
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+      {/* The key puts the strip back at its first card when the tab changes. */}
+      <ol key={tab} className="flex snap-x snap-mandatory gap-2 overflow-x-auto px-3 pb-2">
+        {cards.map((c) => (
+          <li key={c.id} className="w-[78%] shrink-0 snap-start">
             <button
               type="button"
-              onClick={() => onSelect(trail.id)}
+              onClick={() => onSelect(c.id)}
               className="flex h-full w-full items-start gap-3 rounded-lg border border-wpr-rule bg-white p-3 text-left shadow-md"
             >
-              <ScoreBadge score={ranked.score} />
+              <ScoreBadge score={c.score} />
               <span className="min-w-0">
-                <span className="block truncate text-sm font-bold text-wpr-ink">
-                  {trail.name}
-                </span>
-                <span className="block text-xs text-wpr-ink-light">
-                  {miles(trail.length_m)} · {trail.drive_minutes_from_wausau} min from Wausau
-                </span>
+                <span className="block truncate text-sm font-bold text-wpr-ink">{c.name}</span>
+                <span className="block text-xs text-wpr-ink-light">{c.meta}</span>
                 <span className="mt-0.5 line-clamp-2 block text-xs leading-snug text-wpr-ink-muted">
-                  {whyLine(ranked, sunDown)}
+                  {c.why}
                 </span>
               </span>
             </button>

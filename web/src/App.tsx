@@ -151,7 +151,7 @@ export default function App() {
                 hoverFraction={hoverFraction}
                 onSelect={select}
               />
-              {!selectedId && <BestBetsStrip bets={bets} onSelect={select} sunDown={sunDown} />}
+              {!selectedId && <BestBetsStrip bets={bets} weekend={weekend} onSelect={select} sunDown={sunDown} />}
               {scoresState.status === "ready" && (
                 <WeatherBanner
                   conditions={scoresState.scores.conditions_summary}

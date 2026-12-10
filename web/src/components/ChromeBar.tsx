@@ -30,9 +30,11 @@ export default function ChromeBar({ updatedAt, onMenuClick }: Props) {
             src={`${import.meta.env.BASE_URL}logo-32.png`}
             alt="Wausau Pilot & Review"
           />
-          <span className="chrome-bar__logo">Wausau Pilot &amp; Review</span>
-          <span className="chrome-bar__divider" />
-          <span className="chrome-bar__section-name">Trail Conditions</span>
+          <span className="chrome-bar__names">
+            <span className="chrome-bar__logo">Wausau Pilot &amp; Review</span>
+            <span className="chrome-bar__divider" />
+            <span className="chrome-bar__section-name">Trail Conditions</span>
+          </span>
         </a>
       </div>
       {updatedAt && (
