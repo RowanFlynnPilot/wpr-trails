@@ -58,13 +58,14 @@ def daylight_remaining_minutes(now: datetime) -> int:
 
     Good enough for filtering "is there time for this hike" - within a few minutes.
     """
-    h_deg = half_day_degrees(now.timetuple().tm_yday)
-    # Solar noon (UTC) at Wausau longitude
-    solar_noon_utc_hour = 12 - WAUSAU_LNG / 15
-    sunset_utc_hour = solar_noon_utc_hour + h_deg / 15
-    midnight_utc = now.replace(hour=0, minute=0, second=0, microsecond=0)
-    sunset_utc = midnight_utc + timedelta(hours=sunset_utc_hour)
-    remaining = (sunset_utc - now).total_seconds() / 60
+    # Work in Wausau's solar time, where the sun is highest at 12:00, so the
+    # day in question is Wausau's own. On the UTC date, 6 p.m. Central is
+    # already tomorrow, and the evening counted tomorrow's sunset as still ahead.
+    solar_now = now.astimezone(timezone.utc) + timedelta(hours=WAUSAU_LNG / 15)
+    h_deg = half_day_degrees(solar_now.timetuple().tm_yday)
+    solar_midnight = solar_now.replace(hour=0, minute=0, second=0, microsecond=0)
+    sunset = solar_midnight + timedelta(hours=12 + h_deg / 15)
+    remaining = (sunset - solar_now).total_seconds() / 60
     return max(0, int(remaining))
 
 
