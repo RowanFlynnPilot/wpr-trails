@@ -9,6 +9,12 @@ page. A trail picked for any of the last three weekends sits this one out,
 so the list is not the same five closest trails every week;
 data/weekend_history.json remembers the picks.
 
+The block ends with a sponsor line from data/sponsor.json. Its "newsletter"
+slot is null while the placement is open, which prints the "sponsorship
+available" line; sell it by filling the slot:
+  {"newsletter": {"name": "...", "url": "https://...", "tagline": "..."}}
+(tagline optional).
+
 Writes data/processed/weekend.json (for the page) and
 data/processed/weekend.html (an email-safe block for the newsletter).
 """
@@ -16,6 +22,7 @@ data/processed/weekend.html (an email-safe block for the newsletter).
 import json
 from datetime import date, timedelta
 from html import escape
+from urllib.parse import quote, urlsplit
 from pathlib import Path
 
 from transforms.build_scores import (
@@ -29,12 +36,17 @@ from transforms.score import score_trail
 
 CONDITIONS_PATH = Path("data/processed/conditions.json")
 HISTORY_PATH = Path("data/weekend_history.json")
+SPONSOR_PATH = Path("data/sponsor.json")
 JSON_PATH = Path("data/processed/weekend.json")
 HTML_PATH = Path("data/processed/weekend.html")
 
 PICKS = 5
 WEEKS_OUT = 3            # a picked trail sits out this many following weekends
 PAGE_URL = "https://rowanflynnpilot.github.io/wpr-trails/"
+# Where an open slot sends a prospect: the same address as the page's sponsor strip.
+INQUIRY_EMAIL = "rowan.flynn@wausaupilotandreview.com"
+INQUIRY_SUBJECT = "Sponsorship inquiry: weekend trail picks"
+UTM = "utm_source=wausaupilotandreview&utm_medium=newsletter&utm_campaign=trail-picks"
 
 # The page's bands and colors (web/src/lib/conditions.ts); change both together.
 BANDS = ((80, "Good", "#2f7d4f"), (65, "Fair", "#d08b17"), (0, "Poor", "#b3402e"))
@@ -66,7 +78,37 @@ def miles(length_m: float) -> str:
     return f"{mi:.1f}" if mi < 10 else f"{mi:.0f}"
 
 
-def render_html(weekend: dict, picks: list) -> str:
+def sponsor_row(sponsor: dict | None) -> str:
+    """The block's last row: who presents the picks, or that the placement is open."""
+    label = "font-family:Arial,Helvetica,sans-serif;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#78716c;"
+    text = "font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#44403c;"
+    if sponsor is None:
+        href = f"mailto:{INQUIRY_EMAIL}?subject={quote(INQUIRY_SUBJECT)}"
+        body = (
+            f'<div style="{label}">Sponsorship available</div>'
+            f'<div style="{text}">Put your business in front of local trail users each week. '
+            f'<a href="{href}" style="color:#0d7377;font-weight:bold;text-decoration:none;">Reach out &rarr;</a></div>'
+        )
+    else:
+        url = sponsor["url"]
+        if urlsplit(url).scheme != "https":
+            raise ValueError(f"Sponsor url must start with https://: {url!r}")
+        url += ("&" if urlsplit(url).query else "?") + UTM
+        tagline = f'<div style="{text}">{escape(sponsor["tagline"])}</div>' if sponsor.get("tagline") else ""
+        body = (
+            f'<div style="{label}">Presented by</div>'
+            f'<a href="{escape(url)}" rel="noopener noreferrer sponsored" style="font-family:Georgia,serif;font-size:17px;font-weight:bold;color:#1c1917;text-decoration:none;">{escape(sponsor["name"])}</a>'
+            f'{tagline}'
+        )
+    return f"""
+  <tr>
+    <td colspan="2" style="padding:12px 0 0 0;">
+      <div style="padding:10px 12px;background:#f5f0e8;border-top:3px solid #0d7377;">{body}</div>
+    </td>
+  </tr>"""
+
+
+def render_html(weekend: dict, picks: list, sponsor: dict | None) -> str:
     period = weekend["period"]
     rows = "".join(
         f"""
@@ -94,7 +136,7 @@ def render_html(weekend: dict, picks: list) -> str:
     <td colspan="2" style="padding:12px 0 0 0;border-top:1px solid #d6d0c4;font-family:Arial,Helvetica,sans-serif;font-size:14px;">
       <a href="{PAGE_URL}" style="color:#0d7377;font-weight:bold;text-decoration:none;">See today&rsquo;s conditions on every trail &rarr;</a>
     </td>
-  </tr>
+  </tr>{sponsor_row(sponsor)}
 </table>
 """
 
@@ -160,7 +202,8 @@ def main() -> None:
     }, indent=2))
     # Pasted into an email, the block has no charset of its own: keep it ASCII,
     # with anything else as a numbered entity.
-    html = render_html(weekend, picks).encode("ascii", "xmlcharrefreplace").decode("ascii")
+    sponsor = json.loads(SPONSOR_PATH.read_text(encoding="utf-8"))["newsletter"]
+    html = render_html(weekend, picks, sponsor).encode("ascii", "xmlcharrefreplace").decode("ascii")
     HTML_PATH.write_text(html, encoding="ascii")
 
     print(f"Weekend picks for {weekend['day']} {weekend['date']} "
