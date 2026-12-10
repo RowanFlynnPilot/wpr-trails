@@ -8,22 +8,15 @@ uses it for rain due between now and Saturday.
 import json
 from pathlib import Path
 
-import requests
+from scrapers.nws import get_json
 
-USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
 # Same gridpoint as scrapers/nws_forecast.py.
 NWS_GRIDPOINT_URL = "https://api.weather.gov/gridpoints/GRB/25,50"
 OUTPUT_PATH = Path("data/raw/nws_gridpoint.json")
 
 
 def fetch() -> dict:
-    response = requests.get(
-        NWS_GRIDPOINT_URL,
-        headers={"User-Agent": USER_AGENT, "Accept": "application/geo+json"},
-        timeout=30,
-    )
-    response.raise_for_status()
-    return response.json()
+    return get_json(NWS_GRIDPOINT_URL)
 
 
 def main() -> None:

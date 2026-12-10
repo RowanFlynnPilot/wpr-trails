@@ -11,9 +11,8 @@ https://api.weather.gov/zones?type=county&area=WI
 import json
 from pathlib import Path
 
-import requests
+from scrapers.nws import get_json
 
-USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
 
 # County-zone codes for the 6 target counties (verified against NWS zone catalog)
 COUNTY_ZONES = {
@@ -30,14 +29,7 @@ OUTPUT_PATH = Path("data/raw/nws_alerts.json")
 
 
 def fetch() -> dict:
-    response = requests.get(
-        ALERTS_URL,
-        params={"zone": ",".join(COUNTY_ZONES.values())},
-        headers={"User-Agent": USER_AGENT, "Accept": "application/geo+json"},
-        timeout=30,
-    )
-    response.raise_for_status()
-    return response.json()
+    return get_json(ALERTS_URL, {"zone": ",".join(COUNTY_ZONES.values())})
 
 
 def main() -> None:

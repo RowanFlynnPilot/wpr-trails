@@ -7,23 +7,15 @@ KCWA is the nearest ASOS station to Wausau with reliable hourly precip reporting
 import json
 from pathlib import Path
 
-import requests
+from scrapers.nws import get_json
 
-USER_AGENT = "wpr-trails/0.1 (https://github.com/RowanFlynnPilot/wpr-trails)"
 STATION = "KCWA"
 OBSERVATIONS_URL = f"https://api.weather.gov/stations/{STATION}/observations"
 OUTPUT_PATH = Path("data/raw/nws_observations.json")
 
 
 def fetch() -> dict:
-    response = requests.get(
-        OBSERVATIONS_URL,
-        params={"limit": 80},
-        headers={"User-Agent": USER_AGENT, "Accept": "application/geo+json"},
-        timeout=30,
-    )
-    response.raise_for_status()
-    return response.json()
+    return get_json(OBSERVATIONS_URL, {"limit": 80})
 
 
 def main() -> None:
