@@ -4,6 +4,7 @@ import { useScores } from "./hooks/useScores";
 import { useTrail } from "./hooks/useTrail";
 import { useFavorites } from "./hooks/useFavorites";
 import { useLines } from "./hooks/useLines";
+import { useWeekend } from "./hooks/useWeekend";
 import { bestBets } from "./lib/conditions";
 import { BestBetsList, BestBetsStrip } from "./components/BestBets";
 import FilterBar, { LENGTH_MAX_MI, type FilterState } from "./components/FilterBar";
@@ -31,11 +32,15 @@ export default function App() {
   const scoresState = useScores();
   const { favorites, isFavorite, toggle: toggleFavorite } = useFavorites();
   const [filters, setFilters] = useState<FilterState>(INITIAL_FILTERS);
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  // A link from the newsletter opens straight on its trail: ?trail=<id>
+  const [selectedId, setSelectedId] = useState<string | null>(() =>
+    new URLSearchParams(window.location.search).get("trail"),
+  );
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [hoverFraction, setHoverFraction] = useState<number | null>(null);
   const trailState = useTrail(selectedId);
   const lines = useLines();
+  const weekend = useWeekend();
 
   const allTrails = indexState.status === "ready" ? indexState.trails : [];
 
@@ -111,9 +116,11 @@ export default function App() {
           onClose={() => setSidebarOpen(false)}
           onPickRandom={pickRandom}
           randomDisabled={filtered.length === 0}
+          onReset={() => setFilters(INITIAL_FILTERS)}
           lead={
             <BestBetsList
               bets={bets}
+              weekend={weekend}
               selectedId={selectedId}
               onSelect={select}
               sunDown={sunDown}

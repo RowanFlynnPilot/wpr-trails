@@ -1,0 +1,70 @@
+{
+  "computed_at": "2026-12-10T00:09:18.423732+00:00",
+  "day": "Saturday",
+  "date": "2026-12-12",
+  "forecast": {
+    "name": "Saturday",
+    "start_time": "2026-12-12T06:00:00-06:00",
+    "end_time": "2026-12-12T18:00:00-06:00",
+    "is_daytime": true,
+    "temp_f": 46,
+    "wind_mph_low": 8.0,
+    "wind_mph_high": 13.0,
+    "precip_chance": 16,
+    "short_forecast": "Partly Sunny then Slight Chance Light Rain"
+  },
+  "forecast_precip_in": 0.02,
+  "rain_forecast_through": "2026-12-12T18:00:00+00:00",
+  "picks": [
+    {
+      "trail_id": "osm-yellow-trail",
+      "name": "Yellow Trail",
+      "score": 91.7,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 7664.0,
+      "drive_minutes_from_wausau": 6,
+      "why": "Trail should be dry \u00b7 Open trail, comfortable today \u00b7 Good winter trail"
+    },
+    {
+      "trail_id": "iat-ringle",
+      "name": "Ice Age Trail - Ringle",
+      "score": 91.1,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 15449.7,
+      "drive_minutes_from_wausau": 21,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Good winter trail"
+    },
+    {
+      "trail_id": "iat-thornapple-creek",
+      "name": "Ice Age Trail - Thornapple Creek",
+      "score": 91.1,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 4828.0,
+      "drive_minutes_from_wausau": 21,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Good winter trail"
+    },
+    {
+      "trail_id": "iat-white-cedar",
+      "name": "Ice Age Trail - White Cedar",
+      "score": 91.1,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 965.6,
+      "drive_minutes_from_wausau": 25,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Good winter trail"
+    },
+    {
+      "trail_id": "iat-ice-override",
+      "name": "Ice Age Trail - Ice Override",
+      "score": 91.2,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 1287.5,
+      "drive_minutes_from_wausau": 38,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Good winter trail"
+    }
+  ]
+}

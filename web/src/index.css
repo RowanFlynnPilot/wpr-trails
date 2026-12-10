@@ -343,3 +343,19 @@ body {
   line-height: 26px;
   text-align: center;
 }
+
+/* ==========================================================================
+   Filters: folded groups
+   ========================================================================== */
+
+.filter-fold summary::-webkit-details-marker {
+  display: none;
+}
+
+.filter-fold__chevron {
+  transition: transform 150ms ease-out;
+}
+
+.filter-fold[open] .filter-fold__chevron {
+  transform: rotate(180deg);
+}

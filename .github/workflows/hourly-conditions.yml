@@ -41,17 +41,19 @@ jobs:
           python -m scrapers.nws_forecast
           python -m scrapers.nws_observations
           python -m scrapers.nws_alerts
+          python -m scrapers.nws_gridpoint
 
-      - name: Build conditions + scores
+      - name: Build conditions + scores + weekend picks
         run: |
           python -m transforms.build_conditions
           python -m transforms.build_scores
+          python -m transforms.build_weekend
 
       - name: Commit refreshed outputs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/processed/conditions.json data/processed/scores.json
+          git add data/processed/conditions.json data/processed/scores.json \n            data/processed/weekend.json data/processed/weekend.html data/weekend_history.json
           if git diff --staged --quiet; then
             echo "No changes to commit"
             exit 0

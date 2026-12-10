@@ -85,8 +85,10 @@ Hourly (fast data):
 python -m scrapers.nws_forecast
 python -m scrapers.nws_observations
 python -m scrapers.nws_alerts
+python -m scrapers.nws_gridpoint         # forecast rainfall amounts
 python -m transforms.build_conditions
 python -m transforms.build_scores
+python -m transforms.build_weekend       # five picks for the weekend + newsletter block
 ```
 
 ## Known limitations (Phase 2 work)

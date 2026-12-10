@@ -52,8 +52,10 @@ python -m transforms.enrich_trailheads        # seconds, nearest parking per tra
 python -m scrapers.nws_forecast
 python -m scrapers.nws_observations
 python -m scrapers.nws_alerts
+python -m scrapers.nws_gridpoint               # forecast rainfall amounts, for the weekend picks
 python -m transforms.build_conditions
 python -m transforms.build_scores
+python -m transforms.build_weekend       # five picks for the weekend + newsletter block
 ```
 
 ## Data sources
@@ -68,6 +70,7 @@ python -m transforms.build_scores
 | Open Topo Data (USGS 3DEP NED10m) | Per-point elevation for profile + gain | Weekly |
 | NWS API (forecast + observations) | Forecast, recent precip from KCWA | Hourly |
 | NWS API (alerts) | Active warnings / closure triggers | Hourly |
+| NWS API (gridpoint feed) | Forecast rainfall amounts, for the weekend picks | Hourly |
 
 ## Schema
 
@@ -139,6 +142,9 @@ Outputs land in `data/processed/`:
 - `lines.json` — every trail's line thinned to about 30 m, so the map can draw all of them at once
 - `conditions.json` — current weather + scoring context
 - `scores.json` — ranked trails for today, plus filtered-out reasons
+- `weekend.json` — five picks for the coming Saturday (or the weekend day still ahead), scored from its forecast
+- `weekend.html` — the same picks as an email-safe block for the newsletter:
+  https://rowanflynnpilot.github.io/wpr-trails/data/processed/weekend.html
 
 ## Data attribution
 

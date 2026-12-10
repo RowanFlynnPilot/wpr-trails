@@ -1,8 +1,12 @@
+import { useState } from "react";
 import type { Bet } from "../lib/conditions";
+import type { Weekend } from "../types/trail";
 import { bandFor, miles, whyLine } from "../lib/conditions";
 
 interface Props {
   bets: Bet[];
+  /** The weekend picks, or null until they load. */
+  weekend: Weekend | null;
   selectedId: string | null;
   onSelect: (id: string) => void;
   /** True when the scorer had no daylight left to work with. */
@@ -24,57 +28,138 @@ function ScoreBadge({ score }: { score: number }) {
   );
 }
 
-/** Sidebar version: the page's lead. */
-export function BestBetsList({ bets, selectedId, onSelect, sunDown, filtered }: Props) {
+function Row({
+  id,
+  name,
+  score,
+  meta,
+  why,
+  selected,
+  onSelect,
+}: {
+  id: string;
+  name: string;
+  score: number;
+  meta: string;
+  why: string;
+  selected: boolean;
+  onSelect: (id: string) => void;
+}) {
+  return (
+    <li>
+      <button
+        type="button"
+        onClick={() => onSelect(id)}
+        aria-current={selected}
+        className={
+          "flex w-full items-start gap-3 px-1 py-2.5 text-left transition-colors hover:bg-wpr-cream " +
+          (selected ? "bg-wpr-cream" : "")
+        }
+      >
+        <ScoreBadge score={score} />
+        <span className="min-w-0">
+          <span className="block truncate font-body text-sm font-bold text-wpr-ink">{name}</span>
+          <span className="block text-xs text-wpr-ink-light">{meta}</span>
+          <span className="mt-0.5 block text-xs leading-snug text-wpr-ink-muted">{why}</span>
+        </span>
+      </button>
+    </li>
+  );
+}
+
+/** Sidebar version: the page's lead, with the weekend's picks one tab over. */
+export function BestBetsList({ bets, weekend, selectedId, onSelect, sunDown, filtered }: Props) {
+  const [tab, setTab] = useState<"today" | "weekend">("today");
+  const showWeekend = tab === "weekend" && weekend !== null;
+
   return (
     <section aria-labelledby="best-bets-title">
       <h2
         id="best-bets-title"
         className="font-display text-xl font-black leading-tight text-wpr-ink"
       >
-        Best bets today
+        Best bets
       </h2>
-      <p className="mt-1 text-xs leading-snug text-wpr-ink-muted">
-        {filtered ? "Among the trails your filters leave. " : ""}
-        Ranked by today&rsquo;s score; ties go to the shorter drive from Wausau.
-      </p>
-      {sunDown && (
-        <p className="mt-2 rounded border border-wpr-rule bg-wpr-cream px-2 py-1.5 text-xs leading-snug text-wpr-ink-light">
-          The sun is down, so every trail loses points for daylight. Scores
-          recover in the morning.
-        </p>
-      )}
-      {bets.length === 0 ? (
-        <p className="mt-3 text-sm text-wpr-ink-muted">No trails match these filters.</p>
-      ) : (
-        <ol className="mt-3 divide-y divide-wpr-rule border-y border-wpr-rule">
-          {bets.map(({ trail, ranked }) => (
-            <li key={trail.id}>
-              <button
-                type="button"
-                onClick={() => onSelect(trail.id)}
-                aria-current={trail.id === selectedId}
-                className={
-                  "flex w-full items-start gap-3 px-1 py-2.5 text-left transition hover:bg-wpr-cream " +
-                  (trail.id === selectedId ? "bg-wpr-cream" : "")
-                }
-              >
-                <ScoreBadge score={ranked.score} />
-                <span className="min-w-0">
-                  <span className="block truncate font-body text-sm font-bold text-wpr-ink">
-                    {trail.name}
-                  </span>
-                  <span className="block text-xs text-wpr-ink-light">
-                    {miles(trail.length_m)} · {trail.drive_minutes_from_wausau} min from Wausau
-                  </span>
-                  <span className="mt-0.5 block text-xs leading-snug text-wpr-ink-muted">
-                    {whyLine(ranked, sunDown)}
-                  </span>
-                </span>
-              </button>
-            </li>
+      {weekend && (
+        <div className="mt-2 grid grid-cols-2 rounded-md border border-wpr-rule p-0.5 text-sm" role="tablist">
+          {(
+            [
+              ["today", "Today"],
+              ["weekend", weekend.day],
+            ] as const
+          ).map(([key, label]) => (
+            <button
+              key={key}
+              type="button"
+              role="tab"
+              aria-selected={tab === key}
+              onClick={() => setTab(key)}
+              className={
+                "rounded px-2 py-1 font-semibold transition-colors " +
+                (tab === key
+                  ? "bg-wpr-teal text-white"
+                  : "text-wpr-ink-light hover:bg-wpr-cream")
+              }
+            >
+              {label}
+            </button>
           ))}
-        </ol>
+        </div>
+      )}
+
+      {showWeekend ? (
+        <>
+          <p className="mt-2 text-xs leading-snug text-wpr-ink-muted">
+            Scored from {weekend.day}&rsquo;s forecast: {weekend.forecast.short_forecast.toLowerCase()},{" "}
+            {weekend.forecast.temp_f}&deg;, wind to {Math.round(weekend.forecast.wind_mph_high)} mph.
+            Filters don&rsquo;t apply here, and a trail picked in the last three weekends sits out.
+          </p>
+          <ol className="mt-3 divide-y divide-wpr-rule border-y border-wpr-rule">
+            {weekend.picks.map((p) => (
+              <Row
+                key={p.trail_id}
+                id={p.trail_id}
+                name={p.name}
+                score={p.score}
+                meta={`${miles(p.length_m)} · ${p.drive_minutes_from_wausau} min from Wausau`}
+                why={p.why}
+                selected={p.trail_id === selectedId}
+                onSelect={onSelect}
+              />
+            ))}
+          </ol>
+        </>
+      ) : (
+        <>
+          <p className="mt-2 text-xs leading-snug text-wpr-ink-muted">
+            {filtered ? "Among the trails your filters leave. " : ""}
+            Ranked by today&rsquo;s score; ties go to the shorter drive from Wausau.
+          </p>
+          {sunDown && (
+            <p className="mt-2 rounded border border-wpr-rule bg-wpr-cream px-2 py-1.5 text-xs leading-snug text-wpr-ink-light">
+              The sun is down, so every trail loses points for daylight. Scores
+              recover in the morning.
+            </p>
+          )}
+          {bets.length === 0 ? (
+            <p className="mt-3 text-sm text-wpr-ink-muted">No trails match these filters.</p>
+          ) : (
+            <ol className="mt-3 divide-y divide-wpr-rule border-y border-wpr-rule">
+              {bets.map(({ trail, ranked }) => (
+                <Row
+                  key={trail.id}
+                  id={trail.id}
+                  name={trail.name}
+                  score={ranked.score}
+                  meta={`${miles(trail.length_m)} · ${trail.drive_minutes_from_wausau} min from Wausau`}
+                  why={whyLine(ranked, sunDown)}
+                  selected={trail.id === selectedId}
+                  onSelect={onSelect}
+                />
+              ))}
+            </ol>
+          )}
+        </>
       )}
     </section>
   );

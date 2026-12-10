@@ -123,6 +123,8 @@ interface Props {
   randomDisabled: boolean;
   /** Best bets, shown above the filters. */
   lead: React.ReactNode;
+  /** Put every filter back to its starting value. */
+  onReset: () => void;
 }
 
 export default function FilterBar({
@@ -136,7 +138,19 @@ export default function FilterBar({
   onPickRandom,
   randomDisabled,
   lead,
+  onReset,
 }: Props) {
+  const activeCount =
+    (state.search.trim() ? 1 : 0) +
+    state.activities.size +
+    state.counties.size +
+    state.difficulties.size +
+    state.scenery.size +
+    (state.familyOnly ? 1 : 0) +
+    (state.favoritesOnly ? 1 : 0) +
+    (state.maxDriveMin !== null ? 1 : 0) +
+    (state.lengthMi[0] > 0 || state.lengthMi[1] < LENGTH_MAX_MI ? 1 : 0);
+
   const toggle = <T,>(set: Set<T>, value: T): Set<T> => {
     const next = new Set(set);
     if (next.has(value)) next.delete(value);
@@ -156,7 +170,7 @@ export default function FilterBar({
       )}
       <aside
         className={
-          "z-[1100] flex flex-col overflow-y-auto border-gray-200 bg-white p-4 transition-transform sm:relative sm:z-auto sm:w-80 sm:shrink-0 sm:translate-x-0 sm:border-r " +
+          "z-[1100] flex flex-col overflow-y-auto border-wpr-rule bg-white p-4 transition-transform sm:relative sm:z-auto sm:w-80 sm:shrink-0 sm:translate-x-0 sm:border-r " +
           "fixed inset-y-0 left-0 w-80 border-r shadow-xl sm:shadow-none " +
           (open ? "translate-x-0" : "-translate-x-full sm:translate-x-0")
         }
@@ -175,26 +189,55 @@ export default function FilterBar({
 
       <div className="mt-2 sm:mt-0">{lead}</div>
 
-      <h2 className="mt-6 font-display text-base font-bold text-wpr-ink">Find a trail</h2>
-      <div className="mt-2">
+      <div className="mt-6 flex items-baseline justify-between">
+        <h2 className="font-display text-base font-bold text-wpr-ink">Find a trail</h2>
+        <span className="text-xs tabular-nums text-wpr-ink-muted">
+          {trailCount === totalCount ? `${totalCount} trails` : `${trailCount} of ${totalCount}`}
+        </span>
+      </div>
+
+      <div className="relative mt-2">
+        <svg
+          className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-wpr-ink-muted"
+          width="15"
+          height="15"
+          viewBox="0 0 20 20"
+          fill="none"
+          aria-hidden
+        >
+          <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="2" />
+          <path d="M14 14l4 4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        </svg>
         <input
           type="search"
           value={state.search}
           onChange={(e) => onChange({ ...state, search: e.target.value })}
-          placeholder="Search trail name…"
-          className="w-full rounded-md border border-wpr-rule bg-white px-3 py-1.5 font-body text-sm placeholder:text-wpr-ink-muted focus:border-wpr-teal focus:outline-none focus:ring-1 focus:ring-wpr-teal"
+          placeholder="Search by trail name"
+          aria-label="Search by trail name"
+          className="w-full rounded-md border border-wpr-rule bg-white py-2 pl-8 pr-3 font-body text-sm text-wpr-ink placeholder:text-wpr-ink-muted focus:border-wpr-teal focus:outline-none focus:ring-1 focus:ring-wpr-teal"
         />
       </div>
 
-      <button
-        type="button"
-        onClick={onPickRandom}
-        disabled={randomDisabled}
-        className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-md border border-wpr-teal bg-wpr-teal px-3 py-1.5 font-body text-sm font-semibold text-white transition hover:bg-wpr-teal-dark disabled:cursor-not-allowed disabled:border-wpr-rule disabled:bg-wpr-cream-dark disabled:text-wpr-ink-muted"
-        title={randomDisabled ? "No trails match the current filters" : "Pick a random trail from your filtered results"}
-      >
-        <span aria-hidden>🎲</span> Surprise me
-      </button>
+      <div className="mt-2 flex items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={onPickRandom}
+          disabled={randomDisabled}
+          className="rounded-md border border-wpr-teal px-3 py-1.5 font-body text-xs font-semibold text-wpr-teal transition-colors hover:bg-wpr-teal-light disabled:cursor-not-allowed disabled:border-wpr-rule disabled:text-wpr-ink-muted"
+          title={randomDisabled ? "No trails match the current filters" : "Pick a random trail from your filtered results"}
+        >
+          Surprise me
+        </button>
+        {activeCount > 0 && (
+          <button
+            type="button"
+            onClick={onReset}
+            className="font-body text-xs font-semibold text-wpr-teal underline-offset-2 hover:underline"
+          >
+            Clear {activeCount} {activeCount === 1 ? "filter" : "filters"}
+          </button>
+        )}
+      </div>
 
       <ChipSection title="Activity">
         {activitiesInSeason(new Date().getMonth()).map((a) => (
@@ -203,17 +246,6 @@ export default function FilterBar({
             label={ACTIVITY_LABELS[a]}
             active={state.activities.has(a)}
             onClick={() => onChange({ ...state, activities: toggle(state.activities, a) })}
-          />
-        ))}
-      </ChipSection>
-
-      <ChipSection title="County">
-        {ALL_COUNTIES.map((c) => (
-          <Chip
-            key={c}
-            label={COUNTY_LABELS[c]}
-            active={state.counties.has(c)}
-            onClick={() => onChange({ ...state, counties: toggle(state.counties, c) })}
           />
         ))}
       </ChipSection>
@@ -229,39 +261,14 @@ export default function FilterBar({
         ))}
       </ChipSection>
 
-      <ChipSection title="Scenery">
-        {ALL_SCENERY.map((s) => (
-          <Chip
-            key={s}
-            label={SCENERY_LABELS[s]}
-            active={state.scenery.has(s)}
-            onClick={() => onChange({ ...state, scenery: toggle(state.scenery, s) })}
-          />
-        ))}
-      </ChipSection>
-
-      <div className="mt-5 space-y-1">
-        <ToggleRow
-          label="Family-friendly only"
-          checked={state.familyOnly}
-          onChange={(v) => onChange({ ...state, familyOnly: v })}
-        />
-        <ToggleRow
-          label={`Favorites only${favoriteCount > 0 ? ` (${favoriteCount})` : ""}`}
-          checked={state.favoritesOnly}
-          onChange={(v) => onChange({ ...state, favoritesOnly: v })}
-          disabled={favoriteCount === 0}
-        />
-      </div>
-
       <SliderSection
-        title="Max drive from Wausau"
+        title="Drive from Wausau"
         value={state.maxDriveMin ?? 120}
         min={15}
         max={120}
         step={15}
         unit="min"
-        unsetLabel="No limit"
+        unsetLabel="Any distance"
         unset={state.maxDriveMin === null}
         onChange={(v) => onChange({ ...state, maxDriveMin: v })}
       />
@@ -276,8 +283,40 @@ export default function FilterBar({
         onChange={(v) => onChange({ ...state, lengthMi: v })}
       />
 
-      <div className="mt-6 text-xs text-gray-500">
-        Showing {trailCount} of {totalCount} trails
+      <Fold title="County" count={state.counties.size}>
+        {ALL_COUNTIES.map((c) => (
+          <Chip
+            key={c}
+            label={COUNTY_LABELS[c]}
+            active={state.counties.has(c)}
+            onClick={() => onChange({ ...state, counties: toggle(state.counties, c) })}
+          />
+        ))}
+      </Fold>
+
+      <Fold title="Scenery" count={state.scenery.size}>
+        {ALL_SCENERY.map((sc) => (
+          <Chip
+            key={sc}
+            label={SCENERY_LABELS[sc]}
+            active={state.scenery.has(sc)}
+            onClick={() => onChange({ ...state, scenery: toggle(state.scenery, sc) })}
+          />
+        ))}
+      </Fold>
+
+      <div className="mt-4 space-y-1 border-t border-wpr-rule pt-3">
+        <ToggleRow
+          label="Family-friendly only"
+          checked={state.familyOnly}
+          onChange={(v) => onChange({ ...state, familyOnly: v })}
+        />
+        <ToggleRow
+          label={`Favorites only${favoriteCount > 0 ? ` (${favoriteCount})` : ""}`}
+          checked={state.favoritesOnly}
+          onChange={(v) => onChange({ ...state, favoritesOnly: v })}
+          disabled={favoriteCount === 0}
+        />
       </div>
     </aside>
     </>
@@ -301,7 +340,7 @@ function ToggleRow({
         "flex items-center justify-between rounded px-2 py-1 text-sm " +
         (disabled
           ? "cursor-not-allowed text-wpr-ink-muted"
-          : "cursor-pointer text-gray-700 hover:bg-gray-50")
+          : "cursor-pointer text-wpr-ink-light hover:bg-wpr-cream")
       }
     >
       <span>{label}</span>
@@ -310,20 +349,50 @@ function ToggleRow({
         checked={checked}
         disabled={disabled}
         onChange={(e) => onChange(e.target.checked)}
-        className="h-4 w-4 rounded border-gray-300 text-wpr-teal focus:ring-wpr-teal disabled:cursor-not-allowed"
+        className="h-4 w-4 rounded accent-wpr-teal disabled:cursor-not-allowed"
       />
     </label>
   );
 }
 
+const SECTION_LABEL = "text-[11px] font-semibold uppercase tracking-wider text-wpr-ink-muted";
+
 function ChipSection({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <div className="mt-5">
-      <h2 className="text-xs font-semibold uppercase tracking-wide text-gray-500">
-        {title}
-      </h2>
-      <div className="mt-2 flex flex-wrap gap-1.5">{children}</div>
+    <div className="mt-4">
+      <h3 className={SECTION_LABEL}>{title}</h3>
+      <div className="mt-1.5 flex flex-wrap gap-1.5">{children}</div>
     </div>
+  );
+}
+
+/** A filter group that stays closed until wanted; the count shows what is set inside. */
+function Fold({
+  title,
+  count,
+  children,
+}: {
+  title: string;
+  count: number;
+  children: React.ReactNode;
+}) {
+  return (
+    <details className="filter-fold mt-4 border-t border-wpr-rule pt-3" open={count > 0 || undefined}>
+      <summary className={`flex cursor-pointer list-none items-center justify-between ${SECTION_LABEL}`}>
+        <span>
+          {title}
+          {count > 0 && (
+            <span className="ml-1.5 rounded-full bg-wpr-teal px-1.5 py-px text-[10px] text-white">
+              {count}
+            </span>
+          )}
+        </span>
+        <svg className="filter-fold__chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden>
+          <path d="M3 4.5l3 3 3-3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </summary>
+      <div className="mt-2 flex flex-wrap gap-1.5">{children}</div>
+    </details>
   );
 }
 
@@ -340,11 +409,12 @@ function Chip({
     <button
       type="button"
       onClick={onClick}
+      aria-pressed={active}
       className={
-        "inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs transition " +
+        "inline-flex items-center rounded-full border px-3 py-1 font-body text-xs transition-colors " +
         (active
-          ? "border-wpr-teal bg-wpr-teal text-white"
-          : "border-gray-300 bg-white text-gray-700 hover:border-gray-400")
+          ? "border-wpr-teal bg-wpr-teal font-semibold text-white"
+          : "border-wpr-rule bg-white text-wpr-ink-light hover:border-wpr-teal hover:text-wpr-teal")
       }
     >
       {label}
@@ -374,12 +444,12 @@ function SliderSection({
   onChange: (v: number | null) => void;
 }) {
   return (
-    <div className="mt-5">
+    <div className="mt-4">
       <div className="flex items-baseline justify-between">
-        <h2 className="text-xs font-semibold uppercase tracking-wide text-gray-500">
+        <h3 className={SECTION_LABEL}>
           {title}
-        </h2>
-        <span className="text-xs tabular-nums text-gray-700">
+        </h3>
+        <span className="text-xs tabular-nums text-wpr-ink-light">
           {unset ? unsetLabel : `≤ ${value} ${unit}`}
         </span>
       </div>
@@ -418,12 +488,12 @@ function RangeSection({
 }) {
   const [lo, hi] = value;
   return (
-    <div className="mt-5">
+    <div className="mt-4">
       <div className="flex items-baseline justify-between">
-        <h2 className="text-xs font-semibold uppercase tracking-wide text-gray-500">
+        <h3 className={SECTION_LABEL}>
           {title}
-        </h2>
-        <span className="text-xs tabular-nums text-gray-700">
+        </h3>
+        <span className="text-xs tabular-nums text-wpr-ink-light">
           {lo}–{hi}{hi >= max ? "+" : ""} {unit}
         </span>
       </div>

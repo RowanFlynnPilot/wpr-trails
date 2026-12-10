@@ -195,8 +195,8 @@ function TrailBody({
       </div>
 
       {a.elevation_profile && a.elevation_profile.length > 1 && (
-        <Section title="Elevation">
-          <ElevationChart profile={a.elevation_profile} onHover={onChartHover} />
+        <Section title="Elevation along the trail">
+          <ElevationChart profile={a.elevation_profile} lengthM={a.length_m} onHover={onChartHover} />
         </Section>
       )}
 

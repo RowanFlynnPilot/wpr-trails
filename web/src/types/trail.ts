@@ -144,3 +144,24 @@ export interface Scores {
 
 /** Every trail's line, thinned for the overview map: id -> pieces of [lng, lat]. */
 export type TrailLines = Record<string, [number, number][][]>;
+
+export interface WeekendPick {
+  trail_id: string;
+  name: string;
+  score: number;
+  length_m: number;
+  drive_minutes_from_wausau: number;
+  /** The scorer's notes for that day, already joined. */
+  why: string;
+}
+
+/** Five picks for the coming Saturday, or the weekend day still ahead. */
+export interface Weekend {
+  computed_at: string;
+  /** "Saturday" or "Sunday" */
+  day: string;
+  date: string;
+  forecast: { temp_f: number; wind_mph_high: number; short_forecast: string };
+  forecast_precip_in: number;
+  picks: WeekendPick[];
+}

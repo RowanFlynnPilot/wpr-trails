@@ -1,6 +1,8 @@
 """Merge raw NWS forecast + observations into a single conditions record.
 
-Output includes a `scoring_context` block shaped to feed transforms/score.py directly.
+Output includes a `scoring_context` block shaped to feed transforms/score.py directly,
+and a `weekend` block with the same shape for the coming Saturday (or the
+weekend day still ahead), which transforms/build_weekend.py scores.
 """
 
 import json
@@ -11,6 +13,7 @@ from pathlib import Path
 
 NWS_FORECAST = Path("data/raw/nws_forecast.json")
 NWS_OBSERVATIONS = Path("data/raw/nws_observations.json")
+NWS_GRIDPOINT = Path("data/raw/nws_gridpoint.json")
 OUTPUT_PATH = Path("data/processed/conditions.json")
 
 WAUSAU_LAT, WAUSAU_LNG = 44.9591, -89.6301
@@ -42,18 +45,20 @@ def sum_precip_inches(observations: list, hours_back: int, now: datetime) -> flo
     return round(total_mm / MM_PER_INCH, 2)
 
 
-def daylight_remaining_minutes(now: datetime) -> int:
-    """Approximate sunset for Wausau lat/lng using simple solar ephemeris.
-    
-    Good enough for filtering "is there time for this hike" - within a few minutes.
-    """
-    day_of_year = now.timetuple().tm_yday
+def half_day_degrees(day_of_year: int) -> float:
+    """Degrees the sun travels between solar noon and sunset at Wausau."""
     decl_rad = math.radians(23.45 * math.sin(math.radians(360 / 365 * (day_of_year - 81))))
     lat_rad = math.radians(WAUSAU_LAT)
     cos_h = -math.tan(lat_rad) * math.tan(decl_rad)
-    if not -1 <= cos_h <= 1:
-        return 0
-    h_deg = math.degrees(math.acos(cos_h))
+    return math.degrees(math.acos(cos_h))
+
+
+def daylight_remaining_minutes(now: datetime) -> int:
+    """Approximate sunset for Wausau lat/lng using simple solar ephemeris.
+
+    Good enough for filtering "is there time for this hike" - within a few minutes.
+    """
+    h_deg = half_day_degrees(now.timetuple().tm_yday)
     # Solar noon (UTC) at Wausau longitude
     solar_noon_utc_hour = 12 - WAUSAU_LNG / 15
     sunset_utc_hour = solar_noon_utc_hour + h_deg / 15
@@ -63,21 +68,92 @@ def daylight_remaining_minutes(now: datetime) -> int:
     return max(0, int(remaining))
 
 
+def forecast_precip_inches(gridpoint: dict, start: datetime, end: datetime) -> tuple:
+    """Rain the gridpoint feed forecasts between start and end, in inches.
+
+    Each block covers a few hours; a block that straddles an edge counts in
+    proportion. Returns (inches, when the feed's coverage ends): the feed
+    reaches about three and a half days ahead, so early in the week it stops
+    short of Saturday and the total is what is known so far.
+    """
+    total_mm = 0.0
+    covered_to = start
+    for block in gridpoint["properties"]["quantitativePrecipitation"]["values"]:
+        begins_str, length = block["validTime"].split("/")
+        begins = datetime.fromisoformat(begins_str)
+        m = re.fullmatch(r"P(?:(\d+)D)?(?:T(\d+)H)?", length)
+        if not m:
+            raise ValueError(f"Cannot parse rainfall block length: {length!r}")
+        ends = begins + timedelta(days=int(m.group(1) or 0), hours=int(m.group(2) or 0))
+        overlap = (min(ends, end) - max(begins, start)).total_seconds()
+        if overlap > 0:
+            total_mm += (block["value"] or 0) * overlap / (ends - begins).total_seconds()
+        covered_to = max(covered_to, min(ends, end))
+    return round(total_mm / MM_PER_INCH, 2), covered_to
+
+
+def weekend_block(periods: list, observations: list, gridpoint: dict, now: datetime) -> dict:
+    """Conditions for the next weekend day that still has a daytime forecast.
+
+    Monday through Saturday morning that is Saturday; from Saturday evening
+    it is Sunday; from Sunday evening it is the Saturday after.
+    """
+    period = next(
+        p for p in periods
+        if p["is_daytime"] and datetime.fromisoformat(p["start_time"]).weekday() >= 5
+    )
+    starts = datetime.fromisoformat(period["start_time"])
+    # Midday on the day itself: the moment the rain totals are measured back from.
+    midday = starts.replace(hour=12, minute=0, second=0, microsecond=0)
+    reference = max(midday, now)
+
+    def precip(hours_back: int) -> float:
+        window_start = reference - timedelta(hours=hours_back)
+        fallen = sum_precip_inches(observations, 0, window_start)
+        due, _ = forecast_precip_inches(gridpoint, max(now, window_start), reference)
+        return round(fallen + due, 2)
+
+    due_by_then, covered_to = forecast_precip_inches(gridpoint, now, reference)
+    return {
+        "day": starts.strftime("%A"),
+        "date": starts.date().isoformat(),
+        "period": period,
+        "forecast_precip_in": due_by_then,
+        "rain_forecast_through": covered_to.isoformat(),
+        "as_of": reference.isoformat(),
+        # Same shape as the hourly scoring_context, for the same scorer.
+        "scoring_context": {
+            "recent_precip_in_24h": precip(24),
+            "recent_precip_in_72h": precip(72),
+            "forecast_temp_f": period["temp_f"],
+            "forecast_wind_mph": period["wind_mph_high"],
+            "forecast_precip_chance": period["precip_chance"],
+            # A whole day to work with: sunrise to sunset.
+            "daylight_remaining_minutes": int(2 * half_day_degrees(starts.timetuple().tm_yday) / 15 * 60),
+            "active_closure_ids": [],
+        },
+    }
+
+
 def main() -> None:
     if not NWS_FORECAST.exists():
         raise FileNotFoundError(f"{NWS_FORECAST} missing - run scrapers/nws_forecast.py")
     if not NWS_OBSERVATIONS.exists():
         raise FileNotFoundError(f"{NWS_OBSERVATIONS} missing - run scrapers/nws_observations.py")
 
+    if not NWS_GRIDPOINT.exists():
+        raise FileNotFoundError(f"{NWS_GRIDPOINT} missing - run scrapers/nws_gridpoint.py")
+
     forecast = json.loads(NWS_FORECAST.read_text())
+    gridpoint = json.loads(NWS_GRIDPOINT.read_text())
     obs_data = json.loads(NWS_OBSERVATIONS.read_text())
     observations = obs_data["features"]
     now = datetime.now(timezone.utc)
 
-    periods_out = []
-    for p in forecast["properties"]["periods"][:4]:
+    all_periods = []
+    for p in forecast["properties"]["periods"]:
         wind_low, wind_high = parse_wind_mph(p.get("windSpeed"))
-        periods_out.append({
+        all_periods.append({
             "name": p["name"],
             "start_time": p["startTime"],
             "end_time": p["endTime"],
@@ -89,6 +165,7 @@ def main() -> None:
             "short_forecast": p["shortForecast"],
         })
 
+    periods_out = all_periods[:4]
     daytime = next((p for p in periods_out if p["is_daytime"]), periods_out[0])
     precip_24h = sum_precip_inches(observations, 24, now)
     precip_72h = sum_precip_inches(observations, 72, now)
@@ -120,6 +197,7 @@ def main() -> None:
             "daylight_remaining_minutes": daylight_remaining_minutes(now),
             "active_closure_ids": [],
         },
+        "weekend": weekend_block(all_periods, observations, gridpoint, now),
     }
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -131,6 +209,9 @@ def main() -> None:
           f"wind {daytime['wind_mph_high']}mph, {daytime['precip_chance']}% precip - "
           f"{daytime['short_forecast']}")
     print(f"  Daylight remaining: {output['scoring_context']['daylight_remaining_minutes']}min")
+    wk = output["weekend"]
+    print(f"  Weekend: {wk['day']} {wk['date']} {wk['period']['temp_f']}F, "
+          f"{wk['forecast_precip_in']}\" of rain forecast before then")
 
 
 if __name__ == "__main__":

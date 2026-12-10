@@ -1,4 +1,4 @@
-import type { Scores, Trail, TrailIndexEntry, TrailLines } from "../types/trail";
+import type { Scores, Trail, TrailIndexEntry, TrailLines, Weekend } from "../types/trail";
 
 const DATA_BASE_URL =
   import.meta.env.VITE_DATA_BASE_URL ??
@@ -26,4 +26,8 @@ export function fetchTrail(id: string): Promise<Trail> {
 
 export function fetchLines(): Promise<TrailLines> {
   return fetchJson<TrailLines>("lines.json");
+}
+
+export function fetchWeekend(): Promise<Weekend> {
+  return fetchJson<Weekend>("weekend.json");
 }
