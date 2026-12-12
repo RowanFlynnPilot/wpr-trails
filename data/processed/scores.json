@@ -1,12 +1,12 @@
 {
-  "computed_at": "2026-12-12T17:59:28.464688+00:00",
+  "computed_at": "2026-12-12T18:00:50.248373+00:00",
   "conditions_summary": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
     "forecast_temp_f": 47,
     "forecast_wind_mph": 12.0,
     "forecast_precip_chance": 29,
-    "daylight_remaining_minutes": 257,
+    "daylight_remaining_minutes": 256,
     "snow_depth_in": 0.0,
     "active_closure_ids": []
   },
@@ -425,7 +425,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -1435,7 +1435,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -1494,7 +1494,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -2259,7 +2259,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -2377,11 +2377,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lake Tomahawk",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 24,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2554,7 +2554,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 9,
@@ -2613,7 +2613,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -2849,11 +2849,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2915,8 +2915,8 @@
       "forecast": {
         "place": "Wisconsin Rapids",
         "period": "Today",
-        "temp_f": 50,
-        "wind_mph": 12.0,
+        "temp_f": 51,
+        "wind_mph": 15.0,
         "precip_chance": 34,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -2974,8 +2974,8 @@
       "forecast": {
         "place": "Wisconsin Rapids",
         "period": "Today",
-        "temp_f": 50,
-        "wind_mph": 12.0,
+        "temp_f": 51,
+        "wind_mph": 15.0,
         "precip_chance": 34,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -3091,7 +3091,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -3150,7 +3150,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -3268,11 +3268,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3400,7 +3400,7 @@
         "place": "Arpin",
         "period": "Today",
         "temp_f": 49,
-        "wind_mph": 14.0,
+        "wind_mph": 18.0,
         "precip_chance": 35,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -3583,7 +3583,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -3699,7 +3699,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 9,
@@ -4248,11 +4248,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4307,11 +4307,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4486,7 +4486,7 @@
         "place": "Port Edwards",
         "period": "Today",
         "temp_f": 51,
-        "wind_mph": 12.0,
+        "wind_mph": 16.0,
         "precip_chance": 34,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -4604,7 +4604,7 @@
         "place": "Arpin",
         "period": "Today",
         "temp_f": 49,
-        "wind_mph": 14.0,
+        "wind_mph": 18.0,
         "precip_chance": 35,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -4720,11 +4720,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4779,11 +4779,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4903,7 +4903,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Long Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 5,
@@ -4962,7 +4962,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -5139,11 +5139,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5198,11 +5198,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5257,11 +5257,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5316,11 +5316,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5375,11 +5375,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5440,11 +5440,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5499,11 +5499,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5558,11 +5558,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5617,11 +5617,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 44,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5676,11 +5676,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5735,11 +5735,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5794,11 +5794,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5853,11 +5853,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5912,11 +5912,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6443,11 +6443,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6915,7 +6915,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -7033,7 +7033,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Newald",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 7,
@@ -7092,7 +7092,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Newald",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 7,
@@ -7151,11 +7151,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 40,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7387,7 +7387,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 9,
@@ -7446,7 +7446,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Newald",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 7,
@@ -7505,7 +7505,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 9,
@@ -7564,7 +7564,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Long Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 5,
@@ -7623,7 +7623,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Long Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 5,
@@ -7682,7 +7682,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -7741,7 +7741,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -7800,7 +7800,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Long Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 5,
@@ -7859,7 +7859,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -7918,7 +7918,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Newald",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 7,
@@ -7977,11 +7977,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 40,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8154,7 +8154,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Newald",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 7,
@@ -8272,7 +8272,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 9,
@@ -8331,11 +8331,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 40,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8390,11 +8390,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8449,11 +8449,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8508,11 +8508,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8567,11 +8567,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8626,11 +8626,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8685,11 +8685,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8744,11 +8744,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8803,11 +8803,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8862,11 +8862,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8921,11 +8921,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8980,11 +8980,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9039,11 +9039,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 40,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9098,11 +9098,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 40,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9157,11 +9157,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9216,11 +9216,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9275,11 +9275,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9334,11 +9334,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10219,11 +10219,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10278,11 +10278,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10337,11 +10337,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10396,11 +10396,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10455,11 +10455,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10986,7 +10986,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -11222,7 +11222,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -11283,7 +11283,7 @@
         "place": "Marshfield",
         "period": "Today",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 15.0,
         "precip_chance": 36,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -11399,7 +11399,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 9,
@@ -11930,11 +11930,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12109,7 +12109,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -12522,7 +12522,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -12697,11 +12697,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12880,11 +12880,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12939,11 +12939,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 40,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13057,7 +13057,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -13183,7 +13183,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -13299,7 +13299,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Newald",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 7,
@@ -13358,7 +13358,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -13535,7 +13535,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 9,
@@ -13594,7 +13594,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Newald",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 7,
@@ -13653,7 +13653,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -14196,11 +14196,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rhinelander",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 9.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14505,7 +14505,7 @@
         "place": "Arpin",
         "period": "Today",
         "temp_f": 49,
-        "wind_mph": 14.0,
+        "wind_mph": 18.0,
         "precip_chance": 35,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -14621,11 +14621,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14739,7 +14739,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Newald",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 8.0,
         "precip_chance": 7,
@@ -15034,11 +15034,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15093,11 +15093,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 40,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15896,11 +15896,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15955,11 +15955,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16014,11 +16014,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16073,11 +16073,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 44,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16317,7 +16317,7 @@
         "place": "Port Edwards",
         "period": "Today",
         "temp_f": 51,
-        "wind_mph": 12.0,
+        "wind_mph": 16.0,
         "precip_chance": 34,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -16376,7 +16376,7 @@
         "place": "Arpin",
         "period": "Today",
         "temp_f": 49,
-        "wind_mph": 14.0,
+        "wind_mph": 18.0,
         "precip_chance": 35,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -16439,7 +16439,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -16677,7 +16677,7 @@
         "place": "Marshfield",
         "period": "Today",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 15.0,
         "precip_chance": 36,
         "short_forecast": "Mostly Cloudy then Chance Light Rain"
       },
@@ -16793,11 +16793,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17310,71 +17310,6 @@
       }
     },
     {
-      "trail_id": "iat-east-lake",
-      "name": "Ice Age Trail - East Lake",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "No snow cover"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Rib Lake",
-        "period": "Today",
-        "temp_f": 43,
-        "wind_mph": 9.0,
-        "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Brantwood 2.5 S",
-        "date": "2026-12-12",
-        "readiness": [
-          {
-            "activity": "snowshoe",
-            "needs_in": 6,
-            "ready": false
-          }
-        ]
-      }
-    },
-    {
       "trail_id": "iat-new-wood",
       "name": "Ice Age Trail - New Wood",
       "score": 82.2,
@@ -17673,11 +17608,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 40,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18269,11 +18204,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18338,6 +18273,71 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Rhinelander",
+        "date": "2026-12-12",
+        "readiness": [
+          {
+            "activity": "snowshoe",
+            "needs_in": 6,
+            "ready": false
+          }
+        ]
+      }
+    },
+    {
+      "trail_id": "iat-east-lake",
+      "name": "Ice Age Trail - East Lake",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~256 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "No snow cover"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Rib Lake",
+        "period": "Today",
+        "temp_f": 43,
+        "wind_mph": 9.0,
+        "precip_chance": 38,
+        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Brantwood 2.5 S",
         "date": "2026-12-12",
         "readiness": [
           {
@@ -18525,7 +18525,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -18655,7 +18655,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -18915,7 +18915,7 @@
         "place": "Post Lake",
         "period": "Today",
         "temp_f": 44,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
       },
@@ -19288,8 +19288,8 @@
         "period": "Today",
         "temp_f": 44,
         "wind_mph": 10.0,
-        "precip_chance": 88,
-        "short_forecast": "Mostly Cloudy then Light Rain"
+        "precip_chance": 17,
+        "short_forecast": "Mostly Cloudy then Slight Chance Rain And Snow"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19580,11 +19580,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 50,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19639,11 +19639,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19698,11 +19698,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Phillips",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 42,
         "wind_mph": 10.0,
         "precip_chance": 48,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19875,7 +19875,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 9,
@@ -19934,7 +19934,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 7.0,
         "precip_chance": 7,
@@ -20294,11 +20294,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lake Tomahawk",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 24,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20441,7 +20441,7 @@
         "place": "Leopolis",
         "period": "Today",
         "temp_f": 50,
-        "wind_mph": 9.0,
+        "wind_mph": 10.0,
         "precip_chance": 26,
         "short_forecast": "Partly Sunny then Chance Light Rain"
       },
@@ -20664,11 +20664,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Winter",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 41,
         "wind_mph": 5.0,
         "precip_chance": 88,
-        "short_forecast": "Cloudy then Rain And Snow"
+        "short_forecast": "Rain And Snow"
       },
       "snow": {
         "depth_in": 0.0,
