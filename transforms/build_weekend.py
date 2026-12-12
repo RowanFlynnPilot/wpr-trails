@@ -9,6 +9,11 @@ page. A trail picked for any of the last three weekends sits this one out,
 so the list is not the same five closest trails every week;
 data/weekend_history.json remembers the picks.
 
+A pick is at least a mile long, and no two picks come from one trail system:
+trails from OpenStreetMap that run within 300 meters of each other (Rib
+Mountain's seven, Levis Mound's 22) count as one place. Ice Age Trail
+segments and state trails each stand alone.
+
 The block ends with a sponsor line from data/sponsor.json. Its "newsletter"
 slot is null while the placement is open, which prints the "sponsorship
 available" line; sell it by filling the slot:
@@ -20,10 +25,14 @@ data/processed/weekend.html (an email-safe block for the newsletter).
 """
 
 import json
+import math
 from datetime import date, timedelta
 from html import escape
 from urllib.parse import quote, urlsplit
 from pathlib import Path
+
+from shapely.geometry import shape
+from shapely.ops import transform
 
 from transforms.build_scores import (
     EDITORIAL_AUTO_PATH,
@@ -44,6 +53,9 @@ JSON_PATH = Path("data/processed/weekend.json")
 HTML_PATH = Path("data/processed/weekend.html")
 
 PICKS = 5
+MIN_PICK_LENGTH_M = 1609     # a weekend pick is at least a mile
+SYSTEM_GAP_M = 300           # OSM trails this close are one trail system
+M_PER_DEG = 111320.0         # meters in a degree of latitude
 WEEKS_OUT = 3            # a picked trail sits out this many following weekends
 PAGE_URL = "https://rowanflynnpilot.github.io/wpr-trails/"
 # Where an open slot sends a prospect: the same address as the page's sponsor strip.
@@ -154,6 +166,37 @@ def render_html(conditions: dict, picks: list, sponsor: dict | None) -> str:
 """
 
 
+def trail_systems(trails: list) -> dict:
+    """Map each trail id to its trail system: a group of trails in one place.
+
+    Trails from OpenStreetMap (ids osm-, osmway-) whose lines come within
+    SYSTEM_GAP_M of each other are one system, linked in chains. Ice Age
+    Trail segments and state trails are each their own: a state trail runs
+    for miles past every park it touches and would tie them all together.
+    """
+    # One scale for every trail, so distances between them are in meters:
+    # a degree of longitude at the middle latitude of the whole list.
+    mid_lat = sum(t["derived"]["centroid"][1] for t in trails) / len(trails)
+    kx = M_PER_DEG * math.cos(math.radians(mid_lat))
+    lines = {
+        trail["id"]: transform(lambda x, y, z=None: (x * kx, y * M_PER_DEG), shape(trail["geometry"]))
+        for trail in trails
+    }
+    system = {trail_id: trail_id for trail_id in lines}
+
+    def root(trail_id: str) -> str:
+        while system[trail_id] != trail_id:
+            trail_id = system[trail_id]
+        return trail_id
+
+    grouped = sorted(trail_id for trail_id in lines if trail_id.startswith("osm"))
+    for i, a in enumerate(grouped):
+        for b in grouped[i + 1:]:
+            if root(a) != root(b) and lines[a].distance(lines[b]) <= SYSTEM_GAP_M:
+                system[root(b)] = root(a)
+    return {trail_id: root(trail_id) for trail_id in lines}
+
+
 def main() -> None:
     conditions = json.loads(CONDITIONS_PATH.read_text())
     weekend = conditions["weekend"]
@@ -189,8 +232,17 @@ def main() -> None:
         tr[0]["derived"]["drive_minutes_from_wausau"],
         tr[0]["name"],
     ))
+    systems = trail_systems([trail for trail, _ in scored])
     picks = []
-    for trail, result in scored[:PICKS]:
+    picked_systems = set()
+    for trail, result in scored:
+        if len(picks) == PICKS:
+            break
+        if trail["attributes"]["length_m"] < MIN_PICK_LENGTH_M:
+            continue
+        if systems[trail["id"]] in picked_systems:
+            continue
+        picked_systems.add(systems[trail["id"]])
         label, color = band(result["score"])
         picks.append({
             "trail_id": trail["id"],
@@ -202,6 +254,9 @@ def main() -> None:
             "drive_minutes_from_wausau": trail["derived"]["drive_minutes_from_wausau"],
             "why": why(result),
         })
+
+    if len(picks) < PICKS:
+        raise RuntimeError(f"Only {len(picks)} weekend picks a mile long in separate trail systems")
 
     history[key] = [p["trail_id"] for p in picks]
     # This weekend plus the three before it are all the rule ever reads.
