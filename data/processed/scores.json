@@ -1,12 +1,12 @@
 {
-  "computed_at": "2026-12-12T20:45:50.133534+00:00",
+  "computed_at": "2026-12-12T20:47:18.793090+00:00",
   "conditions_summary": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
     "forecast_temp_f": 47,
-    "forecast_wind_mph": 12.0,
+    "forecast_wind_mph": 8.0,
     "forecast_precip_chance": 29,
-    "daylight_remaining_minutes": 91,
+    "daylight_remaining_minutes": 89,
     "snow_depth_in": 0.0,
     "active_closure_ids": []
   },
@@ -1046,65 +1046,6 @@
       }
     },
     {
-      "trail_id": "osmway-crandon---pelican-lake",
-      "name": "Crandon - Pelican Lake",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Crandon",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 13.0,
-        "precip_chance": 12,
-        "short_forecast": "Mostly Cloudy"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Argonne 1.5-NW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
       "trail_id": "osmway-dalrymple-east-hunter-hiking-trail",
       "name": "Dalrymple East Hunter Hiking Trail",
       "score": 86.8,
@@ -1406,65 +1347,6 @@
       }
     },
     {
-      "trail_id": "osmway-forest-trail-308",
-      "name": "Forest Trail 308",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Whittlesey",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 54,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Medford Taylor County Airport",
-        "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
       "trail_id": "osmway-forest-trail-316-taylor",
       "name": "Forest Trail 316",
       "score": 86.8,
@@ -1755,65 +1637,6 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Stevens Point",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-halley-creek-bird-trail",
-      "name": "Halley Creek Bird Trail",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Wabeno",
-        "period": "This Afternoon",
-        "temp_f": 46,
-        "wind_mph": 12.0,
-        "precip_chance": 10,
-        "short_forecast": "Mostly Cloudy"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Argonne 1.5-NW",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -5313,6 +5136,65 @@
       }
     },
     {
+      "trail_id": "osmway-crandon---pelican-lake",
+      "name": "Crandon - Pelican Lake",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Crandon",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 13.0,
+        "precip_chance": 12,
+        "short_forecast": "Mostly Cloudy"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Argonne 1.5-NW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
       "trail_id": "osmway-eau-claire-river-trail",
       "name": "Eau Claire River Trail",
       "score": 82.2,
@@ -5490,6 +5372,65 @@
       }
     },
     {
+      "trail_id": "osmway-forest-trail-308",
+      "name": "Forest Trail 308",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Whittlesey",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 9.0,
+        "precip_chance": 54,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Medford Taylor County Airport",
+        "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
       "trail_id": "osmway-forest-trail-317",
       "name": "Forest Trail 317",
       "score": 82.2,
@@ -5608,65 +5549,6 @@
       }
     },
     {
-      "trail_id": "osmway-forest-trail-3522",
-      "name": "Forest Trail 3522",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Three Lakes",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 8,
-        "short_forecast": "Mostly Cloudy"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Phelps",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
       "trail_id": "osmway-giant-white-pine-trail",
       "name": "Giant White Pine Trail",
       "score": 82.2,
@@ -5714,6 +5596,65 @@
         "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
+        "precip_chance": 10,
+        "short_forecast": "Mostly Cloudy"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Argonne 1.5-NW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-halley-creek-bird-trail",
+      "name": "Halley Creek Bird Trail",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Wabeno",
+        "period": "This Afternoon",
+        "temp_f": 46,
+        "wind_mph": 12.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -10509,6 +10450,65 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Argonne 1.5-NW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-forest-trail-3522",
+      "name": "Forest Trail 3522",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~90 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Three Lakes",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 9.0,
+        "precip_chance": 8,
+        "short_forecast": "Mostly Cloudy"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Phelps",
         "date": "2026-12-12",
         "readiness": []
       }
