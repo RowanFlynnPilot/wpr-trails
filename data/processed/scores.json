@@ -1,12 +1,12 @@
 {
-  "computed_at": "2026-12-12T19:42:31.774798+00:00",
+  "computed_at": "2026-12-12T20:20:58.206144+00:00",
   "conditions_summary": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
     "forecast_temp_f": 47,
     "forecast_wind_mph": 12.0,
     "forecast_precip_chance": 29,
-    "daylight_remaining_minutes": 154,
+    "daylight_remaining_minutes": 116,
     "snow_depth_in": 0.0,
     "active_closure_ids": []
   },
@@ -59,7 +59,7 @@
         "place": "Rib Mountain",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 9.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -118,7 +118,7 @@
         "place": "Rib Mountain",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 9.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -177,7 +177,7 @@
         "place": "Rib Mountain",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 9.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -236,7 +236,7 @@
         "place": "Rib Mountain",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 9.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -295,7 +295,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 38,
         "short_forecast": "Chance Light Rain"
       },
@@ -360,7 +360,7 @@
         "place": "Elderon",
         "period": "This Afternoon",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -425,7 +425,7 @@
         "place": "Rib Mountain",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 9.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -484,7 +484,7 @@
         "place": "Mosinee",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 34,
         "short_forecast": "Chance Light Rain"
       },
@@ -543,7 +543,7 @@
         "place": "Lake Tomahawk",
         "period": "This Afternoon",
         "temp_f": 43,
-        "wind_mph": 9.0,
+        "wind_mph": 12.0,
         "precip_chance": 24,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -602,7 +602,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -661,7 +661,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 8,
         "short_forecast": "Mostly Cloudy"
       },
@@ -720,7 +720,7 @@
         "place": "Mosinee",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 34,
         "short_forecast": "Chance Light Rain"
       },
@@ -779,7 +779,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -838,7 +838,7 @@
         "place": "Mosinee",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 34,
         "short_forecast": "Chance Light Rain"
       },
@@ -848,71 +848,6 @@
         "station": "Rudolph 2.1 NNE",
         "date": "2026-12-12",
         "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-a-loop",
-      "name": "A Loop",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "No snow cover"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Park Falls",
-        "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
-        "precip_chance": 50,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Butternut 3SW",
-        "date": "2026-12-12",
-        "readiness": [
-          {
-            "activity": "xc_ski",
-            "needs_in": 4,
-            "ready": false
-          }
-        ]
       }
     },
     {
@@ -1021,66 +956,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
-        "precip_chance": 8,
-        "short_forecast": "Mostly Cloudy"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Phelps",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-anvil-ninemile-trail",
-      "name": "Anvil Ninemile Trail",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Three Lakes",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 8,
         "short_forecast": "Mostly Cloudy"
       },
@@ -1139,7 +1015,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -1269,7 +1145,7 @@
         "place": "Tomahawk",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 12.0,
+        "wind_mph": 8.0,
         "precip_chance": 21,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -1277,65 +1153,6 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Rhinelander",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-bluejay-loop",
-      "name": "Bluejay Loop",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 27,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill 7.0 W",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -1387,7 +1204,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -1446,7 +1263,7 @@
         "place": "Hatley",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 28,
         "short_forecast": "Chance Light Rain"
       },
@@ -1505,7 +1322,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -1623,7 +1440,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 38,
         "short_forecast": "Chance Light Rain"
       },
@@ -1688,7 +1505,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -1753,7 +1570,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -1876,8 +1693,8 @@
       "forecast": {
         "place": "Crandon",
         "period": "This Afternoon",
-        "temp_f": 43,
-        "wind_mph": 10.0,
+        "temp_f": 44,
+        "wind_mph": 13.0,
         "precip_chance": 12,
         "short_forecast": "Mostly Cloudy"
       },
@@ -1936,7 +1753,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -1995,7 +1812,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -2054,7 +1871,7 @@
         "place": "Tomahawk",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 12.0,
+        "wind_mph": 8.0,
         "precip_chance": 21,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -2172,7 +1989,7 @@
         "place": "Hatley",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 28,
         "short_forecast": "Chance Light Rain"
       },
@@ -2181,124 +1998,6 @@
         "new_snow_in": 0.0,
         "station": "Wausau Asos",
         "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-flambeau-atv-trail-103-north",
-      "name": "Flambeau ATV Trail 103 North",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Park Falls",
-        "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
-        "precip_chance": 50,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Butternut 3SW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-flambeau-atv-trail-104",
-      "name": "Flambeau ATV Trail 104",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Park Falls",
-        "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
-        "precip_chance": 50,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Butternut 3SW",
-        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -2365,124 +2064,6 @@
             "ready": false
           }
         ]
-      }
-    },
-    {
-      "trail_id": "osmway-forest-trail-304",
-      "name": "Forest Trail 304",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Gilman",
-        "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 10.0,
-        "precip_chance": 60,
-        "short_forecast": "Light Rain Likely"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Medford Taylor County Airport",
-        "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-forest-trail-306",
-      "name": "Forest Trail 306",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Whittlesey",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 54,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Medford Taylor County Airport",
-        "date": "2026-12-11",
-        "readiness": []
       }
     },
     {
@@ -2591,7 +2172,7 @@
         "place": "Gilman",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 10.0,
+        "wind_mph": 9.0,
         "precip_chance": 60,
         "short_forecast": "Light Rain Likely"
       },
@@ -2600,183 +2181,6 @@
         "new_snow_in": 0.0,
         "station": "Medford Taylor County Airport",
         "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-forest-trail-317",
-      "name": "Forest Trail 317",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Gilman",
-        "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 10.0,
-        "precip_chance": 60,
-        "short_forecast": "Light Rain Likely"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Medford Taylor County Airport",
-        "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-forest-trail-318",
-      "name": "Forest Trail 318",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Gilman",
-        "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 10.0,
-        "precip_chance": 60,
-        "short_forecast": "Light Rain Likely"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Medford Taylor County Airport",
-        "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-forest-trail-3522",
-      "name": "Forest Trail 3522",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Three Lakes",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 8.0,
-        "precip_chance": 8,
-        "short_forecast": "Mostly Cloudy"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Phelps",
-        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -2827,7 +2231,7 @@
         "place": "White Lake",
         "period": "This Afternoon",
         "temp_f": 46,
-        "wind_mph": 8.0,
+        "wind_mph": 10.0,
         "precip_chance": 16,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -2886,7 +2290,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 8,
         "short_forecast": "Mostly Cloudy"
       },
@@ -2945,7 +2349,7 @@
         "place": "Mosinee",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 34,
         "short_forecast": "Chance Light Rain"
       },
@@ -3004,7 +2408,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -3063,7 +2467,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -3122,7 +2526,7 @@
         "place": "Wabeno",
         "period": "This Afternoon",
         "temp_f": 46,
-        "wind_mph": 8.0,
+        "wind_mph": 12.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -3180,8 +2584,8 @@
       "forecast": {
         "place": "Park Falls",
         "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
+        "temp_f": 43,
+        "wind_mph": 5.0,
         "precip_chance": 48,
         "short_forecast": "Chance Light Rain"
       },
@@ -3240,7 +2644,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 23,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -3299,7 +2703,7 @@
         "place": "Rib Mountain",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 9.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -3358,7 +2762,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -3417,7 +2821,7 @@
         "place": "Chain O' Lakes",
         "period": "This Afternoon",
         "temp_f": 52,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -3476,7 +2880,7 @@
         "place": "Laona",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 13.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -3484,65 +2888,6 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Argonne 1.5-NW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-kalinke-to-doering",
-      "name": "Kalinke to Doering",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 9.0,
-        "precip_chance": 23,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Wausau 7.8 ENE",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -3594,7 +2939,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -3653,7 +2998,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -3712,7 +3057,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -3777,7 +3122,7 @@
         "place": "Hatley",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 28,
         "short_forecast": "Chance Light Rain"
       },
@@ -3845,65 +3190,6 @@
         "new_snow_in": 0.0,
         "station": "Neillsville 3ESE",
         "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-luna-lake-trail",
-      "name": "Luna Lake Trail",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Three Lakes",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 8.0,
-        "precip_chance": 8,
-        "short_forecast": "Mostly Cloudy"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Phelps",
-        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -4019,7 +3305,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -4078,7 +3364,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -4137,7 +3423,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 8,
         "short_forecast": "Mostly Cloudy"
       },
@@ -4196,7 +3482,7 @@
         "place": "Laona",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 13.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -4206,71 +3492,6 @@
         "station": "Argonne 1.5-NW",
         "date": "2026-12-12",
         "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-northwest-passage",
-      "name": "Northwest Passage",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "No snow cover"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Stevens Point",
-        "period": "This Afternoon",
-        "temp_f": 50,
-        "wind_mph": 13.0,
-        "precip_chance": 35,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Plover 1.4 S",
-        "date": "2026-12-12",
-        "readiness": [
-          {
-            "activity": "xc_ski",
-            "needs_in": 4,
-            "ready": false
-          }
-        ]
       }
     },
     {
@@ -4444,7 +3665,7 @@
         "place": "Arpin",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 15.0,
+        "wind_mph": 13.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -4516,65 +3737,6 @@
       }
     },
     {
-      "trail_id": "osmway-riley-creek-hunter-hiking-trail",
-      "name": "Riley Creek Hunter Hiking Trail",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Park Falls",
-        "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
-        "precip_chance": 50,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Phillips 0.4 SSW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
       "trail_id": "osmway-road-2360",
       "name": "Road 2360",
       "score": 86.8,
@@ -4621,7 +3783,7 @@
         "place": "Newald",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 10.0,
         "precip_chance": 8,
         "short_forecast": "Mostly Cloudy"
       },
@@ -4629,183 +3791,6 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Argonne 1.5-NW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-rock-the-wierzba",
-      "name": "Rock the Wierzba",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Hatley",
-        "period": "This Afternoon",
-        "temp_f": 47,
-        "wind_mph": 12.0,
-        "precip_chance": 28,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Wausau 7.8 ENE",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-rookery",
-      "name": "Rookery",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Hatley",
-        "period": "This Afternoon",
-        "temp_f": 47,
-        "wind_mph": 12.0,
-        "precip_chance": 28,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Wausau 7.8 ENE",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-ruby-ridge",
-      "name": "Ruby Ridge",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Hatley",
-        "period": "This Afternoon",
-        "temp_f": 47,
-        "wind_mph": 12.0,
-        "precip_chance": 28,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Wausau 7.8 ENE",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -4856,8 +3841,8 @@
       "forecast": {
         "place": "Park Falls",
         "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
+        "temp_f": 43,
+        "wind_mph": 5.0,
         "precip_chance": 48,
         "short_forecast": "Chance Light Rain"
       },
@@ -5171,65 +4156,6 @@
       }
     },
     {
-      "trail_id": "osmway-the-hollow",
-      "name": "The Hollow",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 9.0,
-        "precip_chance": 23,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
       "trail_id": "osmway-towering-pines-loop",
       "name": "Towering Pines Loop",
       "score": 86.8,
@@ -5276,7 +4202,7 @@
         "place": "Elcho",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -5341,7 +4267,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -5400,7 +4326,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -5459,7 +4385,7 @@
         "place": "Lac du Flambeau",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 42,
         "short_forecast": "Chance Light Rain"
       },
@@ -5760,7 +4686,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -5878,7 +4804,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -6002,7 +4928,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -6067,7 +4993,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -6132,7 +5058,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 23,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -6141,65 +5067,6 @@
         "new_snow_in": 0.0,
         "station": "Merrill",
         "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-yellow-jacket",
-      "name": "Yellow Jacket",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Hatfield",
-        "period": "This Afternoon",
-        "temp_f": 49,
-        "wind_mph": 10.0,
-        "precip_chance": 46,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Neillsville 3ESE",
-        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -6380,7 +5247,7 @@
         "place": "Fenwood",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 13.0,
+        "wind_mph": 10.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -6439,7 +5306,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 38,
         "short_forecast": "Chance Light Rain"
       },
@@ -6498,7 +5365,7 @@
         "place": "Arpin",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 15.0,
+        "wind_mph": 13.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -6563,7 +5430,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -6681,7 +5548,7 @@
         "place": "White Lake",
         "period": "This Afternoon",
         "temp_f": 46,
-        "wind_mph": 8.0,
+        "wind_mph": 10.0,
         "precip_chance": 16,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -6740,7 +5607,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -6799,7 +5666,7 @@
         "place": "Chain O' Lakes",
         "period": "This Afternoon",
         "temp_f": 52,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -6809,130 +5676,6 @@
         "station": "Plover 1.4 S",
         "date": "2026-12-12",
         "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-lily-mill-fl",
-      "name": "Lily Mill Fl",
-      "score": 85.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.95,
-          "weight": 0.2,
-          "note": "Mostly comfortable conditions"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Elcho",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 17,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Rhinelander",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-oneida-cty-snowmobile-route-15",
-      "name": "Oneida Cty Snowmobile Route 15",
-      "score": 85.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.95,
-          "weight": 0.2,
-          "note": "Mostly comfortable conditions"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Rhinelander",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 16,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Rhinelander 5.2 N",
-        "date": "2026-12-12",
-        "readiness": [
-          {
-            "activity": "snowmobile",
-            "needs_in": null,
-            "ready": null
-          }
-        ]
       }
     },
     {
@@ -6982,7 +5725,7 @@
         "place": "Hatley",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 28,
         "short_forecast": "Chance Light Rain"
       },
@@ -7041,7 +5784,7 @@
         "place": "Gilman",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 10.0,
+        "wind_mph": 9.0,
         "precip_chance": 60,
         "short_forecast": "Light Rain Likely"
       },
@@ -7100,7 +5843,7 @@
         "place": "Arpin",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 15.0,
+        "wind_mph": 13.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -7165,7 +5908,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 8,
         "short_forecast": "Mostly Cloudy"
       },
@@ -7224,7 +5967,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 23,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -7234,71 +5977,6 @@
         "station": "Merrill",
         "date": "2026-12-12",
         "readiness": []
-      }
-    },
-    {
-      "trail_id": "iat-grandfather-falls",
-      "name": "Ice Age Trail - Grandfather Falls",
-      "score": 84.7,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 0.95,
-          "weight": 0.2,
-          "note": "Mostly comfortable conditions"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.85,
-          "weight": 0.1,
-          "note": "Verified 226 days ago"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 27,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill 7.0 W",
-        "date": "2026-12-12",
-        "readiness": [
-          {
-            "activity": "snowshoe",
-            "needs_in": 6,
-            "ready": false
-          }
-        ]
       }
     },
     {
@@ -7348,7 +6026,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 23,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -7407,7 +6085,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 8.0,
+        "wind_mph": 6.0,
         "precip_chance": 32,
         "short_forecast": "Chance Light Rain"
       },
@@ -7466,7 +6144,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 8.0,
+        "wind_mph": 6.0,
         "precip_chance": 32,
         "short_forecast": "Chance Light Rain"
       },
@@ -7525,7 +6203,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 38,
         "short_forecast": "Chance Light Rain"
       },
@@ -7534,65 +6212,6 @@
         "new_snow_in": 0.0,
         "station": "Medford Taylor County Airport",
         "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osm-iat---grandfather-falls-turtle-rock-connection",
-      "name": "IAT - Grandfather Falls-Turtle Rock connection",
-      "score": 83.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 27,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill 7.0 W",
-        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -7656,65 +6275,6 @@
       }
     },
     {
-      "trail_id": "osm-iat---waupaca-river-connection",
-      "name": "IAT - Waupaca River connection",
-      "score": 83.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Chain O' Lakes",
-        "period": "This Afternoon",
-        "temp_f": 52,
-        "wind_mph": 13.0,
-        "precip_chance": 36,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Plover 1.4 S",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
       "trail_id": "osmway-ahdawagam-red-trail",
       "name": "Ahdawagam Red Trail",
       "score": 83.8,
@@ -7761,7 +6321,7 @@
         "place": "Wisconsin Rapids",
         "period": "This Afternoon",
         "temp_f": 51,
-        "wind_mph": 15.0,
+        "wind_mph": 12.0,
         "precip_chance": 34,
         "short_forecast": "Chance Light Rain"
       },
@@ -7820,7 +6380,7 @@
         "place": "Arpin",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 15.0,
+        "wind_mph": 13.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -7879,7 +6439,7 @@
         "place": "Marshfield",
         "period": "This Afternoon",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -7938,7 +6498,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -7997,7 +6557,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -8056,7 +6616,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -8115,7 +6675,7 @@
         "place": "Elcho",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -8174,7 +6734,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -8182,65 +6742,6 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Plover 1.4 S",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-river-bend-trail",
-      "name": "River Bend Trail",
-      "score": 83.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 27,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -8292,7 +6793,7 @@
         "place": "Nelsonville",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -8351,7 +6852,7 @@
         "place": "Marshfield",
         "period": "This Afternoon",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -8410,7 +6911,7 @@
         "place": "Pittsville",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 10.0,
         "precip_chance": 33,
         "short_forecast": "Chance Light Rain"
       },
@@ -8420,71 +6921,6 @@
         "station": "Neillsville 3ESE",
         "date": "2026-12-11",
         "readiness": []
-      }
-    },
-    {
-      "trail_id": "iat-antigo-heights",
-      "name": "Ice Age Trail - Antigo Heights",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "No snow cover"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Post Lake",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 10.0,
-        "precip_chance": 17,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Antigo",
-        "date": "2026-12-11",
-        "readiness": [
-          {
-            "activity": "snowshoe",
-            "needs_in": 6,
-            "ready": false
-          }
-        ]
       }
     },
     {
@@ -8534,7 +6970,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 8.0,
+        "wind_mph": 6.0,
         "precip_chance": 32,
         "short_forecast": "Chance Light Rain"
       },
@@ -8599,7 +7035,7 @@
         "place": "Chain O' Lakes",
         "period": "This Afternoon",
         "temp_f": 52,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -8664,72 +7100,7 @@
         "place": "Nelsonville",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
-        "precip_chance": 35,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Plover 1.4 S",
-        "date": "2026-12-12",
-        "readiness": [
-          {
-            "activity": "snowshoe",
-            "needs_in": 6,
-            "ready": false
-          }
-        ]
-      }
-    },
-    {
-      "trail_id": "iat-new-hope",
-      "name": "Ice Age Trail - New Hope",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "No snow cover"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Nelsonville",
-        "period": "This Afternoon",
-        "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -8813,8 +7184,8 @@
       }
     },
     {
-      "trail_id": "iat-timberland-wilderness",
-      "name": "Ice Age Trail - Timberland Wilderness",
+      "trail_id": "osmway-a-loop",
+      "name": "A Loop",
       "score": 82.2,
       "factors": [
         {
@@ -8856,30 +7227,30 @@
       ],
       "hard_filters_failed": [],
       "forecast": {
-        "place": "Rib Lake",
+        "place": "Park Falls",
         "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 8.0,
-        "precip_chance": 32,
+        "temp_f": 42,
+        "wind_mph": 5.0,
+        "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Merrill 7.0 W",
+        "station": "Butternut 3SW",
         "date": "2026-12-12",
         "readiness": [
           {
-            "activity": "snowshoe",
-            "needs_in": 6,
+            "activity": "xc_ski",
+            "needs_in": 4,
             "ready": false
           }
         ]
       }
     },
     {
-      "trail_id": "osm-luna---white-deer-trail",
-      "name": "Luna - White Deer Trail",
+      "trail_id": "osmway-anvil-ninemile-trail",
+      "name": "Anvil Ninemile Trail",
       "score": 82.2,
       "factors": [
         {
@@ -8924,7 +7295,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 8,
         "short_forecast": "Mostly Cloudy"
       },
@@ -8937,8 +7308,8 @@
       }
     },
     {
-      "trail_id": "osmway-east-mtb-loop",
-      "name": "East MTB Loop",
+      "trail_id": "osmway-bluejay-loop",
+      "name": "Bluejay Loop",
       "score": 82.2,
       "factors": [
         {
@@ -8980,17 +7351,371 @@
       ],
       "hard_filters_failed": [],
       "forecast": {
-        "place": "Port Edwards",
+        "place": "Merrill",
         "period": "This Afternoon",
-        "temp_f": 51,
-        "wind_mph": 12.0,
-        "precip_chance": 34,
+        "temp_f": 44,
+        "wind_mph": 7.0,
+        "precip_chance": 27,
         "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Wis Rapids Grand Av B",
+        "station": "Merrill 7.0 W",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-flambeau-atv-trail-103-north",
+      "name": "Flambeau ATV Trail 103 North",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Park Falls",
+        "period": "This Afternoon",
+        "temp_f": 42,
+        "wind_mph": 5.0,
+        "precip_chance": 50,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Butternut 3SW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-flambeau-atv-trail-104",
+      "name": "Flambeau ATV Trail 104",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Park Falls",
+        "period": "This Afternoon",
+        "temp_f": 42,
+        "wind_mph": 5.0,
+        "precip_chance": 50,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Butternut 3SW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-forest-trail-304",
+      "name": "Forest Trail 304",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Gilman",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 9.0,
+        "precip_chance": 60,
+        "short_forecast": "Light Rain Likely"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Medford Taylor County Airport",
+        "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-forest-trail-306",
+      "name": "Forest Trail 306",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Whittlesey",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 9.0,
+        "precip_chance": 54,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Medford Taylor County Airport",
+        "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-forest-trail-317",
+      "name": "Forest Trail 317",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Gilman",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 9.0,
+        "precip_chance": 60,
+        "short_forecast": "Light Rain Likely"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Medford Taylor County Airport",
+        "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-forest-trail-318",
+      "name": "Forest Trail 318",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Gilman",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 9.0,
+        "precip_chance": 60,
+        "short_forecast": "Light Rain Likely"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Medford Taylor County Airport",
         "date": "2026-12-11",
         "readiness": []
       }
@@ -9055,8 +7780,8 @@
       }
     },
     {
-      "trail_id": "osmway-forest-trail-3541",
-      "name": "Forest Trail 3541",
+      "trail_id": "osmway-forest-trail-3522",
+      "name": "Forest Trail 3522",
       "score": 82.2,
       "factors": [
         {
@@ -9098,24 +7823,679 @@
       ],
       "hard_filters_failed": [],
       "forecast": {
-        "place": "White Lake",
+        "place": "Three Lakes",
         "period": "This Afternoon",
-        "temp_f": 46,
-        "wind_mph": 8.0,
-        "precip_chance": 16,
-        "short_forecast": "Slight Chance Light Rain"
+        "temp_f": 44,
+        "wind_mph": 9.0,
+        "precip_chance": 8,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "White Lake 1 SE",
+        "station": "Phelps",
         "date": "2026-12-12",
         "readiness": []
       }
     },
     {
-      "trail_id": "osmway-goat-dance",
-      "name": "Goat Dance",
+      "trail_id": "osmway-heinemania",
+      "name": "Heinemania",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Merrill",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 8.0,
+        "precip_chance": 23,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-kalinke-to-doering",
+      "name": "Kalinke to Doering",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Merrill",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 8.0,
+        "precip_chance": 23,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Wausau 7.8 ENE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-luna-lake-trail",
+      "name": "Luna Lake Trail",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Three Lakes",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 9.0,
+        "precip_chance": 8,
+        "short_forecast": "Mostly Cloudy"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Phelps",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-nf-road-2133",
+      "name": "Nf Road 2133",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Laona",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 13.0,
+        "precip_chance": 10,
+        "short_forecast": "Mostly Cloudy"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Argonne 1.5-NW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-northwest-passage",
+      "name": "Northwest Passage",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "No snow cover"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Stevens Point",
+        "period": "This Afternoon",
+        "temp_f": 50,
+        "wind_mph": 14.0,
+        "precip_chance": 35,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Plover 1.4 S",
+        "date": "2026-12-12",
+        "readiness": [
+          {
+            "activity": "xc_ski",
+            "needs_in": 4,
+            "ready": false
+          }
+        ]
+      }
+    },
+    {
+      "trail_id": "osmway-old-school",
+      "name": "Old School",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Merrill",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 8.0,
+        "precip_chance": 23,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-riley-creek-hunter-hiking-trail",
+      "name": "Riley Creek Hunter Hiking Trail",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Park Falls",
+        "period": "This Afternoon",
+        "temp_f": 42,
+        "wind_mph": 5.0,
+        "precip_chance": 50,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Phillips 0.4 SSW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-rock-the-wierzba",
+      "name": "Rock the Wierzba",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Hatley",
+        "period": "This Afternoon",
+        "temp_f": 47,
+        "wind_mph": 10.0,
+        "precip_chance": 28,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Wausau 7.8 ENE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-rookery",
+      "name": "Rookery",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Hatley",
+        "period": "This Afternoon",
+        "temp_f": 47,
+        "wind_mph": 10.0,
+        "precip_chance": 28,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Wausau 7.8 ENE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-ruby-ridge",
+      "name": "Ruby Ridge",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Hatley",
+        "period": "This Afternoon",
+        "temp_f": 47,
+        "wind_mph": 10.0,
+        "precip_chance": 28,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Wausau 7.8 ENE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-the-hollow",
+      "name": "The Hollow",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Merrill",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 8.0,
+        "precip_chance": 23,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-yellow-jacket",
+      "name": "Yellow Jacket",
       "score": 82.2,
       "factors": [
         {
@@ -9173,9 +8553,9 @@
       }
     },
     {
-      "trail_id": "osmway-heinemania",
-      "name": "Heinemania",
-      "score": 82.2,
+      "trail_id": "osmway-lily-mill-fl",
+      "name": "Lily Mill Fl",
+      "score": 81.2,
       "factors": [
         {
           "name": "mud_risk",
@@ -9191,9 +8571,9 @@
         },
         {
           "name": "exposure",
-          "value": 1.0,
+          "value": 0.95,
           "weight": 0.2,
-          "note": "Sheltered from weather"
+          "note": "Mostly comfortable conditions"
         },
         {
           "name": "seasonality",
@@ -9216,377 +8596,17 @@
       ],
       "hard_filters_failed": [],
       "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 9.0,
-        "precip_chance": 23,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-lost-lake-hunter-hiking-trail",
-      "name": "Lost Lake Hunter Hiking Trail",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Park Falls",
-        "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
-        "precip_chance": 50,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Butternut 3SW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-lost-lake-loop",
-      "name": "Lost Lake Loop",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Lac du Flambeau",
-        "period": "This Afternoon",
-        "temp_f": 43,
-        "wind_mph": 10.0,
-        "precip_chance": 39,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Minocqua",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-nf-road-2133",
-      "name": "Nf Road 2133",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Laona",
+        "place": "Elcho",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 10,
-        "short_forecast": "Mostly Cloudy"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Argonne 1.5-NW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-nordic-trail",
-      "name": "Nordic Trail",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "No snow cover"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Rib Lake",
-        "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 9.0,
-        "precip_chance": 38,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Brantwood 2.5 S",
-        "date": "2026-12-12",
-        "readiness": [
-          {
-            "activity": "xc_ski",
-            "needs_in": 4,
-            "ready": false
-          }
-        ]
-      }
-    },
-    {
-      "trail_id": "osmway-oktoberfest",
-      "name": "Oktoberfest",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 9.0,
-        "precip_chance": 23,
+        "wind_mph": 10.0,
+        "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Merrill",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-old-school",
-      "name": "Old School",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "This Afternoon",
-        "temp_f": 45,
-        "wind_mph": 9.0,
-        "precip_chance": 23,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill",
+        "station": "Rhinelander",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -9638,7 +8658,7 @@
         "place": "Elcho",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -9651,8 +8671,8 @@
       }
     },
     {
-      "trail_id": "osmway-nf-2387",
-      "name": "NF-2387",
+      "trail_id": "osmway-oneida-cty-snowmobile-route-15",
+      "name": "Oneida Cty Snowmobile Route 15",
       "score": 81.2,
       "factors": [
         {
@@ -9694,201 +8714,30 @@
       ],
       "hard_filters_failed": [],
       "forecast": {
-        "place": "Newald",
+        "place": "Rhinelander",
         "period": "This Afternoon",
-        "temp_f": 44,
-        "wind_mph": 8.0,
-        "precip_chance": 8,
-        "short_forecast": "Mostly Cloudy"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Argonne 1.5-NW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-section-19-loop",
-      "name": "Section 19 Loop",
-      "score": 81.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 0.95,
-          "weight": 0.2,
-          "note": "Mostly comfortable conditions"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Lac du Flambeau",
-        "period": "This Afternoon",
-        "temp_f": 43,
-        "wind_mph": 10.0,
-        "precip_chance": 39,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Minocqua",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osm-iat---dells-of-the-eau-claire-plover-river-connector",
-      "name": "IAT - Dells of the Eau Claire-Plover River connector",
-      "score": 79.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Aniwa",
-        "period": "This Afternoon",
-        "temp_f": 47,
-        "wind_mph": 10.0,
-        "precip_chance": 25,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Wausau 7.8 ENE",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osm-iat---pine-line-mondeaux-esker-connection",
-      "name": "IAT - Pine Line-Mondeaux Esker connection",
-      "score": 79.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Rib Lake",
-        "period": "This Afternoon",
-        "temp_f": 44,
+        "temp_f": 45,
         "wind_mph": 9.0,
-        "precip_chance": 38,
-        "short_forecast": "Chance Light Rain"
+        "precip_chance": 16,
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Medford Taylor County Airport",
-        "date": "2026-12-11",
-        "readiness": []
+        "station": "Rhinelander 5.2 N",
+        "date": "2026-12-12",
+        "readiness": [
+          {
+            "activity": "snowmobile",
+            "needs_in": null,
+            "ready": null
+          }
+        ]
       }
     },
     {
-      "trail_id": "osm-iat---white-cedar-ringle-connector",
-      "name": "IAT - White Cedar-Ringle connector",
+      "trail_id": "osm-iat---grandfather-falls-turtle-rock-connection",
+      "name": "IAT - Grandfather Falls-Turtle Rock connection",
       "score": 79.2,
       "factors": [
         {
@@ -9930,24 +8779,24 @@
       ],
       "hard_filters_failed": [],
       "forecast": {
-        "place": "Elderon",
+        "place": "Merrill",
         "period": "This Afternoon",
-        "temp_f": 48,
-        "wind_mph": 13.0,
-        "precip_chance": 30,
+        "temp_f": 44,
+        "wind_mph": 7.0,
+        "precip_chance": 27,
         "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Wausau 7.8 ENE",
+        "station": "Merrill 7.0 W",
         "date": "2026-12-12",
         "readiness": []
       }
     },
     {
-      "trail_id": "osmway-ahdawagam-green-trail",
-      "name": "Ahdawagam Green Trail",
+      "trail_id": "osm-iat---waupaca-river-connection",
+      "name": "IAT - Waupaca River connection",
       "score": 79.2,
       "factors": [
         {
@@ -9989,18 +8838,77 @@
       ],
       "hard_filters_failed": [],
       "forecast": {
-        "place": "Wisconsin Rapids",
+        "place": "Chain O' Lakes",
         "period": "This Afternoon",
-        "temp_f": 51,
-        "wind_mph": 15.0,
-        "precip_chance": 34,
+        "temp_f": 52,
+        "wind_mph": 14.0,
+        "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Wis Rapids Grand Av B",
-        "date": "2026-12-11",
+        "station": "Plover 1.4 S",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-river-bend-trail",
+      "name": "River Bend Trail",
+      "score": 79.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Merrill",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 7.0,
+        "precip_chance": 27,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill",
+        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -10051,7 +8959,7 @@
         "place": "Tomahawk",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 12.0,
+        "wind_mph": 8.0,
         "precip_chance": 21,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -10116,7 +9024,7 @@
         "place": "Chain O' Lakes",
         "period": "This Afternoon",
         "temp_f": 52,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -10200,6 +9108,71 @@
       }
     },
     {
+      "trail_id": "iat-grandfather-falls",
+      "name": "Ice Age Trail - Grandfather Falls",
+      "score": 77.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~147 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 0.95,
+          "weight": 0.2,
+          "note": "Mostly comfortable conditions"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.85,
+          "weight": 0.1,
+          "note": "Verified 226 days ago"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Merrill",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 7.0,
+        "precip_chance": 27,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill 7.0 W",
+        "date": "2026-12-12",
+        "readiness": [
+          {
+            "activity": "snowshoe",
+            "needs_in": 6,
+            "ready": false
+          }
+        ]
+      }
+    },
+    {
       "trail_id": "osm-yellow-trail",
       "name": "Yellow Trail",
       "score": 75.2,
@@ -10246,7 +9219,7 @@
         "place": "Rib Mountain",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 12.0,
+        "wind_mph": 9.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -10256,6 +9229,71 @@
         "station": "Wausau Asos",
         "date": "2026-12-11",
         "readiness": []
+      }
+    },
+    {
+      "trail_id": "iat-antigo-heights",
+      "name": "Ice Age Trail - Antigo Heights",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~118 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "No snow cover"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Post Lake",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 13.0,
+        "precip_chance": 17,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Antigo",
+        "date": "2026-12-11",
+        "readiness": [
+          {
+            "activity": "snowshoe",
+            "needs_in": 6,
+            "ready": false
+          }
+        ]
       }
     },
     {
@@ -10305,7 +9343,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 7.0,
         "precip_chance": 27,
         "short_forecast": "Chance Light Rain"
       },
@@ -10370,7 +9408,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 38,
         "short_forecast": "Chance Light Rain"
       },
@@ -10435,7 +9473,7 @@
         "place": "Summit Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 12.0,
         "precip_chance": 18,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -10565,7 +9603,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -10630,7 +9668,7 @@
         "place": "Gilman",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 10.0,
+        "wind_mph": 9.0,
         "precip_chance": 60,
         "short_forecast": "Light Rain Likely"
       },
@@ -10695,7 +9733,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -10779,6 +9817,71 @@
       }
     },
     {
+      "trail_id": "iat-new-hope",
+      "name": "Ice Age Trail - New Hope",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~141 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "No snow cover"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Nelsonville",
+        "period": "This Afternoon",
+        "temp_f": 50,
+        "wind_mph": 12.0,
+        "precip_chance": 35,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Plover 1.4 S",
+        "date": "2026-12-12",
+        "readiness": [
+          {
+            "activity": "snowshoe",
+            "needs_in": 6,
+            "ready": false
+          }
+        ]
+      }
+    },
+    {
       "trail_id": "iat-new-wood",
       "name": "Ice Age Trail - New Wood",
       "score": 74.8,
@@ -10825,7 +9928,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 8.0,
+        "wind_mph": 6.0,
         "precip_chance": 32,
         "short_forecast": "Chance Light Rain"
       },
@@ -10890,7 +9993,7 @@
         "place": "Elcho",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 10.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -10955,7 +10058,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 38,
         "short_forecast": "Chance Light Rain"
       },
@@ -11085,7 +10188,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -11094,6 +10197,71 @@
         "new_snow_in": 0.0,
         "station": "Antigo",
         "date": "2026-12-11",
+        "readiness": [
+          {
+            "activity": "snowshoe",
+            "needs_in": 6,
+            "ready": false
+          }
+        ]
+      }
+    },
+    {
+      "trail_id": "iat-timberland-wilderness",
+      "name": "Ice Age Trail - Timberland Wilderness",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~145 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "No snow cover"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Rib Lake",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 6.0,
+        "precip_chance": 32,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill 7.0 W",
+        "date": "2026-12-12",
         "readiness": [
           {
             "activity": "snowshoe",
@@ -11150,7 +10318,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 7.0,
         "precip_chance": 27,
         "short_forecast": "Chance Light Rain"
       },
@@ -11215,7 +10383,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 23,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -11280,7 +10448,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 8.0,
+        "wind_mph": 6.0,
         "precip_chance": 32,
         "short_forecast": "Chance Light Rain"
       },
@@ -11345,7 +10513,7 @@
         "place": "Mosinee",
         "period": "This Afternoon",
         "temp_f": 49,
-        "wind_mph": 12.0,
+        "wind_mph": 10.0,
         "precip_chance": 34,
         "short_forecast": "Chance Light Rain"
       },
@@ -11353,6 +10521,65 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Rudolph 2.1 NNE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osm-luna---white-deer-trail",
+      "name": "Luna - White Deer Trail",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~125 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Three Lakes",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 9.0,
+        "precip_chance": 8,
+        "short_forecast": "Mostly Cloudy"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Phelps",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -11404,7 +10631,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 23,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -11413,6 +10640,65 @@
         "new_snow_in": 0.0,
         "station": "Merrill",
         "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-east-mtb-loop",
+      "name": "East MTB Loop",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~122 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Port Edwards",
+        "period": "This Afternoon",
+        "temp_f": 51,
+        "wind_mph": 12.0,
+        "precip_chance": 34,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Wis Rapids Grand Av B",
+        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -11463,7 +10749,7 @@
         "place": "Fenwood",
         "period": "This Afternoon",
         "temp_f": 47,
-        "wind_mph": 13.0,
+        "wind_mph": 10.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -11522,7 +10808,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -11580,8 +10866,8 @@
       "forecast": {
         "place": "Park Falls",
         "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
+        "temp_f": 43,
+        "wind_mph": 5.0,
         "precip_chance": 48,
         "short_forecast": "Chance Light Rain"
       },
@@ -11639,8 +10925,8 @@
       "forecast": {
         "place": "Park Falls",
         "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
+        "temp_f": 43,
+        "wind_mph": 5.0,
         "precip_chance": 48,
         "short_forecast": "Chance Light Rain"
       },
@@ -11758,7 +11044,7 @@
         "place": "Gilman",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 10.0,
+        "wind_mph": 9.0,
         "precip_chance": 60,
         "short_forecast": "Light Rain Likely"
       },
@@ -11935,7 +11221,7 @@
         "place": "Gilman",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 10.0,
+        "wind_mph": 9.0,
         "precip_chance": 60,
         "short_forecast": "Light Rain Likely"
       },
@@ -12053,7 +11339,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -12062,6 +11348,124 @@
         "new_snow_in": 0.0,
         "station": "Argonne 1.5-NW",
         "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-forest-trail-3541",
+      "name": "Forest Trail 3541",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~117 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "White Lake",
+        "period": "This Afternoon",
+        "temp_f": 46,
+        "wind_mph": 10.0,
+        "precip_chance": 16,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "White Lake 1 SE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-goat-dance",
+      "name": "Goat Dance",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~142 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Hatfield",
+        "period": "This Afternoon",
+        "temp_f": 49,
+        "wind_mph": 10.0,
+        "precip_chance": 46,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Neillsville 3ESE",
+        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -12112,7 +11516,7 @@
         "place": "Three Lakes",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 8.0,
+        "wind_mph": 9.0,
         "precip_chance": 8,
         "short_forecast": "Mostly Cloudy"
       },
@@ -12120,6 +11524,124 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Phelps",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-lost-lake-hunter-hiking-trail",
+      "name": "Lost Lake Hunter Hiking Trail",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~116 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Park Falls",
+        "period": "This Afternoon",
+        "temp_f": 42,
+        "wind_mph": 5.0,
+        "precip_chance": 50,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Butternut 3SW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-lost-lake-loop",
+      "name": "Lost Lake Loop",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~146 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Lac du Flambeau",
+        "period": "This Afternoon",
+        "temp_f": 43,
+        "wind_mph": 9.0,
+        "precip_chance": 39,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Minocqua",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -12171,7 +11693,131 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
+        "precip_chance": 23,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-nordic-trail",
+      "name": "Nordic Trail",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~118 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "No snow cover"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Rib Lake",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 8.0,
+        "precip_chance": 38,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Brantwood 2.5 S",
+        "date": "2026-12-12",
+        "readiness": [
+          {
+            "activity": "xc_ski",
+            "needs_in": 4,
+            "ready": false
+          }
+        ]
+      }
+    },
+    {
+      "trail_id": "osmway-oktoberfest",
+      "name": "Oktoberfest",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~120 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Merrill",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 8.0,
         "precip_chance": 23,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -12230,7 +11876,7 @@
         "place": "Rib Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 38,
         "short_forecast": "Chance Light Rain"
       },
@@ -12289,7 +11935,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 23,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -12348,7 +11994,7 @@
         "place": "Wabeno",
         "period": "This Afternoon",
         "temp_f": 46,
-        "wind_mph": 8.0,
+        "wind_mph": 12.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -12407,7 +12053,7 @@
         "place": "Elderon",
         "period": "This Afternoon",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -12466,7 +12112,7 @@
         "place": "White Lake",
         "period": "This Afternoon",
         "temp_f": 46,
-        "wind_mph": 8.0,
+        "wind_mph": 10.0,
         "precip_chance": 16,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -12584,7 +12230,7 @@
         "place": "Park Falls",
         "period": "This Afternoon",
         "temp_f": 42,
-        "wind_mph": 10.0,
+        "wind_mph": 5.0,
         "precip_chance": 50,
         "short_forecast": "Chance Light Rain"
       },
@@ -12642,8 +12288,8 @@
       "forecast": {
         "place": "Park Falls",
         "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
+        "temp_f": 43,
+        "wind_mph": 5.0,
         "precip_chance": 48,
         "short_forecast": "Chance Light Rain"
       },
@@ -12702,7 +12348,7 @@
         "place": "Lake Tomahawk",
         "period": "This Afternoon",
         "temp_f": 43,
-        "wind_mph": 9.0,
+        "wind_mph": 12.0,
         "precip_chance": 24,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -12776,8 +12422,8 @@
       "forecast": {
         "place": "Winter",
         "period": "This Afternoon",
-        "temp_f": 41,
-        "wind_mph": 5.0,
+        "temp_f": 42,
+        "wind_mph": 10.0,
         "precip_chance": 88,
         "short_forecast": "Rain And Snow"
       },
@@ -12852,7 +12498,7 @@
         "place": "Elderon",
         "period": "This Afternoon",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -12911,7 +12557,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -12983,6 +12629,124 @@
       }
     },
     {
+      "trail_id": "osmway-nf-2387",
+      "name": "NF-2387",
+      "score": 73.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~139 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 0.95,
+          "weight": 0.2,
+          "note": "Mostly comfortable conditions"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Newald",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 10.0,
+        "precip_chance": 8,
+        "short_forecast": "Mostly Cloudy"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Argonne 1.5-NW",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-section-19-loop",
+      "name": "Section 19 Loop",
+      "score": 73.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~131 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 0.95,
+          "weight": 0.2,
+          "note": "Mostly comfortable conditions"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Lac du Flambeau",
+        "period": "This Afternoon",
+        "temp_f": 43,
+        "wind_mph": 9.0,
+        "precip_chance": 39,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Minocqua",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
       "trail_id": "osmway-wiouwash-state-recreation-trail",
       "name": "Wiouwash State Recreation Trail",
       "score": 73.8,
@@ -13029,7 +12793,7 @@
         "place": "Elderon",
         "period": "This Afternoon",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -13094,7 +12858,7 @@
         "place": "Stevens Point",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
@@ -13164,7 +12928,7 @@
         "place": "Leopolis",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 9.0,
+        "wind_mph": 8.0,
         "precip_chance": 26,
         "short_forecast": "Chance Light Rain"
       },
@@ -13239,7 +13003,7 @@
         "place": "Wabeno",
         "period": "This Afternoon",
         "temp_f": 46,
-        "wind_mph": 8.0,
+        "wind_mph": 12.0,
         "precip_chance": 10,
         "short_forecast": "Mostly Cloudy"
       },
@@ -13389,7 +13153,7 @@
         "place": "White Lake",
         "period": "This Afternoon",
         "temp_f": 46,
-        "wind_mph": 8.0,
+        "wind_mph": 10.0,
         "precip_chance": 16,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -13464,7 +13228,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -13523,7 +13287,7 @@
         "place": "Post Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 13.0,
         "precip_chance": 17,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -13582,7 +13346,7 @@
         "place": "Chain O' Lakes",
         "period": "This Afternoon",
         "temp_f": 52,
-        "wind_mph": 13.0,
+        "wind_mph": 14.0,
         "precip_chance": 36,
         "short_forecast": "Chance Light Rain"
       },
@@ -13590,6 +13354,65 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Plover 1.4 S",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osm-iat---dells-of-the-eau-claire-plover-river-connector",
+      "name": "IAT - Dells of the Eau Claire-Plover River connector",
+      "score": 71.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~129 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Aniwa",
+        "period": "This Afternoon",
+        "temp_f": 47,
+        "wind_mph": 10.0,
+        "precip_chance": 25,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Wausau 7.8 ENE",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -13641,7 +13464,7 @@
         "place": "Summit Lake",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 10.0,
+        "wind_mph": 12.0,
         "precip_chance": 18,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -13700,7 +13523,7 @@
         "place": "Antigo",
         "period": "This Afternoon",
         "temp_f": 45,
-        "wind_mph": 12.0,
+        "wind_mph": 14.0,
         "precip_chance": 21,
         "short_forecast": "Slight Chance Light Rain"
       },
@@ -13818,7 +13641,7 @@
         "place": "Elderon",
         "period": "This Afternoon",
         "temp_f": 48,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 30,
         "short_forecast": "Chance Light Rain"
       },
@@ -13827,6 +13650,65 @@
         "new_snow_in": 0.0,
         "station": "Stevens Point",
         "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osm-iat---pine-line-mondeaux-esker-connection",
+      "name": "IAT - Pine Line-Mondeaux Esker connection",
+      "score": 71.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~126 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Rib Lake",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 8.0,
+        "precip_chance": 38,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Medford Taylor County Airport",
+        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -13936,7 +13818,7 @@
         "place": "Merrill",
         "period": "This Afternoon",
         "temp_f": 44,
-        "wind_mph": 9.0,
+        "wind_mph": 7.0,
         "precip_chance": 27,
         "short_forecast": "Chance Light Rain"
       },
@@ -13945,6 +13827,124 @@
         "new_snow_in": 0.0,
         "station": "Merrill",
         "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osm-iat---white-cedar-ringle-connector",
+      "name": "IAT - White Cedar-Ringle connector",
+      "score": 71.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~119 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Elderon",
+        "period": "This Afternoon",
+        "temp_f": 48,
+        "wind_mph": 12.0,
+        "precip_chance": 30,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Wausau 7.8 ENE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-ahdawagam-green-trail",
+      "name": "Ahdawagam Green Trail",
+      "score": 71.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~119 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Wisconsin Rapids",
+        "period": "This Afternoon",
+        "temp_f": 51,
+        "wind_mph": 12.0,
+        "precip_chance": 34,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Wis Rapids Grand Av B",
+        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -13995,7 +13995,7 @@
         "place": "Nelsonville",
         "period": "This Afternoon",
         "temp_f": 50,
-        "wind_mph": 13.0,
+        "wind_mph": 12.0,
         "precip_chance": 35,
         "short_forecast": "Chance Light Rain"
       },
