@@ -1,12 +1,12 @@
 {
-  "computed_at": "2026-12-12T19:21:11.286427+00:00",
+  "computed_at": "2026-12-12T19:21:50.554511+00:00",
   "conditions_summary": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
     "forecast_temp_f": 47,
     "forecast_wind_mph": 12.0,
     "forecast_precip_chance": 29,
-    "daylight_remaining_minutes": 176,
+    "daylight_remaining_minutes": 175,
     "snow_depth_in": 0.0,
     "active_closure_ids": []
   },
@@ -3165,65 +3165,6 @@
       }
     },
     {
-      "trail_id": "osmway-forest-trail-3541",
-      "name": "Forest Trail 3541",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "White Lake",
-        "period": "This Afternoon",
-        "temp_f": 46,
-        "wind_mph": 8.0,
-        "precip_chance": 16,
-        "short_forecast": "Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "White Lake 1 SE",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
       "trail_id": "osmway-forest-trail-3543",
       "name": "Forest Trail 3543",
       "score": 86.8,
@@ -4287,65 +4228,6 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Wausau 7.8 ENE",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-lost-lake-hunter-hiking-trail",
-      "name": "Lost Lake Hunter Hiking Trail",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Park Falls",
-        "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
-        "precip_chance": 50,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Butternut 3SW",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -8434,7 +8316,7 @@
         "place": "Wisconsin Rapids",
         "period": "This Afternoon",
         "temp_f": 51,
-        "wind_mph": 12.0,
+        "wind_mph": 15.0,
         "precip_chance": 34,
         "short_forecast": "Chance Light Rain"
       },
@@ -9474,6 +9356,65 @@
       }
     },
     {
+      "trail_id": "osmway-forest-trail-3541",
+      "name": "Forest Trail 3541",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "White Lake",
+        "period": "This Afternoon",
+        "temp_f": 46,
+        "wind_mph": 8.0,
+        "precip_chance": 16,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "White Lake 1 SE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
       "trail_id": "osmway-goat-dance",
       "name": "Goat Dance",
       "score": 82.2,
@@ -9529,6 +9470,65 @@
         "new_snow_in": 0.0,
         "station": "Neillsville 3ESE",
         "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-lost-lake-hunter-hiking-trail",
+      "name": "Lost Lake Hunter Hiking Trail",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Park Falls",
+        "period": "This Afternoon",
+        "temp_f": 42,
+        "wind_mph": 10.0,
+        "precip_chance": 50,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Butternut 3SW",
+        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -10470,7 +10470,7 @@
         "place": "Wisconsin Rapids",
         "period": "This Afternoon",
         "temp_f": 51,
-        "wind_mph": 12.0,
+        "wind_mph": 15.0,
         "precip_chance": 34,
         "short_forecast": "Chance Light Rain"
       },

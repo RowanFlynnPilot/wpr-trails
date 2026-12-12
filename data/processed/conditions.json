@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T19:21:11.286427+00:00",
+  "fetched_at": "2026-12-12T19:21:50.554511+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -19,7 +19,7 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "start_time": "2026-12-12T12:00:00-06:00",
+        "start_time": "2026-12-12T13:00:00-06:00",
         "end_time": "2026-12-12T18:00:00-06:00",
         "is_daytime": true,
         "temp_f": 47,
@@ -55,8 +55,8 @@
         "start_time": "2026-12-13T18:00:00-06:00",
         "end_time": "2026-12-14T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 15,
-        "wind_mph_low": 1.0,
+        "temp_f": 16,
+        "wind_mph_low": 2.0,
         "wind_mph_high": 8.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Clear"
@@ -192,23 +192,23 @@
         "place": "Wisconsin Rapids",
         "today": {
           "name": "This Afternoon",
-          "start_time": "2026-12-12T13:00:00-06:00",
+          "start_time": "2026-12-12T12:00:00-06:00",
           "end_time": "2026-12-12T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 51,
           "wind_mph_low": 12.0,
-          "wind_mph_high": 12.0,
+          "wind_mph_high": 15.0,
           "precip_chance": 34,
           "short_forecast": "Chance Light Rain"
         },
         "weekend": {
           "name": "This Afternoon",
-          "start_time": "2026-12-12T13:00:00-06:00",
+          "start_time": "2026-12-12T12:00:00-06:00",
           "end_time": "2026-12-12T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 51,
           "wind_mph_low": 12.0,
-          "wind_mph_high": 12.0,
+          "wind_mph_high": 15.0,
           "precip_chance": 34,
           "short_forecast": "Chance Light Rain"
         }
@@ -517,7 +517,7 @@
         "place": "Rib Mountain",
         "today": {
           "name": "This Afternoon",
-          "start_time": "2026-12-12T12:00:00-06:00",
+          "start_time": "2026-12-12T13:00:00-06:00",
           "end_time": "2026-12-12T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 47,
@@ -528,7 +528,7 @@
         },
         "weekend": {
           "name": "This Afternoon",
-          "start_time": "2026-12-12T12:00:00-06:00",
+          "start_time": "2026-12-12T13:00:00-06:00",
           "end_time": "2026-12-12T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 47,
@@ -1769,86 +1769,6 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Shawano 6.8 NE",
-        "lng": -88.49942,
-        "lat": 44.8513,
-        "date": "2026-12-12",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Mountain 1.1 SW",
-        "lng": -88.48989,
-        "lat": 45.17239,
-        "date": "2026-12-11",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Amberg 1.3 SW",
-        "lng": -88.01019,
-        "lat": 45.48772,
-        "date": "2026-12-12",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Florence",
-        "lng": -88.25828,
-        "lat": 45.93364,
-        "date": "2026-12-11",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Florence 5.6 ESE",
-        "lng": -88.14151,
-        "lat": 45.8937,
-        "date": "2026-12-12",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Iron Mountain 1.1 W",
-        "lng": -88.08416,
-        "lat": 45.82719,
-        "date": "2026-12-12",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Niagara 5.1 SE",
-        "lng": -87.91679,
-        "lat": 45.73565,
-        "date": "2026-12-12",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Aurora 0.7 E",
-        "lng": -88.08582,
-        "lat": 45.78401,
-        "date": "2026-12-12",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Kingsford 1.4 SE",
-        "lng": -88.07603,
-        "lat": 45.79613,
-        "date": "2026-12-11",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Denmark Wwtp",
-        "lng": -87.812,
-        "lat": 44.3514,
-        "date": "2026-12-12",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "Appleton",
         "lng": -88.43772,
         "lat": 44.27703,
@@ -1943,6 +1863,86 @@
         "date": "2026-12-12",
         "depth_in": 0.0,
         "new_snow_in": 0.0
+      },
+      {
+        "name": "Shawano 6.8 NE",
+        "lng": -88.49942,
+        "lat": 44.8513,
+        "date": "2026-12-12",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Mountain 1.1 SW",
+        "lng": -88.48989,
+        "lat": 45.17239,
+        "date": "2026-12-11",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Amberg 1.3 SW",
+        "lng": -88.01019,
+        "lat": 45.48772,
+        "date": "2026-12-12",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Florence",
+        "lng": -88.25828,
+        "lat": 45.93364,
+        "date": "2026-12-11",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Florence 5.6 ESE",
+        "lng": -88.14151,
+        "lat": 45.8937,
+        "date": "2026-12-12",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Iron Mountain 1.1 W",
+        "lng": -88.08416,
+        "lat": 45.82719,
+        "date": "2026-12-12",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Niagara 5.1 SE",
+        "lng": -87.91679,
+        "lat": 45.73565,
+        "date": "2026-12-12",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Aurora 0.7 E",
+        "lng": -88.08582,
+        "lat": 45.78401,
+        "date": "2026-12-12",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Kingsford 1.4 SE",
+        "lng": -88.07603,
+        "lat": 45.79613,
+        "date": "2026-12-11",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Denmark Wwtp",
+        "lng": -87.812,
+        "lat": 44.3514,
+        "date": "2026-12-12",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
       }
     ]
   },
@@ -1952,7 +1952,7 @@
     "forecast_temp_f": 47,
     "forecast_wind_mph": 12.0,
     "forecast_precip_chance": 29,
-    "daylight_remaining_minutes": 176,
+    "daylight_remaining_minutes": 175,
     "snow_depth_in": 0.0,
     "active_closure_ids": []
   },
@@ -1961,7 +1961,7 @@
     "date": "2026-12-12",
     "period": {
       "name": "This Afternoon",
-      "start_time": "2026-12-12T12:00:00-06:00",
+      "start_time": "2026-12-12T13:00:00-06:00",
       "end_time": "2026-12-12T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 47,
@@ -1972,8 +1972,8 @@
     },
     "forecast_precip_in": 0.0,
     "forecast_snow_in": 0.0,
-    "rain_forecast_through": "2026-12-12T19:21:11.286427+00:00",
-    "as_of": "2026-12-12T19:21:11.286427+00:00",
+    "rain_forecast_through": "2026-12-12T19:21:50.554511+00:00",
+    "as_of": "2026-12-12T19:21:50.554511+00:00",
     "scoring_context": {
       "recent_precip_in_24h": 0.0,
       "recent_precip_in_72h": 0.0,
