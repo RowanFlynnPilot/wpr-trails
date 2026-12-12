@@ -320,6 +320,22 @@ ROAD_NAME_SUFFIXES = (
     " way",   # avenues-and-ways pattern; "trail" / "loop" still pass
 )
 
+# OSM names every track in a national forest and every old rail grade, and
+# the named-way pass took them all: 96 of 346 "trails" were numbered forest
+# roads (Dec. 12, 2026). A name with any of these in it is a road or a rail
+# line, not a trail.
+NOT_A_TRAIL_WORDS = (
+    "forest road", "forest rd",
+    "railroad", "subdivision", "transportation company",
+)
+NOT_A_TRAIL_ENDINGS = (" line",)   # "Shawano - Crandon Line", a rail line
+# Names that say what kind of way it is, not which one.
+GENERIC_NAMES = frozenset({"snowmobile trail", "jeep trail", "atv route"})
+
+# From any source: a quarter mile is the least worth listing. OSM has a
+# 50-yard "trail" or two.
+MIN_TRAIL_LENGTH_M = 400
+
 MIN_WAY_LENGTH_M = 1000  # below this, more likely a sidewalk / connector than a trail
 
 # Ways that share a name are one trail only when they sit near each other.
@@ -362,6 +378,16 @@ def _looks_like_road(name: str) -> bool:
     """Quick heuristic: name suffixed with a road-class word."""
     n = name.lower().rstrip()
     return any(n.endswith(suf) for suf in ROAD_NAME_SUFFIXES)
+
+
+def _not_a_trail(name: str) -> bool:
+    """A named way that is a forest road, a rail line or only a kind of way."""
+    n = name.lower().strip()
+    return (
+        n in GENERIC_NAMES
+        or any(word in n for word in NOT_A_TRAIL_WORDS)
+        or any(n.endswith(ending) for ending in NOT_A_TRAIL_ENDINGS)
+    )
 
 
 def derive_named_way_activities(tags: dict) -> list:
@@ -475,7 +501,7 @@ def build_from_osm_named_ways(
             continue
         if name.lower() in excluded_names:
             continue
-        if _looks_like_road(name):
+        if _looks_like_road(name) or _not_a_trail(name):
             continue
         geom = el.get("geometry") or []
         if len(geom) < 2:
@@ -582,6 +608,7 @@ def main() -> None:
 
     # Drop trails whose geometry doesn't intersect any target county
     trails = [t for t in trails if t["attributes"]["counties"]]
+    trails = [t for t in trails if t["attributes"]["length_m"] >= MIN_TRAIL_LENGTH_M]
 
     TRAILS_DIR.mkdir(parents=True, exist_ok=True)
     # Clear stale records first so renamed/dropped trails don't linger

@@ -367,7 +367,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "low",
       "accessibility": "easy_terrain"
     }
@@ -1098,42 +1098,6 @@
     }
   },
   {
-    "id": "osm-frog-chorus-trail",
-    "name": "Frog Chorus Trail",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "portage"
-    ],
-    "length_m": 357.5,
-    "elevation_gain_m": 0.0,
-    "elevation_max_m": 334.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.56558293835556,
-      44.538934632502254
-    ],
-    "drive_minutes_from_wausau": 46,
-    "trailhead_coords": [
-      -89.5654212,
-      44.5403697
-    ],
-    "editorial": {
-      "scenery_tags": [
-        "overlook",
-        "prairie",
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
     "id": "osm-giant-hardwoods-nature-trail",
     "name": "Giant Hardwoods Nature Trail",
     "activities": [
@@ -1192,7 +1156,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -1258,7 +1222,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -1291,7 +1255,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "low",
       "accessibility": "varied"
     }
@@ -1324,7 +1288,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "moderate",
       "accessibility": "varied"
     }
@@ -1357,7 +1321,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -1385,7 +1349,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -1418,7 +1382,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "low",
       "accessibility": "rugged"
     }
@@ -1451,7 +1415,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -1479,7 +1443,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "moderate",
       "accessibility": "easy_terrain"
     }
@@ -1512,7 +1476,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -1546,7 +1510,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "moderate",
       "accessibility": "varied"
     }
@@ -1574,7 +1538,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "low",
       "accessibility": "rugged"
     }
@@ -1608,7 +1572,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "rugged"
     }
@@ -1639,7 +1603,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "rugged"
     }
@@ -1669,7 +1633,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -1701,7 +1665,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "low",
       "accessibility": "varied"
     }
@@ -1731,7 +1695,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "moderate",
       "accessibility": "easy_terrain"
     }
@@ -1764,7 +1728,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -1797,7 +1761,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "rugged"
     }
@@ -1830,7 +1794,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "low",
       "accessibility": "varied"
     }
@@ -1861,7 +1825,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "low",
       "accessibility": "varied"
     }
@@ -1898,37 +1862,6 @@
       "exposure": "sheltered",
       "mud_susceptibility": "moderate",
       "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osm-moses-creek-trail",
-    "name": "Moses Creek Trail",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "portage"
-    ],
-    "length_m": 45.8,
-    "elevation_gain_m": 0.0,
-    "elevation_max_m": 334.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.5532620077045,
-      44.54054191280022
-    ],
-    "drive_minutes_from_wausau": 45,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
     }
   },
   {
@@ -1993,75 +1926,9 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "moderate",
       "accessibility": "rugged"
-    }
-  },
-  {
-    "id": "osm-pine-meadows-trail",
-    "name": "Pine Meadows Trail",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "portage"
-    ],
-    "length_m": 205.6,
-    "elevation_gain_m": 0.4,
-    "elevation_max_m": 335.6,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.56841319028547,
-      44.53914161031825
-    ],
-    "drive_minutes_from_wausau": 46,
-    "trailhead_coords": [
-      -89.5696573,
-      44.5391688
-    ],
-    "editorial": {
-      "scenery_tags": [
-        "prairie",
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osm-plank-trail",
-    "name": "Plank Trail",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "portage"
-    ],
-    "length_m": 254.2,
-    "elevation_gain_m": 0.0,
-    "elevation_max_m": 335.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.55992635532142,
-      44.5384250698431
-    ],
-    "drive_minutes_from_wausau": 46,
-    "trailhead_coords": [
-      -89.5600724,
-      44.5394993
-    ],
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
     }
   },
   {
@@ -2412,7 +2279,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -2445,7 +2312,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "moderate",
       "accessibility": "easy_terrain"
     }
@@ -2548,39 +2415,6 @@
     }
   },
   {
-    "id": "osmway-atv-route",
-    "name": "ATV Route",
-    "activities": [
-      "atv",
-      "hiking",
-      "utv"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1127.4,
-    "elevation_gain_m": 19.4,
-    "elevation_max_m": 493.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.66751343821247,
-      45.439178680826465
-    ],
-    "drive_minutes_from_wausau": 90,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "prairie",
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
     "id": "osmway-b-loop",
     "name": "B Loop",
     "activities": [
@@ -2671,7 +2505,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -2959,34 +2793,6 @@
     }
   },
   {
-    "id": "osmway-chicago-and-north-western-transportation-company",
-    "name": "Chicago and North Western Transportation Company",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "shawano"
-    ],
-    "length_m": 1441.3,
-    "elevation_gain_m": 7.6,
-    "elevation_max_m": 288.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.98003030674133,
-      44.686061555682755
-    ],
-    "drive_minutes_from_wausau": 58,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
     "id": "osmway-cliffhanger",
     "name": "Cliffhanger",
     "activities": [
@@ -3051,36 +2857,6 @@
       "family_friendly": false,
       "exposure": "sheltered",
       "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-connor-flanner-railroad",
-    "name": "Connor-Flanner Railroad",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 3237.9,
-    "elevation_gain_m": 16.8,
-    "elevation_max_m": 487.2,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.7075884851526,
-      45.616313075530456
-    ],
-    "drive_minutes_from_wausau": 100,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
       "accessibility": "varied"
     }
   },
@@ -3358,7 +3134,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -3386,7 +3162,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -3581,2770 +3357,6 @@
       "exposure": "sheltered",
       "mud_susceptibility": "moderate",
       "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-rd-2419",
-    "name": "Forest Rd 2419",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 2605.6,
-    "elevation_gain_m": 16.5,
-    "elevation_max_m": 489.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.7574034230744,
-      45.88359100675167
-    ],
-    "drive_minutes_from_wausau": 120,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-rd-2493",
-    "name": "Forest Rd 2493",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1746.0,
-    "elevation_gain_m": 12.1,
-    "elevation_max_m": 538.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.99418673420857,
-      45.964934972377065
-    ],
-    "drive_minutes_from_wausau": 119,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-100",
-    "name": "Forest Road 100",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 4062.8,
-    "elevation_gain_m": 31.4,
-    "elevation_max_m": 451.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.45295652092814,
-      45.30691624775981
-    ],
-    "drive_minutes_from_wausau": 73,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-110",
-    "name": "Forest Road 110",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 2138.0,
-    "elevation_gain_m": 5.6,
-    "elevation_max_m": 415.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.68850757173972,
-      45.30897430938286
-    ],
-    "drive_minutes_from_wausau": 89,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1125a",
-    "name": "Forest Road 1125A",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1963.1,
-    "elevation_gain_m": 23.3,
-    "elevation_max_m": 474.2,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.34363362313896,
-      45.93270566793671
-    ],
-    "drive_minutes_from_wausau": 118,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1131",
-    "name": "Forest Road 1131",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1623.1,
-    "elevation_gain_m": 7.1,
-    "elevation_max_m": 474.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.2778818941565,
-      45.9132548685413
-    ],
-    "drive_minutes_from_wausau": 114,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1133",
-    "name": "Forest Road 1133",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 3077.0,
-    "elevation_gain_m": 31.7,
-    "elevation_max_m": 481.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.27023801960647,
-      45.939032094825166
-    ],
-    "drive_minutes_from_wausau": 116,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1153",
-    "name": "Forest Road 1153",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1270.3,
-    "elevation_gain_m": 10.1,
-    "elevation_max_m": 481.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.24597493245237,
-      45.9690188108098
-    ],
-    "drive_minutes_from_wausau": 118,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-118-101a",
-    "name": "Forest Road 118-101A",
-    "activities": [
-      "snowmobile"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 2209.9,
-    "elevation_gain_m": 12.5,
-    "elevation_max_m": 471.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.3401792851504,
-      45.88757557646803
-    ],
-    "drive_minutes_from_wausau": 114,
-    "trailhead_coords": [
-      -90.3297275,
-      45.8858231
-    ],
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-118-121a",
-    "name": "Forest Road 118-121A",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 3502.8,
-    "elevation_gain_m": 35.5,
-    "elevation_max_m": 467.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.33745261067475,
-      45.85506759789034
-    ],
-    "drive_minutes_from_wausau": 110,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-118k",
-    "name": "Forest Road 118K",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1597.3,
-    "elevation_gain_m": 3.4,
-    "elevation_max_m": 476.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.17929093975873,
-      45.90498430469627
-    ],
-    "drive_minutes_from_wausau": 110,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-120",
-    "name": "Forest Road 120",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 3584.1,
-    "elevation_gain_m": 21.6,
-    "elevation_max_m": 480.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.2661638144516,
-      45.80476339838818
-    ],
-    "drive_minutes_from_wausau": 103,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-129",
-    "name": "Forest Road 129",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 2266.1,
-    "elevation_gain_m": 15.9,
-    "elevation_max_m": 488.7,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.09073999906688,
-      45.97237337284617
-    ],
-    "drive_minutes_from_wausau": 115,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-130",
-    "name": "Forest Road 130",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 8151.1,
-    "elevation_gain_m": 41.3,
-    "elevation_max_m": 528.1,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.05544504034191,
-      45.7224973980948
-    ],
-    "drive_minutes_from_wausau": 88,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-136",
-    "name": "Forest Road 136",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 6481.2,
-    "elevation_gain_m": 38.5,
-    "elevation_max_m": 505.2,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.1567026307354,
-      45.78633631859863
-    ],
-    "drive_minutes_from_wausau": 98,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-136a",
-    "name": "Forest Road 136A",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 2977.2,
-    "elevation_gain_m": 16.1,
-    "elevation_max_m": 466.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.34100592799518,
-      45.87134363150004
-    ],
-    "drive_minutes_from_wausau": 112,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-136e",
-    "name": "Forest Road 136E",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 3854.9,
-    "elevation_gain_m": 13.4,
-    "elevation_max_m": 479.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.2470835641618,
-      45.83735655949091
-    ],
-    "drive_minutes_from_wausau": 106,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-136i",
-    "name": "Forest Road 136I",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1192.4,
-    "elevation_gain_m": 4.7,
-    "elevation_max_m": 467.7,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.33417254258954,
-      45.842222288650305
-    ],
-    "drive_minutes_from_wausau": 109,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-139b",
-    "name": "Forest Road 139B",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1694.2,
-    "elevation_gain_m": 2.0,
-    "elevation_max_m": 470.6,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.27663883268634,
-      45.87515956751204
-    ],
-    "drive_minutes_from_wausau": 110,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1419",
-    "name": "Forest Road 1419",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1300.0,
-    "elevation_gain_m": 30.4,
-    "elevation_max_m": 420.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.65832303153607,
-      45.218997266755096
-    ],
-    "drive_minutes_from_wausau": 83,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1476",
-    "name": "Forest Road 1476",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3183.3,
-    "elevation_gain_m": 15.0,
-    "elevation_max_m": 402.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.64392052946828,
-      45.27574052023616
-    ],
-    "drive_minutes_from_wausau": 84,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1502",
-    "name": "Forest Road 1502",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3219.7,
-    "elevation_gain_m": 18.4,
-    "elevation_max_m": 396.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.73161319301357,
-      45.223870790484284
-    ],
-    "drive_minutes_from_wausau": 89,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1521",
-    "name": "Forest Road 1521",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3899.3,
-    "elevation_gain_m": 17.6,
-    "elevation_max_m": 414.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.72498581486354,
-      45.30025715275286
-    ],
-    "drive_minutes_from_wausau": 91,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1521a",
-    "name": "Forest Road 1521A",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1905.6,
-    "elevation_gain_m": 13.5,
-    "elevation_max_m": 414.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.73282065352362,
-      45.286161760832336
-    ],
-    "drive_minutes_from_wausau": 91,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1523",
-    "name": "Forest Road 1523",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3526.7,
-    "elevation_gain_m": 14.0,
-    "elevation_max_m": 409.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.65941966286454,
-      45.36410519684812
-    ],
-    "drive_minutes_from_wausau": 90,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1528",
-    "name": "Forest Road 1528",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3115.7,
-    "elevation_gain_m": 20.8,
-    "elevation_max_m": 407.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.68165292934152,
-      45.36432704718202
-    ],
-    "drive_minutes_from_wausau": 91,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1529",
-    "name": "Forest Road 1529",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3324.5,
-    "elevation_gain_m": 43.8,
-    "elevation_max_m": 412.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.69380304987276,
-      45.35953451777441
-    ],
-    "drive_minutes_from_wausau": 92,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-152a",
-    "name": "Forest Road 152A",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1281.2,
-    "elevation_gain_m": 9.4,
-    "elevation_max_m": 469.7,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.34988802888175,
-      45.90538521579441
-    ],
-    "drive_minutes_from_wausau": 116,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1531",
-    "name": "Forest Road 1531",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 2518.0,
-    "elevation_gain_m": 12.0,
-    "elevation_max_m": 402.4,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.71947768795887,
-      45.26759956294636
-    ],
-    "drive_minutes_from_wausau": 89,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1550",
-    "name": "Forest Road 1550",
-    "activities": [
-      "biking",
-      "hiking",
-      "horseback"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1938.9,
-    "elevation_gain_m": 11.3,
-    "elevation_max_m": 420.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.5541626638056,
-      45.29308925217112
-    ],
-    "drive_minutes_from_wausau": 79,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1553",
-    "name": "Forest Road 1553",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1486.7,
-    "elevation_gain_m": 2.4,
-    "elevation_max_m": 418.2,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.58845697635059,
-      45.362185805287446
-    ],
-    "drive_minutes_from_wausau": 85,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1555",
-    "name": "Forest Road 1555",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1933.4,
-    "elevation_gain_m": 4.8,
-    "elevation_max_m": 421.6,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.58192673428711,
-      45.37333902935437
-    ],
-    "drive_minutes_from_wausau": 85,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1557",
-    "name": "Forest Road 1557",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1921.9,
-    "elevation_gain_m": 9.1,
-    "elevation_max_m": 438.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.51246630803863,
-      45.3103058970144
-    ],
-    "drive_minutes_from_wausau": 77,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1588",
-    "name": "Forest Road 1588",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1420.5,
-    "elevation_gain_m": 13.2,
-    "elevation_max_m": 453.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.42376521882933,
-      45.31819527227029
-    ],
-    "drive_minutes_from_wausau": 72,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-1597",
-    "name": "Forest Road 1597",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3476.3,
-    "elevation_gain_m": 11.6,
-    "elevation_max_m": 463.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.38334341715927,
-      45.342713981929364
-    ],
-    "drive_minutes_from_wausau": 71,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2039",
-    "name": "Forest Road 2039",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1648.5,
-    "elevation_gain_m": 35.3,
-    "elevation_max_m": 534.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.88770631352777,
-      45.88673668366038
-    ],
-    "drive_minutes_from_wausau": 115,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2142",
-    "name": "Forest Road 2142",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 3268.4,
-    "elevation_gain_m": 34.4,
-    "elevation_max_m": 431.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.43970557054291,
-      45.46123896194634
-    ],
-    "drive_minutes_from_wausau": 105,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2170",
-    "name": "Forest Road 2170",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1959.7,
-    "elevation_gain_m": 18.1,
-    "elevation_max_m": 526.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.81136138358917,
-      45.87210364423119
-    ],
-    "drive_minutes_from_wausau": 116,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2189",
-    "name": "Forest Road 2189",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 2158.9,
-    "elevation_gain_m": 23.9,
-    "elevation_max_m": 486.7,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.7061909191984,
-      45.84211438070855
-    ],
-    "drive_minutes_from_wausau": 118,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-233",
-    "name": "Forest Road 233",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 2694.5,
-    "elevation_gain_m": 7.9,
-    "elevation_max_m": 525.2,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.06378142796756,
-      45.711464985406224
-    ],
-    "drive_minutes_from_wausau": 87,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2354",
-    "name": "Forest Road 2354",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "langlade"
-    ],
-    "length_m": 3171.9,
-    "elevation_gain_m": 63.9,
-    "elevation_max_m": 473.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.67766276411422,
-      45.351790854408115
-    ],
-    "drive_minutes_from_wausau": 84,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2358",
-    "name": "Forest Road 2358",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1673.7,
-    "elevation_gain_m": 42.2,
-    "elevation_max_m": 515.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.67227381605214,
-      45.39420459320584
-    ],
-    "drive_minutes_from_wausau": 87,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2359",
-    "name": "Forest Road 2359",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 5484.4,
-    "elevation_gain_m": 36.5,
-    "elevation_max_m": 507.1,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -88.66918603332168,
-      45.412055650889094
-    ],
-    "drive_minutes_from_wausau": 88,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2389",
-    "name": "Forest Road 2389",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1478.7,
-    "elevation_gain_m": 10.4,
-    "elevation_max_m": 533.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.88427952610623,
-      45.74771668864955
-    ],
-    "drive_minutes_from_wausau": 102,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2411",
-    "name": "Forest Road 2411",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 4376.3,
-    "elevation_gain_m": 21.2,
-    "elevation_max_m": 509.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.8438012002657,
-      45.812525950813715
-    ],
-    "drive_minutes_from_wausau": 110,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2413",
-    "name": "Forest Road 2413",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 2992.3,
-    "elevation_gain_m": 14.1,
-    "elevation_max_m": 518.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.97070186044945,
-      45.775674881917205
-    ],
-    "drive_minutes_from_wausau": 101,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2421",
-    "name": "Forest Road 2421",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1194.3,
-    "elevation_gain_m": 1.0,
-    "elevation_max_m": 507.6,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.7815835845709,
-      45.91193949068454
-    ],
-    "drive_minutes_from_wausau": 121,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2422",
-    "name": "Forest Road 2422",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1816.6,
-    "elevation_gain_m": 8.4,
-    "elevation_max_m": 509.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.75593851005101,
-      45.91701067291216
-    ],
-    "drive_minutes_from_wausau": 123,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2433",
-    "name": "Forest Road 2433",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 3501.5,
-    "elevation_gain_m": 35.3,
-    "elevation_max_m": 527.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.89295661685946,
-      45.90856976548062
-    ],
-    "drive_minutes_from_wausau": 117,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2494",
-    "name": "Forest Road 2494",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 2134.2,
-    "elevation_gain_m": 20.9,
-    "elevation_max_m": 532.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.94056162388424,
-      45.972292848364226
-    ],
-    "drive_minutes_from_wausau": 121,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2506",
-    "name": "Forest Road 2506",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1923.8,
-    "elevation_gain_m": 25.8,
-    "elevation_max_m": 516.2,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.80945966436596,
-      45.94172679687122
-    ],
-    "drive_minutes_from_wausau": 123,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2519",
-    "name": "Forest Road 2519",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 3664.6,
-    "elevation_gain_m": 30.5,
-    "elevation_max_m": 522.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.90194004396365,
-      45.92279605337084
-    ],
-    "drive_minutes_from_wausau": 118,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2558",
-    "name": "Forest Road 2558",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 2304.9,
-    "elevation_gain_m": 31.9,
-    "elevation_max_m": 508.2,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.81353181871255,
-      45.818564663292385
-    ],
-    "drive_minutes_from_wausau": 111,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-265",
-    "name": "Forest Road 265",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1089.0,
-    "elevation_gain_m": 2.8,
-    "elevation_max_m": 527.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.05087384942703,
-      45.707427128649286
-    ],
-    "drive_minutes_from_wausau": 87,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2668",
-    "name": "Forest Road 2668",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1229.3,
-    "elevation_gain_m": 7.1,
-    "elevation_max_m": 411.6,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.5216699931283,
-      45.399535695900134
-    ],
-    "drive_minutes_from_wausau": 97,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2700",
-    "name": "Forest Road 2700",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 2300.6,
-    "elevation_gain_m": 19.9,
-    "elevation_max_m": 437.6,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.4890183745843,
-      45.534831802478806
-    ],
-    "drive_minutes_from_wausau": 107,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-2864",
-    "name": "Forest Road 2864",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1073.0,
-    "elevation_gain_m": 7.1,
-    "elevation_max_m": 502.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.81473225919711,
-      45.784077790750906
-    ],
-    "drive_minutes_from_wausau": 108,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-3724",
-    "name": "Forest Road 3724",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 2908.2,
-    "elevation_gain_m": 29.7,
-    "elevation_max_m": 479.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.5912046836126,
-      45.480770949360476
-    ],
-    "drive_minutes_from_wausau": 97,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-3861",
-    "name": "Forest Road 3861",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest",
-      "oneida"
-    ],
-    "length_m": 1327.7,
-    "elevation_gain_m": 11.8,
-    "elevation_max_m": 518.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.03978737704365,
-      45.81774341904272
-    ],
-    "drive_minutes_from_wausau": 103,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-430",
-    "name": "Forest Road 430",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1991.2,
-    "elevation_gain_m": 3.4,
-    "elevation_max_m": 518.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.0988740037205,
-      45.80985431124828
-    ],
-    "drive_minutes_from_wausau": 98,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-473",
-    "name": "Forest Road 473",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1926.5,
-    "elevation_gain_m": 12.9,
-    "elevation_max_m": 479.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.2492417506049,
-      45.894838509685236
-    ],
-    "drive_minutes_from_wausau": 111,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-498",
-    "name": "Forest Road 498",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 2297.3,
-    "elevation_gain_m": 2.4,
-    "elevation_max_m": 481.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.22301710077221,
-      45.76738988738232
-    ],
-    "drive_minutes_from_wausau": 98,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-504",
-    "name": "Forest Road 504",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1641.4,
-    "elevation_gain_m": 18.6,
-    "elevation_max_m": 526.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.13356888876532,
-      45.76831070054005
-    ],
-    "drive_minutes_from_wausau": 95,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-505b",
-    "name": "Forest Road 505B",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1922.3,
-    "elevation_gain_m": 5.3,
-    "elevation_max_m": 475.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.12950540165785,
-      45.88569716952937
-    ],
-    "drive_minutes_from_wausau": 107,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-508l",
-    "name": "Forest Road 508L",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1289.3,
-    "elevation_gain_m": 4.0,
-    "elevation_max_m": 473.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.3072471400739,
-      45.81175951960356
-    ],
-    "drive_minutes_from_wausau": 105,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-510",
-    "name": "Forest Road 510",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 3218.0,
-    "elevation_gain_m": 7.4,
-    "elevation_max_m": 473.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.31967813083266,
-      45.77952093123204
-    ],
-    "drive_minutes_from_wausau": 103,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-511",
-    "name": "Forest Road 511",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 4707.7,
-    "elevation_gain_m": 45.3,
-    "elevation_max_m": 493.3,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.22848495417384,
-      45.96022893770345
-    ],
-    "drive_minutes_from_wausau": 117,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-512",
-    "name": "Forest Road 512",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 5244.8,
-    "elevation_gain_m": 42.6,
-    "elevation_max_m": 482.1,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.27188585868365,
-      45.96436039109607
-    ],
-    "drive_minutes_from_wausau": 119,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "prairie",
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-513",
-    "name": "Forest Road 513",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 3529.2,
-    "elevation_gain_m": 21.4,
-    "elevation_max_m": 484.2,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.21154961020673,
-      45.864027547853574
-    ],
-    "drive_minutes_from_wausau": 107,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "prairie",
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-515",
-    "name": "Forest Road 515",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 5192.8,
-    "elevation_gain_m": 20.4,
-    "elevation_max_m": 482.6,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.2293008948296,
-      45.84603404073378
-    ],
-    "drive_minutes_from_wausau": 106,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-518",
-    "name": "Forest Road 518",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1549.8,
-    "elevation_gain_m": 15.2,
-    "elevation_max_m": 466.4,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.34444382567506,
-      45.797694424775145
-    ],
-    "drive_minutes_from_wausau": 105,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-521",
-    "name": "Forest Road 521",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 2295.6,
-    "elevation_gain_m": 9.6,
-    "elevation_max_m": 492.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.06114781504832,
-      45.843295260017385
-    ],
-    "drive_minutes_from_wausau": 101,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-522",
-    "name": "Forest Road 522",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1579.6,
-    "elevation_gain_m": 18.6,
-    "elevation_max_m": 489.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.06524946497817,
-      45.8629885842644
-    ],
-    "drive_minutes_from_wausau": 103,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-528",
-    "name": "Forest Road 528",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1673.6,
-    "elevation_gain_m": 9.7,
-    "elevation_max_m": 481.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.1910082576582,
-      45.88185575343178
-    ],
-    "drive_minutes_from_wausau": 108,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-534",
-    "name": "Forest Road 534",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 2762.0,
-    "elevation_gain_m": 6.8,
-    "elevation_max_m": 473.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.29643433904594,
-      45.799045519325134
-    ],
-    "drive_minutes_from_wausau": 104,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-536",
-    "name": "Forest Road 536",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 2039.7,
-    "elevation_gain_m": 2.4,
-    "elevation_max_m": 484.7,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.14738969842813,
-      45.85605599502094
-    ],
-    "drive_minutes_from_wausau": 104,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-537",
-    "name": "Forest Road 537",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 3986.5,
-    "elevation_gain_m": 25.0,
-    "elevation_max_m": 482.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.18917788730936,
-      45.76999534146157
-    ],
-    "drive_minutes_from_wausau": 97,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-538",
-    "name": "Forest Road 538",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 2899.8,
-    "elevation_gain_m": 13.3,
-    "elevation_max_m": 411.4,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.58334451175244,
-      45.30893974504982
-    ],
-    "drive_minutes_from_wausau": 82,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-543",
-    "name": "Forest Road 543",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 2228.1,
-    "elevation_gain_m": 35.3,
-    "elevation_max_m": 418.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.57961425657318,
-      45.286209241915785
-    ],
-    "drive_minutes_from_wausau": 80,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-547",
-    "name": "Forest Road 547",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 4754.7,
-    "elevation_gain_m": 67.6,
-    "elevation_max_m": 425.7,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.68570205181575,
-      45.26784828368386
-    ],
-    "drive_minutes_from_wausau": 87,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-548",
-    "name": "Forest Road 548",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1074.8,
-    "elevation_gain_m": 9.7,
-    "elevation_max_m": 405.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.69555448743182,
-      45.26835353406619
-    ],
-    "drive_minutes_from_wausau": 88,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-565",
-    "name": "Forest Road 565",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3214.0,
-    "elevation_gain_m": 11.8,
-    "elevation_max_m": 408.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.69209130894151,
-      45.33533386066264
-    ],
-    "drive_minutes_from_wausau": 90,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-567",
-    "name": "Forest Road 567",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1935.2,
-    "elevation_gain_m": 24.2,
-    "elevation_max_m": 445.2,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.51277338062314,
-      45.283668464098525
-    ],
-    "drive_minutes_from_wausau": 76,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-569",
-    "name": "Forest Road 569",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1265.9,
-    "elevation_gain_m": 22.6,
-    "elevation_max_m": 475.7,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.48053491476031,
-      45.327831856217614
-    ],
-    "drive_minutes_from_wausau": 76,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-574",
-    "name": "Forest Road 574",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 4969.2,
-    "elevation_gain_m": 22.0,
-    "elevation_max_m": 412.0,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.64072968017054,
-      45.29026690687528
-    ],
-    "drive_minutes_from_wausau": 85,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-578",
-    "name": "Forest Road 578",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 2411.8,
-    "elevation_gain_m": 14.1,
-    "elevation_max_m": 405.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.7072067998218,
-      45.28552482153157
-    ],
-    "drive_minutes_from_wausau": 89,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-581",
-    "name": "Forest Road 581",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1995.7,
-    "elevation_gain_m": 6.7,
-    "elevation_max_m": 445.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.46042508908262,
-      45.35965461124451
-    ],
-    "drive_minutes_from_wausau": 76,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-591",
-    "name": "Forest Road 591",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 4793.3,
-    "elevation_gain_m": 24.6,
-    "elevation_max_m": 417.9,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.54608101757893,
-      45.308679448463565
-    ],
-    "drive_minutes_from_wausau": 79,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-599",
-    "name": "Forest Road 599",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1087.7,
-    "elevation_gain_m": 4.1,
-    "elevation_max_m": 423.3,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.55363589657041,
-      45.16707510453094
-    ],
-    "drive_minutes_from_wausau": 74,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-605",
-    "name": "Forest Road 605",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 3140.3,
-    "elevation_gain_m": 23.3,
-    "elevation_max_m": 437.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.54410943526923,
-      45.27007561868384
-    ],
-    "drive_minutes_from_wausau": 77,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-607",
-    "name": "Forest Road 607",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 2178.3,
-    "elevation_gain_m": 9.2,
-    "elevation_max_m": 431.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.58339599442905,
-      45.139843123200244
-    ],
-    "drive_minutes_from_wausau": 75,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-643",
-    "name": "Forest Road 643",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1654.4,
-    "elevation_gain_m": 9.3,
-    "elevation_max_m": 470.7,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.30359609685118,
-      45.974818751568684
-    ],
-    "drive_minutes_from_wausau": 121,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-645",
-    "name": "Forest Road 645",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 5976.9,
-    "elevation_gain_m": 78.2,
-    "elevation_max_m": 490.5,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -90.21654891259101,
-      45.93146021104611
-    ],
-    "drive_minutes_from_wausau": 114,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-652",
-    "name": "Forest Road 652",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1900.4,
-    "elevation_gain_m": 8.4,
-    "elevation_max_m": 469.4,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.30190495402819,
-      45.88069717385662
-    ],
-    "drive_minutes_from_wausau": 112,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-forest-road-653",
-    "name": "Forest Road 653",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 3497.5,
-    "elevation_gain_m": 32.4,
-    "elevation_max_m": 466.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.31240749375635,
-      45.856149766307695
-    ],
-    "drive_minutes_from_wausau": 110,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-forest-road-911",
-    "name": "Forest Road 911",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "price"
-    ],
-    "length_m": 1017.5,
-    "elevation_gain_m": 1.4,
-    "elevation_max_m": 471.1,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.29663481296967,
-      45.88724653375589
-    ],
-    "drive_minutes_from_wausau": 112,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
     }
   },
   {
@@ -6585,7 +3597,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -6912,7 +3924,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -6974,7 +3986,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -7099,7 +4111,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "low",
       "accessibility": "easy_terrain"
     }
@@ -7131,7 +4143,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -7167,7 +4179,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -7204,7 +4216,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -7494,7 +4506,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "low",
       "accessibility": "varied"
     }
@@ -7529,65 +4541,6 @@
       "family_friendly": true,
       "exposure": "sheltered",
       "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-jeep-trail-forest",
-    "name": "Jeep Trail",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1432.0,
-    "elevation_gain_m": 20.6,
-    "elevation_max_m": 415.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.44782193728004,
-      45.49117514497325
-    ],
-    "drive_minutes_from_wausau": 107,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-jeep-trail",
-    "name": "Jeep Trail",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1507.9,
-    "elevation_gain_m": 8.4,
-    "elevation_max_m": 540.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.80067838708416,
-      45.560728788112435
-    ],
-    "drive_minutes_from_wausau": 90,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
       "accessibility": "varied"
     }
   },
@@ -7749,7 +4702,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -7838,7 +4791,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -8032,7 +4985,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "rugged"
     }
@@ -8102,125 +5055,6 @@
     }
   },
   {
-    "id": "osmway-national-forest-road-2357",
-    "name": "National Forest Road 2357",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "langlade"
-    ],
-    "length_m": 2131.3,
-    "elevation_gain_m": 32.4,
-    "elevation_max_m": 448.0,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.67691120323292,
-      45.299652131048106
-    ],
-    "drive_minutes_from_wausau": 81,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-national-forest-road-2386",
-    "name": "National Forest Road 2386",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 4324.4,
-    "elevation_gain_m": 26.0,
-    "elevation_max_m": 465.4,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.59332862529382,
-      45.71327441525191
-    ],
-    "drive_minutes_from_wausau": 113,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-national-forest-road-2430",
-    "name": "National Forest Road 2430",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 3148.7,
-    "elevation_gain_m": 47.5,
-    "elevation_max_m": 526.6,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.94548450460323,
-      45.93733850653258
-    ],
-    "drive_minutes_from_wausau": 117,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-national-forest-road-3198a",
-    "name": "National Forest Road 3198A",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "langlade"
-    ],
-    "length_m": 4883.3,
-    "elevation_gain_m": 59.1,
-    "elevation_max_m": 430.2,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -88.73669969474994,
-      45.22351991631685
-    ],
-    "drive_minutes_from_wausau": 74,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
     "id": "osmway-nelson-fl",
     "name": "Nelson Fl",
     "activities": [
@@ -8245,7 +5079,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "moderate",
       "accessibility": "varied"
     }
@@ -8304,7 +5138,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "moderate",
       "accessibility": "varied"
     }
@@ -8513,7 +5347,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -8543,7 +5377,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "low",
       "accessibility": "varied"
     }
@@ -8605,7 +5439,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -8637,42 +5471,9 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "low",
       "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-pembine-subdivision",
-    "name": "Pembine subdivision",
-    "activities": [
-      "biking",
-      "hiking",
-      "horseback"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 10247.7,
-    "elevation_gain_m": 35.6,
-    "elevation_max_m": 499.2,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -88.90561438833674,
-      45.60536517166967
-    ],
-    "drive_minutes_from_wausau": 89,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
     }
   },
   {
@@ -8764,7 +5565,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -8986,7 +5787,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -9199,7 +6000,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
     }
@@ -9236,44 +6037,6 @@
       "exposure": "sheltered",
       "mud_susceptibility": "moderate",
       "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-shawano---crandon-line",
-    "name": "Shawano - Crandon Line",
-    "activities": [
-      "biking",
-      "hiking",
-      "horseback"
-    ],
-    "counties": [
-      "forest",
-      "langlade",
-      "shawano"
-    ],
-    "length_m": 103017.5,
-    "elevation_gain_m": 561.8,
-    "elevation_max_m": 497.1,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -88.80972015064967,
-      45.16229284481622
-    ],
-    "drive_minutes_from_wausau": 66,
-    "trailhead_coords": [
-      -88.8279411,
-      44.9801568
-    ],
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "rugged"
     }
   },
   {
@@ -9337,163 +6100,6 @@
       "exposure": "sheltered",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-snowmobile-trail-forest",
-    "name": "Snowmobile Trail",
-    "activities": [
-      "snowmobile"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 2016.5,
-    "elevation_gain_m": 49.3,
-    "elevation_max_m": 517.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.89813660632973,
-      45.4246133290179
-    ],
-    "drive_minutes_from_wausau": 75,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-snowmobile-trail-langlade",
-    "name": "snowmobile trail",
-    "activities": [
-      "snowmobile"
-    ],
-    "counties": [
-      "langlade"
-    ],
-    "length_m": 3560.7,
-    "elevation_gain_m": 97.8,
-    "elevation_max_m": 453.8,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -88.69308391898743,
-      45.257018270599936
-    ],
-    "drive_minutes_from_wausau": 78,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-snowmobile-trail-marathon",
-    "name": "Snowmobile Trail",
-    "activities": [
-      "biking",
-      "hiking",
-      "snowmobile"
-    ],
-    "counties": [
-      "marathon"
-    ],
-    "length_m": 2409.0,
-    "elevation_gain_m": 15.2,
-    "elevation_max_m": 417.6,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.39025104737836,
-      44.89024873607767
-    ],
-    "drive_minutes_from_wausau": 20,
-    "trailhead_coords": [
-      -89.3980093,
-      44.8844859
-    ],
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-snowmobile-trail-shawano",
-    "name": "Snowmobile Trail",
-    "activities": [
-      "hiking",
-      "snowmobile"
-    ],
-    "counties": [
-      "shawano"
-    ],
-    "length_m": 3018.4,
-    "elevation_gain_m": 2.1,
-    "elevation_max_m": 336.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.08675149734009,
-      44.758004837666
-    ],
-    "drive_minutes_from_wausau": 47,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-snowmobile-trail",
-    "name": "Snowmobile Trail",
-    "activities": [
-      "hiking",
-      "snowmobile"
-    ],
-    "counties": [
-      "lincoln"
-    ],
-    "length_m": 11230.7,
-    "elevation_gain_m": 45.8,
-    "elevation_max_m": 469.2,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -89.9255489217391,
-      45.44468002327931
-    ],
-    "drive_minutes_from_wausau": 57,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "prairie",
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "varied"
     }
   },
   {
@@ -9649,7 +6255,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "exposed",
+      "exposure": "sheltered",
       "mud_susceptibility": "moderate",
       "accessibility": "rugged"
     }
@@ -9677,7 +6283,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "low",
       "accessibility": "easy_terrain"
     }
@@ -9992,7 +6598,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -10025,7 +6631,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "low",
       "accessibility": "easy_terrain"
     }
@@ -10088,7 +6694,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -10154,7 +6760,7 @@
       "scenery_tags": [],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -10214,7 +6820,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": true,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
@@ -10285,7 +6891,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "rugged"
     }
@@ -10521,7 +7127,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "rugged"
     }
@@ -10560,7 +7166,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "rugged"
     }
@@ -10599,7 +7205,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "moderate",
       "accessibility": "rugged"
     }
@@ -10638,7 +7244,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "exposed",
       "mud_susceptibility": "moderate",
       "accessibility": "rugged"
     }
@@ -10717,7 +7323,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "high",
       "accessibility": "rugged"
     }
@@ -10755,7 +7361,7 @@
       ],
       "dog_policy": "leashed",
       "family_friendly": false,
-      "exposure": "sheltered",
+      "exposure": "mixed",
       "mud_susceptibility": "moderate",
       "accessibility": "rugged"
     }
