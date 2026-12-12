@@ -329,6 +329,10 @@ NOT_A_TRAIL_WORDS = (
     "railroad", "subdivision", "transportation company",
 )
 NOT_A_TRAIL_ENDINGS = (" line",)   # "Shawano - Crandon Line", a rail line
+# "Old County Road B", "Nf Road 2133", "Old Highway 18 alignment": a road by
+# its own name, wherever the word falls. "NF-2387" is a national forest road.
+ROAD_WORDS = frozenset({"road", "highway"})
+ROAD_PREFIXES = ("nf-",)
 # Names that say what kind of way it is, not which one.
 GENERIC_NAMES = frozenset({"snowmobile trail", "jeep trail", "atv route"})
 
@@ -387,6 +391,8 @@ def _not_a_trail(name: str) -> bool:
         n in GENERIC_NAMES
         or any(word in n for word in NOT_A_TRAIL_WORDS)
         or any(n.endswith(ending) for ending in NOT_A_TRAIL_ENDINGS)
+        or not ROAD_WORDS.isdisjoint(n.split())
+        or n.startswith(ROAD_PREFIXES)
     )
 
 

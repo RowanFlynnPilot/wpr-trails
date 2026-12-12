@@ -5146,124 +5146,6 @@
     }
   },
   {
-    "id": "osmway-nf-2387",
-    "name": "NF-2387",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 6086.9,
-    "elevation_gain_m": 61.2,
-    "elevation_max_m": 491.3,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -88.76897082223303,
-      45.70872901811283
-    ],
-    "drive_minutes_from_wausau": 104,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "mixed",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-nf-3522",
-    "name": "NF-3522",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1851.0,
-    "elevation_gain_m": 39.8,
-    "elevation_max_m": 526.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.90028980163946,
-      45.966945910644675
-    ],
-    "drive_minutes_from_wausau": 122,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "low",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-nf-road-2133",
-    "name": "Nf Road 2133",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 4574.8,
-    "elevation_gain_m": 32.1,
-    "elevation_max_m": 492.9,
-    "difficulty_estimated": "moderate",
-    "centroid": [
-      -88.63031732908479,
-      45.581314766700885
-    ],
-    "drive_minutes_from_wausau": 101,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water",
-        "wetland"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": false,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-nf-road-2376",
-    "name": "Nf Road 2376",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1237.2,
-    "elevation_gain_m": 7.9,
-    "elevation_max_m": 503.4,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.71299799267977,
-      45.58793242031783
-    ],
-    "drive_minutes_from_wausau": 97,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "moderate",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
     "id": "osmway-nordic-trail",
     "name": "Nordic Trail",
     "activities": [
@@ -5355,66 +5237,6 @@
       "family_friendly": false,
       "exposure": "sheltered",
       "mud_susceptibility": "high",
-      "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-old-county-road-b",
-    "name": "Old County Road B",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "oneida"
-    ],
-    "length_m": 1075.3,
-    "elevation_gain_m": 3.6,
-    "elevation_max_m": 488.9,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.15625042476182,
-      45.504617185073734
-    ],
-    "drive_minutes_from_wausau": 69,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "exposed",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-old-highway-18-alignment",
-    "name": "Old Highway 18 alignment",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "portage"
-    ],
-    "length_m": 2568.3,
-    "elevation_gain_m": 15.9,
-    "elevation_max_m": 373.8,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -89.4014410724609,
-      44.49834220089353
-    ],
-    "drive_minutes_from_wausau": 53,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [
-        "water"
-      ],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "exposed",
-      "mud_susceptibility": "low",
       "accessibility": "varied"
     }
   },
@@ -5578,34 +5400,6 @@
       "family_friendly": true,
       "exposure": "sheltered",
       "mud_susceptibility": "low",
-      "accessibility": "easy_terrain"
-    }
-  },
-  {
-    "id": "osmway-pond-road-no-1",
-    "name": "Pond Road No 1",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "taylor"
-    ],
-    "length_m": 1064.3,
-    "elevation_gain_m": 2.2,
-    "elevation_max_m": 378.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -90.84859274522186,
-      45.227462093148446
-    ],
-    "drive_minutes_from_wausau": 97,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "mixed",
-      "mud_susceptibility": "high",
       "accessibility": "easy_terrain"
     }
   },
@@ -5832,34 +5626,6 @@
       "exposure": "exposed",
       "mud_susceptibility": "high",
       "accessibility": "varied"
-    }
-  },
-  {
-    "id": "osmway-road-2360",
-    "name": "Road 2360",
-    "activities": [
-      "hiking"
-    ],
-    "counties": [
-      "forest"
-    ],
-    "length_m": 1043.4,
-    "elevation_gain_m": 4.7,
-    "elevation_max_m": 471.5,
-    "difficulty_estimated": "easy",
-    "centroid": [
-      -88.67206703497249,
-      45.70108995570283
-    ],
-    "drive_minutes_from_wausau": 108,
-    "trailhead_coords": null,
-    "editorial": {
-      "scenery_tags": [],
-      "dog_policy": "leashed",
-      "family_friendly": true,
-      "exposure": "sheltered",
-      "mud_susceptibility": "high",
-      "accessibility": "easy_terrain"
     }
   },
   {
