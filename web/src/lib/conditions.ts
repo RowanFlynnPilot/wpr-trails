@@ -73,7 +73,7 @@ export function whyLine(ranked: RankedTrail, sunDown: boolean): string {
   const exposure = by.get("exposure");
   if (exposure) notes.push(exposure.note);
   const season = by.get("seasonality");
-  if (season && season.value >= 1) notes.push(season.note);
+  if (season && season.note !== "OK time of year") notes.push(season.note);
   const daylight = by.get("daylight");
   if (daylight && daylight.value < 1 && !sunDown) notes.push(daylight.note);
   return notes.join(" · ");

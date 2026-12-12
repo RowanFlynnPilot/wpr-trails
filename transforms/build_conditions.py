@@ -11,9 +11,12 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from transforms.snow import latest_reports, nearest
+
 NWS_FORECAST = Path("data/raw/nws_forecast.json")
 NWS_OBSERVATIONS = Path("data/raw/nws_observations.json")
 NWS_GRIDPOINT = Path("data/raw/nws_gridpoint.json")
+ACIS_SNOW = Path("data/raw/acis_snow.json")
 OUTPUT_PATH = Path("data/processed/conditions.json")
 
 WAUSAU_LAT, WAUSAU_LNG = 44.9591, -89.6301
@@ -69,8 +72,11 @@ def daylight_remaining_minutes(now: datetime) -> int:
     return max(0, int(remaining))
 
 
-def forecast_precip_inches(gridpoint: dict, start: datetime, end: datetime) -> tuple:
-    """Rain the gridpoint feed forecasts between start and end, in inches.
+def forecast_precip_inches(
+    gridpoint: dict, start: datetime, end: datetime, field: str = "quantitativePrecipitation"
+) -> tuple:
+    """Rain (or, with field="snowfallAmount", snow) the gridpoint feed
+    forecasts between start and end, in inches.
 
     Each block covers a few hours; a block that straddles an edge counts in
     proportion. Returns (inches, when the feed's coverage ends): the feed
@@ -79,7 +85,7 @@ def forecast_precip_inches(gridpoint: dict, start: datetime, end: datetime) -> t
     """
     total_mm = 0.0
     covered_to = start
-    for block in gridpoint["properties"]["quantitativePrecipitation"]["values"]:
+    for block in gridpoint["properties"][field]["values"]:
         begins_str, length = block["validTime"].split("/")
         begins = datetime.fromisoformat(begins_str)
         m = re.fullmatch(r"P(?:(\d+)D)?(?:T(\d+)H)?", length)
@@ -93,7 +99,9 @@ def forecast_precip_inches(gridpoint: dict, start: datetime, end: datetime) -> t
     return round(total_mm / MM_PER_INCH, 2), covered_to
 
 
-def weekend_block(periods: list, observations: list, gridpoint: dict, now: datetime) -> dict:
+def weekend_block(
+    periods: list, observations: list, gridpoint: dict, now: datetime, snow_depth_in: float
+) -> dict:
     """Conditions for the next weekend day that still has a daytime forecast.
 
     Monday through Saturday morning that is Saturday; from Saturday evening
@@ -115,11 +123,13 @@ def weekend_block(periods: list, observations: list, gridpoint: dict, now: datet
         return round(fallen + due, 2)
 
     due_by_then, covered_to = forecast_precip_inches(gridpoint, now, reference)
+    snow_due, _ = forecast_precip_inches(gridpoint, now, reference, "snowfallAmount")
     return {
         "day": starts.strftime("%A"),
         "date": starts.date().isoformat(),
         "period": period,
         "forecast_precip_in": due_by_then,
+        "forecast_snow_in": snow_due,
         "rain_forecast_through": covered_to.isoformat(),
         "as_of": reference.isoformat(),
         # Same shape as the hourly scoring_context, for the same scorer.
@@ -131,6 +141,9 @@ def weekend_block(periods: list, observations: list, gridpoint: dict, now: datet
             "forecast_precip_chance": period["precip_chance"],
             # A whole day to work with: sunrise to sunset.
             "daylight_remaining_minutes": int(2 * half_day_degrees(starts.timetuple().tm_yday) / 15 * 60),
+            # Today's depth plus the snow forecast by then. Melt is not
+            # modeled, so a thaw before the weekend makes this too high.
+            "snow_depth_in": round(snow_depth_in + snow_due, 1),
             "active_closure_ids": [],
         },
     }
@@ -145,11 +158,18 @@ def main() -> None:
     if not NWS_GRIDPOINT.exists():
         raise FileNotFoundError(f"{NWS_GRIDPOINT} missing - run scrapers/nws_gridpoint.py")
 
+    if not ACIS_SNOW.exists():
+        raise FileNotFoundError(f"{ACIS_SNOW} missing - run scrapers/acis_snow.py")
+
     forecast = json.loads(NWS_FORECAST.read_text())
     gridpoint = json.loads(NWS_GRIDPOINT.read_text())
     obs_data = json.loads(NWS_OBSERVATIONS.read_text())
     observations = obs_data["features"]
     now = datetime.now(timezone.utc)
+    # Stations date their reports by the local day; Wausau's solar day is close enough.
+    local_today = (now + timedelta(hours=WAUSAU_LNG / 15)).date()
+    stations = latest_reports(json.loads(ACIS_SNOW.read_text()), local_today)
+    wausau_snow = nearest(stations, WAUSAU_LNG, WAUSAU_LAT)
 
     all_periods = []
     for p in forecast["properties"]["periods"]:
@@ -188,6 +208,8 @@ def main() -> None:
         "forecast": {
             "periods": periods_out,
         },
+        # Each station's latest snow report; "wausau" is the one nearest town.
+        "snow": {"wausau": wausau_snow, "stations": stations},
         # Pre-shaped for transforms/score.py - one place to change if scoring inputs change.
         "scoring_context": {
             "recent_precip_in_24h": precip_24h,
@@ -196,9 +218,11 @@ def main() -> None:
             "forecast_wind_mph": daytime["wind_mph_high"],
             "forecast_precip_chance": daytime["precip_chance"],
             "daylight_remaining_minutes": daylight_remaining_minutes(now),
+            # Wausau's; build_scores gives each trail its own nearest station's.
+            "snow_depth_in": wausau_snow["depth_in"],
             "active_closure_ids": [],
         },
-        "weekend": weekend_block(all_periods, observations, gridpoint, now),
+        "weekend": weekend_block(all_periods, observations, gridpoint, now, wausau_snow["depth_in"]),
     }
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -210,9 +234,11 @@ def main() -> None:
           f"wind {daytime['wind_mph_high']}mph, {daytime['precip_chance']}% precip - "
           f"{daytime['short_forecast']}")
     print(f"  Daylight remaining: {output['scoring_context']['daylight_remaining_minutes']}min")
+    print(f"  Snow on the ground: {wausau_snow['depth_in']}\" at {wausau_snow['name']} "
+          f"({wausau_snow['date']}), {len(stations)} stations reporting")
     wk = output["weekend"]
     print(f"  Weekend: {wk['day']} {wk['date']} {wk['period']['temp_f']}F, "
-          f"{wk['forecast_precip_in']}\" of rain forecast before then")
+          f"{wk['forecast_precip_in']}\" of rain and {wk['forecast_snow_in']}\" of snow forecast before then")
 
 
 if __name__ == "__main__":

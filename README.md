@@ -52,7 +52,8 @@ python -m transforms.enrich_trailheads        # seconds, nearest parking per tra
 python -m scrapers.nws_forecast
 python -m scrapers.nws_observations
 python -m scrapers.nws_alerts
-python -m scrapers.nws_gridpoint               # forecast rainfall amounts, for the weekend picks
+python -m scrapers.nws_gridpoint               # forecast rain and snow amounts, for the weekend picks
+python -m scrapers.acis_snow                   # snow depth and new snow at nearby stations
 python -m transforms.build_conditions
 python -m transforms.build_scores
 python -m transforms.build_weekend       # five picks for the weekend + newsletter block
@@ -70,7 +71,8 @@ python -m transforms.build_weekend       # five picks for the weekend + newslett
 | Open Topo Data (USGS 3DEP NED10m) | Per-point elevation for profile + gain | Weekly |
 | NWS API (forecast + observations) | Forecast, recent precip from KCWA | Hourly |
 | NWS API (alerts) | Active warnings / closure triggers | Hourly |
-| NWS API (gridpoint feed) | Forecast rainfall amounts, for the weekend picks | Hourly |
+| NWS API (gridpoint feed) | Forecast rain and snow amounts, for the weekend picks | Hourly |
+| ACIS (Regional Climate Centers) | Daily snow depth and snowfall at stations around the trails | Hourly (stations report daily) |
 
 ## Schema
 

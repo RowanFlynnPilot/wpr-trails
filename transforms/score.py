@@ -28,6 +28,11 @@ WEIGHTS = {
 assert abs(sum(WEIGHTS.values()) - 1.0) < 1e-9
 
 
+# Inches of snow on the ground before a winter tag earns its points. Rules of
+# thumb set Dec. 12, 2026, not a published standard.
+SNOW_MIN_IN = {"winter_xc": 4, "winter_snowshoe": 6}
+
+
 # --- Soft factors -----------------------------------------------------------
 
 def mud_score(trail: dict, ctx: dict) -> tuple:
@@ -90,8 +95,14 @@ def seasonality_score(trail: dict, ctx: dict) -> tuple:
         return 1.0, "Peak fall color season"
     if month in (4, 5, 6) and "wildflower" in season_tags:
         return 1.0, "Wildflower season"
-    if month in (12, 1, 2) and ("winter_snowshoe" in season_tags or "winter_xc" in season_tags):
-        return 1.0, "Good winter trail"
+    needs = [SNOW_MIN_IN[tag] for tag in season_tags if tag in SNOW_MIN_IN]
+    if month in (12, 1, 2) and needs:
+        depth = ctx["snow_depth_in"]
+        if depth >= min(needs):
+            return 1.0, f"Good winter trail ({depth:.0f} in. of snow)"
+        if depth >= 1:
+            return 0.7, f"Thin snow cover ({depth:.0f} in.)"
+        return 0.7, "No snow cover"
     return 0.7, "OK time of year"
 
 

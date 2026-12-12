@@ -116,6 +116,8 @@ export interface RankedTrail {
   score: number;
   factors: ScoreFactor[];
   hard_filters_failed: string[];
+  /** Snow at the weather station nearest the trail. */
+  snow: { depth_in: number; new_snow_in: number | null; station: string; date: string };
 }
 
 export interface FilteredOutTrail {
@@ -131,6 +133,8 @@ export interface ConditionsSummary {
   forecast_wind_mph: number | null;
   forecast_precip_chance: number | null;
   daylight_remaining_minutes?: number | null;
+  /** Inches on the ground at the station nearest Wausau. */
+  snow_depth_in: number;
   active_closure_ids?: string[];
 }
 
@@ -163,5 +167,7 @@ export interface Weekend {
   date: string;
   forecast: { temp_f: number; wind_mph_high: number; short_forecast: string };
   forecast_precip_in: number;
+  /** One sentence: snow on the ground in Wausau and what is forecast. */
+  snow_note: string;
   picks: WeekendPick[];
 }

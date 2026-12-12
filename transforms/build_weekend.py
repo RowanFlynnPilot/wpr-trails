@@ -33,6 +33,7 @@ from transforms.build_scores import (
     load_yaml,
 )
 from transforms.score import score_trail
+from transforms.snow import nearest
 
 CONDITIONS_PATH = Path("data/processed/conditions.json")
 HISTORY_PATH = Path("data/weekend_history.json")
@@ -60,7 +61,7 @@ def why(result: dict) -> str:
     """The scorer's own notes that say something about the day, in reading order."""
     by = {f["name"]: f for f in result["factors"]}
     notes = [by["mud_risk"]["note"], by["exposure"]["note"]]
-    if by["seasonality"]["value"] >= 1:
+    if by["seasonality"]["note"] != "OK time of year":
         notes.append(by["seasonality"]["note"])
     if by["daylight"]["value"] < 1:
         notes.append(by["daylight"]["note"])
@@ -108,7 +109,17 @@ def sponsor_row(sponsor: dict | None) -> str:
   </tr>"""
 
 
-def render_html(weekend: dict, picks: list, sponsor: dict | None) -> str:
+def snow_sentence(conditions: dict) -> str:
+    """What is on the ground in Wausau and what is forecast before the weekend."""
+    depth = conditions["snow"]["wausau"]["depth_in"]
+    due = conditions["weekend"]["forecast_snow_in"]
+    ground = f"About {depth:.0f} in. of snow on the ground" if depth >= 1 else "No snow on the ground"
+    more = f", with about {due:.0f} in. more forecast by {conditions['weekend']['day']}" if due >= 1 else ""
+    return f"{ground} in Wausau{more}."
+
+
+def render_html(conditions: dict, picks: list, sponsor: dict | None) -> str:
+    weekend = conditions["weekend"]
     period = weekend["period"]
     rows = "".join(
         f"""
@@ -129,7 +140,7 @@ def render_html(weekend: dict, picks: list, sponsor: dict | None) -> str:
   <tr>
     <td colspan="2" style="padding:0 0 10px 0;border-top:4px solid #0d7377;">
       <div style="padding-top:10px;font-family:Georgia,serif;font-size:22px;font-weight:bold;color:#1c1917;">Trail picks for {escape(weekend['day'])}</div>
-      <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#44403c;">{escape(period['short_forecast'])}, {period['temp_f']}&deg; in Wausau, wind to {period['wind_mph_high']:.0f} mph. Scored out of 100 from the forecast.</div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#44403c;">{escape(period['short_forecast'])}, {period['temp_f']}&deg; in Wausau, wind to {period['wind_mph_high']:.0f} mph. {snow_sentence(conditions)} Scored out of 100 from the forecast.</div>
     </td>
   </tr>{rows}
   <tr>
@@ -156,11 +167,13 @@ def main() -> None:
     for tp in sorted(TRAILS_DIR.glob("*.json")):
         trail = json.loads(tp.read_text())
         trail["editorial"] = load_editorial_for_trail(trail["id"], editorial, editorial_auto)
-        result = score_trail(
-            trail,
-            {"scoring_context": weekend["scoring_context"], "fetched_at": weekend["as_of"]},
-            {},
-        )
+        # The trail's own snow today plus what is forecast before the weekend.
+        station = nearest(conditions["snow"]["stations"], *trail["derived"]["centroid"])
+        ctx = {
+            **weekend["scoring_context"],
+            "snow_depth_in": round(station["depth_in"] + weekend["forecast_snow_in"], 1),
+        }
+        result = score_trail(trail, {"scoring_context": ctx, "fetched_at": weekend["as_of"]}, {})
         if result["hard_filters_failed"] or trail["id"] in sitting_out:
             continue
         scored.append((trail, result))
@@ -197,13 +210,15 @@ def main() -> None:
         "date": weekend["date"],
         "forecast": weekend["period"],
         "forecast_precip_in": weekend["forecast_precip_in"],
+        "forecast_snow_in": weekend["forecast_snow_in"],
+        "snow_note": snow_sentence(conditions),
         "rain_forecast_through": weekend["rain_forecast_through"],
         "picks": picks,
     }, indent=2))
     # Pasted into an email, the block has no charset of its own: keep it ASCII,
     # with anything else as a numbered entity.
     sponsor = json.loads(SPONSOR_PATH.read_text(encoding="utf-8"))["newsletter"]
-    html = render_html(weekend, picks, sponsor).encode("ascii", "xmlcharrefreplace").decode("ascii")
+    html = render_html(conditions, picks, sponsor).encode("ascii", "xmlcharrefreplace").decode("ascii")
     HTML_PATH.write_text(html, encoding="ascii")
 
     print(f"Weekend picks for {weekend['day']} {weekend['date']} "

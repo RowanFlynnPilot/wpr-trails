@@ -112,7 +112,8 @@ export function BestBetsList({ bets, weekend, selectedId, onSelect, sunDown, fil
           <p className="mt-2 text-xs leading-snug text-wpr-ink-muted">
             Scored from {weekend.day}&rsquo;s forecast: {weekend.forecast.short_forecast.toLowerCase()},{" "}
             {weekend.forecast.temp_f}&deg;, wind to {Math.round(weekend.forecast.wind_mph_high)} mph.
-            Filters don&rsquo;t apply here, and a trail picked in the last three weekends sits out.
+            {weekend.snow_note} Filters don&rsquo;t apply here, and a trail picked in the last three
+            weekends sits out.
           </p>
           <ol className="mt-3 divide-y divide-wpr-rule border-y border-wpr-rule">
             {weekend.picks.map((p) => (

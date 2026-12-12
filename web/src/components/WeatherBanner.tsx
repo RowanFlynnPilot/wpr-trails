@@ -31,6 +31,7 @@ export default function WeatherBanner({ conditions, alertCount, computedAt }: Pr
           tone={wet ? "warn" : "neutral"}
         />
       )}
+      <Stat label="Snow" value={`${Math.round(c.snow_depth_in)}″`} />
       {sunset && <Stat label="Sunset" value={clockTime(sunset)} />}
       {alertCount > 0 && (
         <Stat label="Alerts" value={String(alertCount)} tone="warn" />

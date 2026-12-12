@@ -13,6 +13,7 @@ from shapely.geometry import shape
 from shapely.prepared import prep
 
 from transforms.score import score_trail
+from transforms.snow import nearest
 
 TRAILS_DIR = Path("data/processed/trails")
 EDITORIAL_PATH = Path("data/editorial.yaml")
@@ -94,7 +95,19 @@ def main() -> None:
     conditions["scoring_context"]["active_closure_ids"] = compute_closures(trails, alerts)
 
     default_prefs: dict = {}
-    results = [score_trail(t, conditions, default_prefs) for t in trails]
+    results = []
+    for t in trails:
+        # Snow is the one condition read per trail: its nearest station's depth.
+        station = nearest(conditions["snow"]["stations"], *t["derived"]["centroid"])
+        ctx = {**conditions["scoring_context"], "snow_depth_in": station["depth_in"]}
+        result = score_trail(t, {**conditions, "scoring_context": ctx}, default_prefs)
+        result["snow"] = {
+            "depth_in": station["depth_in"],
+            "new_snow_in": station["new_snow_in"],
+            "station": station["name"],
+            "date": station["date"],
+        }
+        results.append(result)
     ranked = sorted(
         (r for r in results if not r["hard_filters_failed"]),
         key=lambda r: -r["score"],

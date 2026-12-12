@@ -130,6 +130,13 @@ export default function DetailPanel({
                 </span>
               </div>
               <p className="mt-2 text-sm leading-snug text-wpr-ink-light">{whyLine(ranked, sunDown)}</p>
+              <p className="mt-1 text-xs leading-snug text-wpr-ink-muted">
+                Snow on the ground: {Math.round(ranked.snow.depth_in)} in.
+                {ranked.snow.new_snow_in !== null && ranked.snow.new_snow_in >= 0.5
+                  ? `, ${ranked.snow.new_snow_in.toFixed(1)} in. new`
+                  : ""}{" "}
+                ({ranked.snow.station} station, {shortDate(ranked.snow.date)})
+              </p>
             </>
           )}
         </div>
@@ -335,4 +342,11 @@ function Stat({ label, value }: { label: string; value: string }) {
 
 function titleCase(s: string): string {
   return s.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+/** "2026-12-12" -> "Dec. 12", read as a calendar day, not a UTC instant. */
+function shortDate(iso: string): string {
+  const [, m, d] = iso.split("-").map(Number);
+  const months = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+  return `${months[m - 1]} ${d}`;
 }
