@@ -1,12 +1,12 @@
 {
-  "computed_at": "2026-12-12T17:31:21.321232+00:00",
+  "computed_at": "2026-12-12T17:36:48.365136+00:00",
   "conditions_summary": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
     "forecast_temp_f": 47,
     "forecast_wind_mph": 13.0,
     "forecast_precip_chance": 29,
-    "daylight_remaining_minutes": 285,
+    "daylight_remaining_minutes": 280,
     "snow_depth_in": 0.0,
     "active_closure_ids": []
   },
@@ -3603,57 +3603,6 @@
         "new_snow_in": 0.0,
         "station": "Neillsville 3ESE",
         "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-connectordisconnector",
-      "name": "Connector/Disconnector",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill",
-        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -15316,63 +15265,6 @@
       }
     },
     {
-      "trail_id": "iat-highland-lakes",
-      "name": "Ice Age Trail - Highland Lakes",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "No snow cover"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Antigo",
-        "date": "2026-12-11",
-        "readiness": [
-          {
-            "activity": "snowshoe",
-            "needs_in": 6,
-            "ready": false
-          }
-        ]
-      }
-    },
-    {
       "trail_id": "iat-new-wood",
       "name": "Ice Age Trail - New Wood",
       "score": 82.2,
@@ -15533,6 +15425,57 @@
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Rudolph 2.1 NNE",
+        "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-connectordisconnector",
+      "name": "Connector/Disconnector",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -16050,6 +15993,63 @@
         "new_snow_in": 0.0,
         "station": "Rhinelander",
         "date": "2026-12-12",
+        "readiness": [
+          {
+            "activity": "snowshoe",
+            "needs_in": 6,
+            "ready": false
+          }
+        ]
+      }
+    },
+    {
+      "trail_id": "iat-highland-lakes",
+      "name": "Ice Age Trail - Highland Lakes",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~284 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "No snow cover"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Antigo",
+        "date": "2026-12-11",
         "readiness": [
           {
             "activity": "snowshoe",
