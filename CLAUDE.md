@@ -86,6 +86,7 @@ python -m scrapers.nws_forecast
 python -m scrapers.nws_observations
 python -m scrapers.nws_alerts
 python -m scrapers.nws_gridpoint         # forecast rain and snow amounts
+python -m scrapers.nws_area_forecasts    # the forecast for each area the trails fall in
 python -m scrapers.acis_snow             # snow depth at nearby stations
 python -m transforms.build_conditions
 python -m transforms.build_scores

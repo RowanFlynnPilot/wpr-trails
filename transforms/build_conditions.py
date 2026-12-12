@@ -16,6 +16,8 @@ from transforms.snow import latest_reports, nearest
 NWS_FORECAST = Path("data/raw/nws_forecast.json")
 NWS_OBSERVATIONS = Path("data/raw/nws_observations.json")
 NWS_GRIDPOINT = Path("data/raw/nws_gridpoint.json")
+NWS_AREA_FORECASTS = Path("data/raw/nws_area_forecasts.json")
+FORECAST_AREAS = Path("data/processed/forecast_areas.json")
 ACIS_SNOW = Path("data/raw/acis_snow.json")
 OUTPUT_PATH = Path("data/processed/conditions.json")
 
@@ -32,6 +34,51 @@ def parse_wind_mph(wind_str: str) -> tuple:
         v = float(nums[0])
         return (v, v)
     return (float(nums[0]), float(nums[1]))
+
+
+def normalize_periods(raw_periods: list) -> list:
+    """NWS forecast periods in the shape the rest of the pipeline reads."""
+    periods = []
+    for p in raw_periods:
+        wind_low, wind_high = parse_wind_mph(p.get("windSpeed"))
+        periods.append({
+            "name": p["name"],
+            "start_time": p["startTime"],
+            "end_time": p["endTime"],
+            "is_daytime": p["isDaytime"],
+            "temp_f": p["temperature"],
+            "wind_mph_low": wind_low,
+            "wind_mph_high": wind_high,
+            "precip_chance": (p.get("probabilityOfPrecipitation") or {}).get("value") or 0,
+            "short_forecast": p["shortForecast"],
+        })
+    return periods
+
+
+def today_period(periods: list) -> dict:
+    """The daytime period among the next four, or the current one after dark."""
+    return next((p for p in periods[:4] if p["is_daytime"]), periods[0])
+
+
+def weekend_period(periods: list) -> dict:
+    """The next weekend day that still has a daytime forecast.
+
+    Monday through Saturday morning that is Saturday; from Saturday evening
+    it is Sunday; from Sunday evening it is the Saturday after.
+    """
+    return next(
+        p for p in periods
+        if p["is_daytime"] and datetime.fromisoformat(p["start_time"]).weekday() >= 5
+    )
+
+
+def forecast_context(period: dict) -> dict:
+    """The scorer's forecast inputs, from one forecast period."""
+    return {
+        "forecast_temp_f": period["temp_f"],
+        "forecast_wind_mph": period["wind_mph_high"],
+        "forecast_precip_chance": period["precip_chance"],
+    }
 
 
 def sum_precip_inches(observations: list, hours_back: int, now: datetime) -> float:
@@ -102,15 +149,8 @@ def forecast_precip_inches(
 def weekend_block(
     periods: list, observations: list, gridpoint: dict, now: datetime, snow_depth_in: float
 ) -> dict:
-    """Conditions for the next weekend day that still has a daytime forecast.
-
-    Monday through Saturday morning that is Saturday; from Saturday evening
-    it is Sunday; from Sunday evening it is the Saturday after.
-    """
-    period = next(
-        p for p in periods
-        if p["is_daytime"] and datetime.fromisoformat(p["start_time"]).weekday() >= 5
-    )
+    """Conditions for the next weekend day that still has a daytime forecast."""
+    period = weekend_period(periods)
     starts = datetime.fromisoformat(period["start_time"])
     # Midday on the day itself: the moment the rain totals are measured back from.
     midday = starts.replace(hour=12, minute=0, second=0, microsecond=0)
@@ -136,9 +176,7 @@ def weekend_block(
         "scoring_context": {
             "recent_precip_in_24h": precip(24),
             "recent_precip_in_72h": precip(72),
-            "forecast_temp_f": period["temp_f"],
-            "forecast_wind_mph": period["wind_mph_high"],
-            "forecast_precip_chance": period["precip_chance"],
+            **forecast_context(period),
             # A whole day to work with: sunrise to sunset.
             "daylight_remaining_minutes": int(2 * half_day_degrees(starts.timetuple().tm_yday) / 15 * 60),
             # Today's depth plus the snow forecast by then. Melt is not
@@ -158,6 +196,9 @@ def main() -> None:
     if not NWS_GRIDPOINT.exists():
         raise FileNotFoundError(f"{NWS_GRIDPOINT} missing - run scrapers/nws_gridpoint.py")
 
+    if not NWS_AREA_FORECASTS.exists():
+        raise FileNotFoundError(f"{NWS_AREA_FORECASTS} missing - run scrapers/nws_area_forecasts.py")
+
     if not ACIS_SNOW.exists():
         raise FileNotFoundError(f"{ACIS_SNOW} missing - run scrapers/acis_snow.py")
 
@@ -171,23 +212,21 @@ def main() -> None:
     stations = latest_reports(json.loads(ACIS_SNOW.read_text()), local_today)
     wausau_snow = nearest(stations, WAUSAU_LNG, WAUSAU_LAT)
 
-    all_periods = []
-    for p in forecast["properties"]["periods"]:
-        wind_low, wind_high = parse_wind_mph(p.get("windSpeed"))
-        all_periods.append({
-            "name": p["name"],
-            "start_time": p["startTime"],
-            "end_time": p["endTime"],
-            "is_daytime": p["isDaytime"],
-            "temp_f": p["temperature"],
-            "wind_mph_low": wind_low,
-            "wind_mph_high": wind_high,
-            "precip_chance": (p.get("probabilityOfPrecipitation") or {}).get("value") or 0,
-            "short_forecast": p["shortForecast"],
-        })
-
+    all_periods = normalize_periods(forecast["properties"]["periods"])
     periods_out = all_periods[:4]
-    daytime = next((p for p in periods_out if p["is_daytime"]), periods_out[0])
+    daytime = today_period(all_periods)
+
+    # Each forecast area's own periods for today and the weekend day, which
+    # build_scores and build_weekend score that area's trails on.
+    area_places = json.loads(FORECAST_AREAS.read_text())
+    areas = {}
+    for key, raw_periods in json.loads(NWS_AREA_FORECASTS.read_text()).items():
+        area_periods = normalize_periods(raw_periods)
+        areas[key] = {
+            "place": area_places[key]["place"],
+            "today": today_period(area_periods),
+            "weekend": weekend_period(area_periods),
+        }
     precip_24h = sum_precip_inches(observations, 24, now)
     precip_72h = sum_precip_inches(observations, 72, now)
 
@@ -207,6 +246,8 @@ def main() -> None:
         },
         "forecast": {
             "periods": periods_out,
+            # Keyed as scrapers/nws_points.py area_key() names them.
+            "areas": areas,
         },
         # Each station's latest snow report; "wausau" is the one nearest town.
         "snow": {"wausau": wausau_snow, "stations": stations},
@@ -214,9 +255,8 @@ def main() -> None:
         "scoring_context": {
             "recent_precip_in_24h": precip_24h,
             "recent_precip_in_72h": precip_72h,
-            "forecast_temp_f": daytime["temp_f"],
-            "forecast_wind_mph": daytime["wind_mph_high"],
-            "forecast_precip_chance": daytime["precip_chance"],
+            # Wausau's; build_scores gives each trail its own area's.
+            **forecast_context(daytime),
             "daylight_remaining_minutes": daylight_remaining_minutes(now),
             # Wausau's; build_scores gives each trail its own nearest station's.
             "snow_depth_in": wausau_snow["depth_in"],
@@ -233,6 +273,8 @@ def main() -> None:
     print(f"  Today: {daytime['name']} {daytime['temp_f']}F, "
           f"wind {daytime['wind_mph_high']}mph, {daytime['precip_chance']}% precip - "
           f"{daytime['short_forecast']}")
+    temps = sorted(a["today"]["temp_f"] for a in areas.values())
+    print(f"  Forecast areas: {len(areas)}, {temps[0]}F to {temps[-1]}F")
     print(f"  Daylight remaining: {output['scoring_context']['daylight_remaining_minutes']}min")
     print(f"  Snow on the ground: {wausau_snow['depth_in']}\" at {wausau_snow['name']} "
           f"({wausau_snow['date']}), {len(stations)} stations reporting")

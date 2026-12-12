@@ -53,6 +53,7 @@ python -m scrapers.nws_forecast
 python -m scrapers.nws_observations
 python -m scrapers.nws_alerts
 python -m scrapers.nws_gridpoint               # forecast rain and snow amounts, for the weekend picks
+python -m scrapers.nws_area_forecasts          # the forecast for each area the trails fall in
 python -m scrapers.acis_snow                   # snow depth and new snow at nearby stations
 python -m transforms.build_conditions
 python -m transforms.build_scores
@@ -72,6 +73,7 @@ python -m transforms.build_weekend       # five picks for the weekend + newslett
 | NWS API (forecast + observations) | Forecast, recent precip from KCWA | Hourly |
 | NWS API (alerts) | Active warnings / closure triggers | Hourly |
 | NWS API (gridpoint feed) | Forecast rain and snow amounts, for the weekend picks | Hourly |
+| NWS API (forecast for each of 49 trail areas; gridpoints looked up weekly by `scrapers/nws_points.py`) | Temperature, wind and chance of rain each trail is scored on | Hourly |
 | ACIS (Regional Climate Centers) | Daily snow depth and snowfall at stations around the trails | Hourly (stations report daily) |
 
 ## Schema

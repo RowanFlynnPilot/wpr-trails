@@ -131,6 +131,11 @@ export default function DetailPanel({
               </div>
               <p className="mt-2 text-sm leading-snug text-wpr-ink-light">{whyLine(ranked, sunDown)}</p>
               <p className="mt-1 text-xs leading-snug text-wpr-ink-muted">
+                Forecast near {ranked.forecast.place}: {ranked.forecast.period.toLowerCase()}{" "}
+                {ranked.forecast.temp_f}°F, wind to {Math.round(ranked.forecast.wind_mph)} mph,{" "}
+                {ranked.forecast.short_forecast.toLowerCase()}
+              </p>
+              <p className="mt-1 text-xs leading-snug text-wpr-ink-muted">
                 Snow on the ground: {Math.round(ranked.snow.depth_in)} in.
                 {ranked.snow.new_snow_in !== null && ranked.snow.new_snow_in >= 0.5
                   ? `, ${ranked.snow.new_snow_in.toFixed(1)} in. new`

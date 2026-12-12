@@ -123,6 +123,15 @@ export interface RankedTrail {
   score: number;
   factors: ScoreFactor[];
   hard_filters_failed: string[];
+  /** The forecast for the area the trail falls in, which its score uses. */
+  forecast: {
+    place: string;
+    period: string;
+    temp_f: number;
+    wind_mph: number;
+    precip_chance: number;
+    short_forecast: string;
+  };
   /** Snow at the weather station nearest the trail. */
   snow: {
     depth_in: number;

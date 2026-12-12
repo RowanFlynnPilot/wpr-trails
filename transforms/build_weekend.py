@@ -31,7 +31,9 @@ from transforms.build_scores import (
     TRAILS_DIR,
     load_editorial_for_trail,
     load_yaml,
+    trail_area,
 )
+from transforms.build_conditions import forecast_context
 from transforms.score import score_trail
 from transforms.snow import nearest
 
@@ -171,6 +173,8 @@ def main() -> None:
         station = nearest(conditions["snow"]["stations"], *trail["derived"]["centroid"])
         ctx = {
             **weekend["scoring_context"],
+            # The weekend day's forecast where the trail is.
+            **forecast_context(trail_area(trail, conditions)["weekend"]),
             "snow_depth_in": round(station["depth_in"] + weekend["forecast_snow_in"], 1),
         }
         result = score_trail(trail, {"scoring_context": ctx, "fetched_at": weekend["as_of"]}, {})

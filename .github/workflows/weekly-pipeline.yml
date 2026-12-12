@@ -45,6 +45,7 @@ jobs:
         run: |
           python -m transforms.build_trails
           python -m transforms.enrich_elevation
+          python -m scrapers.nws_points
 
       - name: Pull SSURGO soil data
         # Depends on built trails — queries USDA per trail geometry.

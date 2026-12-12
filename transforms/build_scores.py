@@ -12,6 +12,8 @@ import yaml
 from shapely.geometry import shape
 from shapely.prepared import prep
 
+from scrapers.nws_points import area_key
+from transforms.build_conditions import forecast_context
 from transforms.score import SNOW_MIN_IN, score_trail
 from transforms.snow import nearest
 
@@ -47,6 +49,15 @@ def snow_readiness(activities: list, depth_in: float) -> list:
         elif activity == "snowmobile":
             out.append({"activity": activity, "needs_in": None, "ready": None})
     return out
+
+
+def trail_area(trail: dict, conditions: dict) -> dict:
+    """The forecast area a trail falls in, from conditions.json."""
+    key = area_key(*trail["derived"]["centroid"])
+    areas = conditions["forecast"]["areas"]
+    if key not in areas:
+        raise KeyError(f"No forecast area {key} for {trail['id']} - run scrapers/nws_points.py")
+    return areas[key]
 
 
 def load_editorial_for_trail(trail_id: str, editorial: dict, editorial_auto: dict) -> dict:
@@ -114,10 +125,24 @@ def main() -> None:
     default_prefs: dict = {}
     results = []
     for t in trails:
-        # Snow is the one condition read per trail: its nearest station's depth.
+        # Read per trail: its nearest station's snow depth and its own
+        # area's forecast. Rain already fallen is still Wausau's.
         station = nearest(conditions["snow"]["stations"], *t["derived"]["centroid"])
-        ctx = {**conditions["scoring_context"], "snow_depth_in": station["depth_in"]}
+        area = trail_area(t, conditions)
+        ctx = {
+            **conditions["scoring_context"],
+            **forecast_context(area["today"]),
+            "snow_depth_in": station["depth_in"],
+        }
         result = score_trail(t, {**conditions, "scoring_context": ctx}, default_prefs)
+        result["forecast"] = {
+            "place": area["place"],
+            "period": area["today"]["name"],
+            "temp_f": area["today"]["temp_f"],
+            "wind_mph": area["today"]["wind_mph_high"],
+            "precip_chance": area["today"]["precip_chance"],
+            "short_forecast": area["today"]["short_forecast"],
+        }
         result["snow"] = {
             "depth_in": station["depth_in"],
             "new_snow_in": station["new_snow_in"],

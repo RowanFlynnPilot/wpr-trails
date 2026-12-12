@@ -42,6 +42,7 @@ jobs:
           python -m scrapers.nws_observations
           python -m scrapers.nws_alerts
           python -m scrapers.nws_gridpoint
+          python -m scrapers.nws_area_forecasts
           python -m scrapers.acis_snow
 
       - name: Build conditions + scores + weekend picks
