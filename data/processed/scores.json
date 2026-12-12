@@ -1,12 +1,12 @@
 {
-  "computed_at": "2026-12-12T18:00:50.248373+00:00",
+  "computed_at": "2026-12-12T18:13:53.665928+00:00",
   "conditions_summary": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
     "forecast_temp_f": 47,
     "forecast_wind_mph": 12.0,
     "forecast_precip_chance": 29,
-    "daylight_remaining_minutes": 256,
+    "daylight_remaining_minutes": 243,
     "snow_depth_in": 0.0,
     "active_closure_ids": []
   },
@@ -57,11 +57,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 10.0,
         "precip_chance": 25,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -122,11 +122,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -181,11 +181,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 27,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -246,11 +246,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -305,11 +305,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -364,11 +364,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -423,82 +423,17 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Antigo",
         "date": "2026-12-11",
-        "readiness": [
-          {
-            "activity": "snowshoe",
-            "needs_in": 6,
-            "ready": false
-          }
-        ]
-      }
-    },
-    {
-      "trail_id": "iat-averill-kelly-creek-wilderness",
-      "name": "Ice Age Trail - Averill-Kelly Creek Wilderness",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "No snow cover"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Merrill",
-        "period": "Today",
-        "temp_f": 44,
-        "wind_mph": 10.0,
-        "precip_chance": 27,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Merrill 7.0 W",
-        "date": "2026-12-12",
         "readiness": [
           {
             "activity": "snowshoe",
@@ -553,11 +488,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 32,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -618,11 +553,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 52,
         "wind_mph": 14.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -683,11 +618,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Nelsonville",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -748,11 +683,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Nelsonville",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -813,11 +748,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -878,11 +813,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 10.0,
         "precip_chance": 25,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -943,11 +878,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 32,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1008,11 +943,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 10.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1073,11 +1008,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1132,11 +1067,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1191,11 +1126,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 14.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1309,11 +1244,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1427,11 +1362,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1486,11 +1421,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1663,11 +1598,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 14.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1722,11 +1657,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1781,11 +1716,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 14.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1905,11 +1840,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2147,11 +2082,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2212,11 +2147,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tomahawk",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 12.0,
         "precip_chance": 21,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2271,11 +2206,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 27,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2330,11 +2265,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2389,11 +2324,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 28,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2507,11 +2442,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2566,11 +2501,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2631,11 +2566,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2696,11 +2631,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2761,11 +2696,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tigerton",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 10.0,
         "precip_chance": 30,
-        "short_forecast": "Partly Sunny then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2820,11 +2755,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2879,7 +2814,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Laona",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -2938,7 +2873,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Crandon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 12,
@@ -3115,11 +3050,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tomahawk",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 12.0,
         "precip_chance": 21,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3174,11 +3109,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3233,11 +3168,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Port Edwards",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 51,
         "wind_mph": 16.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3292,11 +3227,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 28,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3469,11 +3404,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3593,11 +3528,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3652,11 +3587,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4425,11 +4360,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4484,11 +4419,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4543,11 +4478,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4602,11 +4537,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4661,11 +4596,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4720,11 +4655,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4779,11 +4714,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4838,11 +4773,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4956,11 +4891,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5015,11 +4950,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5074,11 +5009,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5133,11 +5068,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5192,11 +5127,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5251,11 +5186,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5310,11 +5245,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5428,7 +5363,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -5664,11 +5599,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5723,7 +5658,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Laona",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -5782,7 +5717,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Laona",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -6490,7 +6425,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -6549,7 +6484,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -6608,7 +6543,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -7729,11 +7664,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7788,11 +7723,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7847,11 +7782,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7906,11 +7841,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7965,11 +7900,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8024,11 +7959,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8083,11 +8018,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8142,11 +8077,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8201,11 +8136,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8260,11 +8195,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8319,11 +8254,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8378,11 +8313,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8437,11 +8372,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8496,11 +8431,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8791,11 +8726,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8850,11 +8785,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8909,11 +8844,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8968,11 +8903,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9027,11 +8962,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9086,11 +9021,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9145,11 +9080,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9263,11 +9198,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9322,11 +9257,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9440,11 +9375,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 14.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9558,11 +9493,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9617,11 +9552,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9676,7 +9611,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -9735,11 +9670,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9853,11 +9788,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9912,11 +9847,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9971,11 +9906,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10030,11 +9965,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 52,
         "wind_mph": 14.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10089,7 +10024,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -10098,8 +10033,8 @@
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Mountain 1.1 SW",
-        "date": "2026-12-11",
+        "station": "Amberg 1.3 SW",
+        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -10148,7 +10083,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Laona",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -10207,7 +10142,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Laona",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -10266,11 +10201,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10325,11 +10260,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10384,11 +10319,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10508,11 +10443,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 28,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10685,11 +10620,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10803,11 +10738,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10868,11 +10803,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10927,11 +10862,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10986,11 +10921,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11163,7 +11098,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Laona",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -11222,7 +11157,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Laona",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -11281,11 +11216,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11346,11 +11281,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11411,11 +11346,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11470,11 +11405,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11529,11 +11464,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11594,11 +11529,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11653,11 +11588,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Arpin",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 18.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11712,11 +11647,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11889,11 +11824,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 28,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11948,11 +11883,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 28,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12007,11 +11942,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 10.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12066,11 +12001,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 28,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12184,11 +12119,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12243,11 +12178,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12302,11 +12237,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12361,7 +12296,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Crandon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 12,
@@ -12426,11 +12361,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 28,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12491,11 +12426,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tigerton",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 10.0,
         "precip_chance": 30,
-        "short_forecast": "Partly Sunny then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12556,11 +12491,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12615,11 +12550,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12680,11 +12615,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12739,11 +12674,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12762,65 +12697,6 @@
     {
       "trail_id": "osmway-tracy-creek-hunter-hiking-trail",
       "name": "Tracy Creek Hunter Hiking Trail",
-      "score": 86.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Park Falls",
-        "period": "This Afternoon",
-        "temp_f": 42,
-        "wind_mph": 10.0,
-        "precip_chance": 50,
-        "short_forecast": "Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Butternut 3SW",
-        "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-trail-101",
-      "name": "Trail 101",
       "score": 86.8,
       "factors": [
         {
@@ -13040,11 +12916,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13099,11 +12975,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13158,11 +13034,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13223,11 +13099,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Port Edwards",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 51,
         "wind_mph": 16.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13282,11 +13158,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13341,11 +13217,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13465,11 +13341,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13524,11 +13400,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13589,11 +13465,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13654,11 +13530,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13713,11 +13589,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 10.0,
         "precip_chance": 46,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13772,11 +13648,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 52,
         "wind_mph": 14.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13837,11 +13713,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 10.0,
         "precip_chance": 25,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13902,11 +13778,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 10.0,
         "precip_chance": 25,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13967,11 +13843,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Fenwood",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 13.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14026,11 +13902,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14085,7 +13961,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Laona",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -14144,11 +14020,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Arpin",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 18.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14209,11 +14085,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14504,11 +14380,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14563,11 +14439,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14622,11 +14498,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14681,11 +14557,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14740,11 +14616,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 52,
         "wind_mph": 14.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14799,11 +14675,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -14976,11 +14852,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15159,11 +15035,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 28,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15218,11 +15094,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15336,11 +15212,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15401,11 +15277,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Arpin",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 18.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15525,11 +15401,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15584,135 +15460,17 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Merrill",
         "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osm-iat---antigo-heights-connector",
-      "name": "IAT - Antigo Heights connector",
-      "score": 83.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Post Lake",
-        "period": "Today",
-        "temp_f": 44,
-        "wind_mph": 10.0,
-        "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Antigo",
-        "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osm-iat---antigo-heights-kettlebowl-connector",
-      "name": "IAT - Antigo Heights-Kettlebowl connector",
-      "score": 83.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Post Lake",
-        "period": "Today",
-        "temp_f": 44,
-        "wind_mph": 10.0,
-        "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Antigo",
-        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -15761,11 +15519,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 32,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15820,11 +15578,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 32,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15879,11 +15637,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 10.0,
         "precip_chance": 25,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15938,11 +15696,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -15997,76 +15755,17 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 27,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Merrill 7.0 W",
         "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osm-iat---highland-lakes-connection",
-      "name": "IAT - Highland Lakes connection",
-      "score": 83.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Summit Lake",
-        "period": "Today",
-        "temp_f": 44,
-        "wind_mph": 10.0,
-        "precip_chance": 18,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Antigo",
-        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -16115,75 +15814,16 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Medford Taylor County Airport",
-        "date": "2026-12-11",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osm-iat---plover-river-ice-override-connector",
-      "name": "IAT - Plover River-Ice Override connector",
-      "score": 83.8,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 1.0,
-          "weight": 0.15,
-          "note": "Plenty of daylight"
-        },
-        {
-          "name": "exposure",
-          "value": 0.85,
-          "weight": 0.2,
-          "note": "Open trail, comfortable today"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Aniwa",
-        "period": "Today",
-        "temp_f": 47,
-        "wind_mph": 10.0,
-        "precip_chance": 25,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Antigo",
         "date": "2026-12-11",
         "readiness": []
       }
@@ -16233,11 +15873,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 10.0,
         "precip_chance": 25,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16292,11 +15932,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 52,
         "wind_mph": 14.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16351,11 +15991,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 10.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16410,11 +16050,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wisconsin Rapids",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 51,
         "wind_mph": 15.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16469,11 +16109,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wisconsin Rapids",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 51,
         "wind_mph": 15.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16528,11 +16168,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Arpin",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 18.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16705,11 +16345,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Marshfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 15.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16764,11 +16404,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16823,11 +16463,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16882,11 +16522,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -16941,11 +16581,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17000,11 +16640,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17059,11 +16699,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 27,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17118,11 +16758,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Nelsonville",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17177,11 +16817,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Marshfield",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 15.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17236,11 +16876,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Pittsville",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 16.0,
         "precip_chance": 33,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17295,11 +16935,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 12.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17307,6 +16947,71 @@
         "station": "Wausau Asos",
         "date": "2026-12-11",
         "readiness": []
+      }
+    },
+    {
+      "trail_id": "iat-averill-kelly-creek-wilderness",
+      "name": "Ice Age Trail - Averill-Kelly Creek Wilderness",
+      "score": 82.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "No snow cover"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Merrill",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 10.0,
+        "precip_chance": 27,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Merrill 7.0 W",
+        "date": "2026-12-12",
+        "readiness": [
+          {
+            "activity": "snowshoe",
+            "needs_in": 6,
+            "ready": false
+          }
+        ]
       }
     },
     {
@@ -17354,11 +17059,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 32,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17419,11 +17124,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17484,11 +17189,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 27,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17549,76 +17254,17 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Merrill",
         "date": "2026-12-12",
-        "readiness": []
-      }
-    },
-    {
-      "trail_id": "osmway-forest-trail-301",
-      "name": "Forest Trail 301",
-      "score": 82.2,
-      "factors": [
-        {
-          "name": "mud_risk",
-          "value": 1.0,
-          "weight": 0.25,
-          "note": "Trail should be dry"
-        },
-        {
-          "name": "daylight",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "Cutting it close - bring a headlamp"
-        },
-        {
-          "name": "exposure",
-          "value": 1.0,
-          "weight": 0.2,
-          "note": "Sheltered from weather"
-        },
-        {
-          "name": "seasonality",
-          "value": 0.7,
-          "weight": 0.15,
-          "note": "OK time of year"
-        },
-        {
-          "name": "scenery_match",
-          "value": 0.75,
-          "weight": 0.15,
-          "note": "No scenery preference set"
-        },
-        {
-          "name": "freshness",
-          "value": 0.5,
-          "weight": 0.1,
-          "note": "Never field-checked"
-        }
-      ],
-      "hard_filters_failed": [],
-      "forecast": {
-        "place": "Gilman",
-        "period": "Today",
-        "temp_f": 45,
-        "wind_mph": 9.0,
-        "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
-      },
-      "snow": {
-        "depth_in": 0.0,
-        "new_snow_in": 0.0,
-        "station": "Medford Taylor County Airport",
-        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -17667,11 +17313,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17726,11 +17372,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17785,11 +17431,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17844,11 +17490,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17903,7 +17549,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -17962,11 +17608,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tomahawk",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 31,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -17983,8 +17629,8 @@
       }
     },
     {
-      "trail_id": "osmway-the-nicolet-roche",
-      "name": "The Nicolet Roche",
+      "trail_id": "osmway-trail-101",
+      "name": "Trail 101",
       "score": 82.2,
       "factors": [
         {
@@ -18026,17 +17672,17 @@
       ],
       "hard_filters_failed": [],
       "forecast": {
-        "place": "White Lake",
-        "period": "Today",
-        "temp_f": 45,
-        "wind_mph": 8.0,
-        "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "place": "Park Falls",
+        "period": "This Afternoon",
+        "temp_f": 42,
+        "wind_mph": 10.0,
+        "precip_chance": 50,
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "White Lake 1 SE",
+        "station": "Butternut 3SW",
         "date": "2026-12-12",
         "readiness": []
       }
@@ -18204,7 +17850,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Crandon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 12,
@@ -18215,6 +17861,242 @@
         "new_snow_in": 0.0,
         "station": "Argonne 1.5-NW",
         "date": "2026-12-12",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osm-iat---antigo-heights-connector",
+      "name": "IAT - Antigo Heights connector",
+      "score": 79.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Post Lake",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 10.0,
+        "precip_chance": 17,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Antigo",
+        "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osm-iat---antigo-heights-kettlebowl-connector",
+      "name": "IAT - Antigo Heights-Kettlebowl connector",
+      "score": 79.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Post Lake",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 10.0,
+        "precip_chance": 17,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Antigo",
+        "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osm-iat---highland-lakes-connection",
+      "name": "IAT - Highland Lakes connection",
+      "score": 79.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Summit Lake",
+        "period": "This Afternoon",
+        "temp_f": 44,
+        "wind_mph": 10.0,
+        "precip_chance": 18,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Antigo",
+        "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osm-iat---plover-river-ice-override-connector",
+      "name": "IAT - Plover River-Ice Override connector",
+      "score": 79.2,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "Cutting it close - bring a headlamp"
+        },
+        {
+          "name": "exposure",
+          "value": 0.85,
+          "weight": 0.2,
+          "note": "Open trail, comfortable today"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Aniwa",
+        "period": "This Afternoon",
+        "temp_f": 47,
+        "wind_mph": 10.0,
+        "precip_chance": 25,
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Antigo",
+        "date": "2026-12-11",
         "readiness": []
       }
     },
@@ -18263,11 +18145,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tomahawk",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 12.0,
         "precip_chance": 21,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18328,11 +18210,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18393,11 +18275,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Summit Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 18,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18458,11 +18340,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18523,11 +18405,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18588,11 +18470,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 60,
-        "short_forecast": "Mostly Cloudy then Light Rain Likely"
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18653,11 +18535,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18718,11 +18600,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18783,11 +18665,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18848,11 +18730,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 10.0,
         "precip_chance": 25,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18913,11 +18795,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -18978,11 +18860,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19043,11 +18925,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 9.0,
         "precip_chance": 32,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19108,11 +18990,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 49,
         "wind_mph": 14.0,
         "precip_chance": 34,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19167,11 +19049,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Fenwood",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 47,
         "wind_mph": 13.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19403,11 +19285,70 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "Medford Taylor County Airport",
+        "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-forest-trail-301",
+      "name": "Forest Trail 301",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~250 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "Gilman",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 9.0,
+        "precip_chance": 60,
+        "short_forecast": "Light Rain Likely"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19462,11 +19403,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 53,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19639,11 +19580,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 23,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19698,17 +19639,76 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 9.0,
         "precip_chance": 38,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Medford Taylor County Airport",
         "date": "2026-12-11",
+        "readiness": []
+      }
+    },
+    {
+      "trail_id": "osmway-the-nicolet-roche",
+      "name": "The Nicolet Roche",
+      "score": 74.8,
+      "factors": [
+        {
+          "name": "mud_risk",
+          "value": 1.0,
+          "weight": 0.25,
+          "note": "Trail should be dry"
+        },
+        {
+          "name": "daylight",
+          "value": 0.2,
+          "weight": 0.15,
+          "note": "Not enough daylight (~253 min needed)"
+        },
+        {
+          "name": "exposure",
+          "value": 1.0,
+          "weight": 0.2,
+          "note": "Sheltered from weather"
+        },
+        {
+          "name": "seasonality",
+          "value": 0.7,
+          "weight": 0.15,
+          "note": "OK time of year"
+        },
+        {
+          "name": "scenery_match",
+          "value": 0.75,
+          "weight": 0.15,
+          "note": "No scenery preference set"
+        },
+        {
+          "name": "freshness",
+          "value": 0.5,
+          "weight": 0.1,
+          "note": "Never field-checked"
+        }
+      ],
+      "hard_filters_failed": [],
+      "forecast": {
+        "place": "White Lake",
+        "period": "This Afternoon",
+        "temp_f": 45,
+        "wind_mph": 8.0,
+        "precip_chance": 16,
+        "short_forecast": "Slight Chance Light Rain"
+      },
+      "snow": {
+        "depth_in": 0.0,
+        "new_snow_in": 0.0,
+        "station": "White Lake 1 SE",
+        "date": "2026-12-12",
         "readiness": []
       }
     },
@@ -19757,11 +19757,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Ogema",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 43,
         "wind_mph": 10.0,
         "precip_chance": 39,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -19893,7 +19893,7 @@
         "place": "Winter",
         "period": "This Afternoon",
         "temp_f": 41,
-        "wind_mph": 5.0,
+        "wind_mph": 10.0,
         "precip_chance": 88,
         "short_forecast": "Rain And Snow"
       },
@@ -19966,11 +19966,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 10.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20025,11 +20025,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Neillsville",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 12.0,
         "precip_chance": 37,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20084,11 +20084,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20143,11 +20143,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 10.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20208,11 +20208,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20278,11 +20278,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Leopolis",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 10.0,
         "precip_chance": 26,
-        "short_forecast": "Partly Sunny then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20353,7 +20353,7 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 9.0,
         "precip_chance": 10,
@@ -20428,11 +20428,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Manawa",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 51,
         "wind_mph": 12.0,
         "precip_chance": 32,
-        "short_forecast": "Partly Sunny then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20503,11 +20503,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 8.0,
         "precip_chance": 16,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20578,11 +20578,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 52,
         "wind_mph": 14.0,
         "precip_chance": 36,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20637,11 +20637,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Antigo",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 45,
         "wind_mph": 12.0,
         "precip_chance": 21,
-        "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+        "short_forecast": "Slight Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20696,11 +20696,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stanley",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 17,
-        "short_forecast": "Mostly Cloudy then Slight Chance Rain And Snow"
+        "short_forecast": "Slight Chance Rain And Snow"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20755,11 +20755,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 48,
         "wind_mph": 10.0,
         "precip_chance": 30,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20814,11 +20814,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 44,
         "wind_mph": 10.0,
         "precip_chance": 27,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
@@ -20873,11 +20873,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Nelsonville",
-        "period": "Today",
+        "period": "This Afternoon",
         "temp_f": 50,
         "wind_mph": 13.0,
         "precip_chance": 35,
-        "short_forecast": "Mostly Cloudy then Chance Light Rain"
+        "short_forecast": "Chance Light Rain"
       },
       "snow": {
         "depth_in": 0.0,
