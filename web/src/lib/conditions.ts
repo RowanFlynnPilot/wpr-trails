@@ -1,4 +1,4 @@
-import type { RankedTrail, SnowReadiness, TrailIndexEntry } from "../types/trail";
+import type { County, RankedTrail, SnowReadiness, TrailIndexEntry } from "../types/trail";
 
 /** How a trail's score for today reads, in three fixed bands. */
 export type BandKey = "good" | "fair" | "poor";
@@ -121,7 +121,42 @@ const SNOW_VERB: Record<string, string> = { xc_ski: "ski", snowshoe: "snowshoe" 
 
 /** One plain line per winter activity, e.g. "Too thin to ski (needs about 4 in.)". */
 export function readinessLine(r: SnowReadiness): string {
-  if (r.ready === null) return "Snowmobile trails open and close by county order, which this page does not track yet";
+  if (r.ready === null) return "Snowmobile trails open and close by county order; check the report";
   const verb = SNOW_VERB[r.activity];
   return r.ready ? `Enough snow to ${verb}` : `Too thin to ${verb} (needs about ${r.needs_in} in.)`;
+}
+
+export interface ReportLink {
+  label: string;
+  href: string;
+}
+
+/**
+ * Where to check grooming and open/closed status for a trail's winter
+ * activities. Links only: this page does not read these reports (Travel
+ * Wisconsin's terms ask for permission first; Marathon County's site refuses
+ * automated readers).
+ */
+export function reportLinks(readiness: SnowReadiness[], counties: County[]): ReportLink[] {
+  const links: ReportLink[] = [];
+  const has = (a: string) => readiness.some((r) => r.activity === a);
+  if (has("xc_ski") || has("snowshoe")) {
+    links.push({
+      label: "Travel Wisconsin ski report",
+      href: "https://www.travelwisconsin.com/snow-report/cross-country",
+    });
+  }
+  if (has("snowmobile")) {
+    links.push({
+      label: "Travel Wisconsin snowmobile report",
+      href: "https://www.travelwisconsin.com/snow-report/snowmobile",
+    });
+  }
+  if (links.length > 0 && counties.includes("marathon")) {
+    links.push({
+      label: "Marathon County trail status",
+      href: "https://www.marathoncounty.gov/recreation/trail-status",
+    });
+  }
+  return links;
 }

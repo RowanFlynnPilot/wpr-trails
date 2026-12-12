@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { RankedTrail, Trail } from "../types/trail";
-import { bandFor, readinessLine, snowSeason, whyLine } from "../lib/conditions";
+import { bandFor, readinessLine, reportLinks, snowSeason, whyLine } from "../lib/conditions";
 import ElevationChart from "./ElevationChart";
 
 type TrailState =
@@ -147,6 +147,26 @@ export default function DetailPanel({
                       {readinessLine(r)}
                     </li>
                   ))}
+                  {trailState.status === "ready" && (
+                    <li className="pt-0.5 text-wpr-ink-muted">
+                      Grooming and open or closed:{" "}
+                      {reportLinks(ranked.snow.readiness, trailState.trail.attributes.counties).map(
+                        (link, i) => (
+                          <span key={link.href}>
+                            {i > 0 && " · "}
+                            <a
+                              href={link.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="font-semibold text-wpr-teal underline-offset-2 hover:underline"
+                            >
+                              {link.label}
+                            </a>
+                          </span>
+                        ),
+                      )}
+                    </li>
+                  )}
                 </ul>
               )}
             </>
