@@ -37,12 +37,9 @@ const ALL_COUNTIES: County[] = [
   "price",
 ];
 
-const ALL_DIFFICULTIES: Difficulty[] = [
-  "easy",
-  "moderate",
-  "difficult",
-  "strenuous",
-];
+// No trail in central Wisconsin rates "strenuous" (the hardest, Harrison
+// Hills, scores 8.6 against a cutoff of 13), so there is no chip for it.
+const ALL_DIFFICULTIES: Difficulty[] = ["easy", "moderate", "difficult"];
 
 const ALL_SCENERY: SceneryTag[] = [
   "water",

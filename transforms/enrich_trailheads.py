@@ -27,7 +27,10 @@ TRAILS_DIR = Path("data/processed/trails")
 INDEX_PATH = Path("data/processed/index.json")
 PARKING_PATH = Path("data/raw/osm_parking.json")
 
-TRAILHEAD_SEARCH_RADIUS_M = 500   # parking must be within this distance of trail line
+# Parking must be within this distance of the trail line. At 500 m a trail
+# inside a park missed the park's own lot (Turkey Vulture Trail on Rib
+# Mountain, 644 m); 1,000 m found 18 more trailheads on Dec. 12, 2026.
+TRAILHEAD_SEARCH_RADIUS_M = 1000
 MAX_TRAILHEAD_DISTANCE_M = 1500   # if nearest parking is farther from any trail endpoint
                                   # than this, we don't really have a trailhead — long
                                   # linear trails like Wiouwash have parking miles away
@@ -84,7 +87,7 @@ def parking_near(trail: dict, parking: list) -> list:
     """Return the parking within TRAILHEAD_SEARCH_RADIUS_M of the trail line.
 
     Distances are measured on a flat grid in meters, scaled at the trail's own
-    latitude; over 500 m the error is well under a meter.
+    latitude; over a kilometer the error is about a meter.
     """
     west, south, east, north = trail["derived"]["bbox"]
     kx = M_PER_DEG * math.cos(math.radians((south + north) / 2))
