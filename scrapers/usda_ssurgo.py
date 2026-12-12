@@ -34,19 +34,37 @@ OUTPUT_PATH = Path("data/raw/ssurgo.json")
 
 RATE_LIMIT_SEC = 1.0     # polite pause between per-trail SDA calls
 TIMEOUT_SEC = 60         # per-request timeout; per-trail queries are typically <1s
+TRIES = 4                # per request
+FIRST_WAIT_SEC = 15.0    # doubles after each failed try
 
 
 def _post(query: str) -> list:
-    """POST a SQL query to SDA, return the Table rows."""
-    res = requests.post(
-        SDA_URL,
-        data={"query": query, "format": "JSON"},
-        headers={"User-Agent": USER_AGENT},
-        timeout=TIMEOUT_SEC,
-    )
-    res.raise_for_status()
-    body = res.json()
-    return body.get("Table", []) or []
+    """POST a SQL query to SDA, return the Table rows.
+
+    The service stalls now and then: one read timeout, with no retry, ended a
+    40-minute weekly run on Dec. 12, 2026. A timeout, a dropped connection or
+    a 5xx answer is tried again after 15, 30 and 60 seconds; anything else
+    (a 400 for a bad query) fails at once.
+    """
+    for attempt in range(1, TRIES + 1):
+        try:
+            res = requests.post(
+                SDA_URL,
+                data={"query": query, "format": "JSON"},
+                headers={"User-Agent": USER_AGENT},
+                timeout=TIMEOUT_SEC,
+            )
+            if res.status_code < 500:
+                res.raise_for_status()
+                return res.json().get("Table", []) or []
+            problem = f"HTTP {res.status_code}"
+        except (requests.ConnectionError, requests.Timeout) as err:
+            problem = repr(err)
+        if attempt == TRIES:
+            raise RuntimeError(f"USDA Soil Data Access failed {TRIES} times; last: {problem}")
+        wait = FIRST_WAIT_SEC * 2 ** (attempt - 1)
+        print(f"    (SDA try {attempt}/{TRIES} failed: {problem}; waiting {wait:.0f}s)", flush=True)
+        time.sleep(wait)
 
 
 def _line_wkt(geom: dict) -> str:
