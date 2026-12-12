@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { RankedTrail, Trail } from "../types/trail";
-import { bandFor, whyLine } from "../lib/conditions";
+import { bandFor, readinessLine, snowSeason, whyLine } from "../lib/conditions";
 import ElevationChart from "./ElevationChart";
 
 type TrailState =
@@ -137,6 +137,18 @@ export default function DetailPanel({
                   : ""}{" "}
                 ({ranked.snow.station} station, {shortDate(ranked.snow.date)})
               </p>
+              {snowSeason(new Date().getMonth()) && ranked.snow.readiness.length > 0 && (
+                <ul className="mt-1.5 space-y-0.5 text-xs leading-snug">
+                  {ranked.snow.readiness.map((r) => (
+                    <li
+                      key={r.activity}
+                      className={r.ready ? "font-semibold text-wpr-teal" : "text-wpr-ink-muted"}
+                    >
+                      {readinessLine(r)}
+                    </li>
+                  ))}
+                </ul>
+              )}
             </>
           )}
         </div>

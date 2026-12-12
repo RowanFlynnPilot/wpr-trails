@@ -12,7 +12,7 @@ import yaml
 from shapely.geometry import shape
 from shapely.prepared import prep
 
-from transforms.score import score_trail
+from transforms.score import SNOW_MIN_IN, score_trail
 from transforms.snow import nearest
 
 TRAILS_DIR = Path("data/processed/trails")
@@ -30,6 +30,23 @@ CLOSURE_EVENTS = {
     "Tornado Warning",
     "Tornado Emergency",
 }
+
+
+# The winter tag whose snow threshold applies to each activity. Snowmobile
+# trails open and close by county order, not by depth, so they get no verdict.
+ACTIVITY_SNOW_TAG = {"xc_ski": "winter_xc", "snowshoe": "winter_snowshoe"}
+
+
+def snow_readiness(activities: list, depth_in: float) -> list:
+    """For each winter activity a trail allows: is there enough snow for it?"""
+    out = []
+    for activity in activities:
+        if activity in ACTIVITY_SNOW_TAG:
+            needs = SNOW_MIN_IN[ACTIVITY_SNOW_TAG[activity]]
+            out.append({"activity": activity, "needs_in": needs, "ready": depth_in >= needs})
+        elif activity == "snowmobile":
+            out.append({"activity": activity, "needs_in": None, "ready": None})
+    return out
 
 
 def load_editorial_for_trail(trail_id: str, editorial: dict, editorial_auto: dict) -> dict:
@@ -106,6 +123,7 @@ def main() -> None:
             "new_snow_in": station["new_snow_in"],
             "station": station["name"],
             "date": station["date"],
+            "readiness": snow_readiness(t["activities"], station["depth_in"]),
         }
         results.append(result)
     ranked = sorted(

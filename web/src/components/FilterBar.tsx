@@ -1,4 +1,5 @@
 import type { Activity, County, Difficulty, SceneryTag } from "../types/trail";
+import { snowSeason } from "../lib/conditions";
 
 const ALL_ACTIVITIES: Activity[] = [
   "hiking",
@@ -15,7 +16,7 @@ const WINTER_ACTIVITIES: Activity[] = ["snowshoe", "xc_ski", "snowmobile"];
 
 /** December through March the snow activities lead the row; the rest keep their order. */
 function activitiesInSeason(month: number): Activity[] {
-  if (month > 2 && month < 11) return ALL_ACTIVITIES;
+  if (!snowSeason(month)) return ALL_ACTIVITIES;
   return [
     ...WINTER_ACTIVITIES,
     ...ALL_ACTIVITIES.filter((a) => !WINTER_ACTIVITIES.includes(a)),
@@ -103,6 +104,8 @@ export interface FilterState {
   scenery: Set<SceneryTag>;
   familyOnly: boolean;
   favoritesOnly: boolean;
+  /** Only trails with enough snow for skiing or snowshoeing (for whichever of the two is picked). */
+  snowReadyOnly: boolean;
   /** Max drive minutes from Wausau; null = no limit */
   maxDriveMin: number | null;
   /** Length range in miles [min, max] */
@@ -147,6 +150,7 @@ export default function FilterBar({
     state.difficulties.size +
     state.scenery.size +
     (state.familyOnly ? 1 : 0) +
+    (state.snowReadyOnly ? 1 : 0) +
     (state.favoritesOnly ? 1 : 0) +
     (state.maxDriveMin !== null ? 1 : 0) +
     (state.lengthMi[0] > 0 || state.lengthMi[1] < LENGTH_MAX_MI ? 1 : 0);
@@ -306,6 +310,13 @@ export default function FilterBar({
       </Fold>
 
       <div className="mt-4 space-y-1 border-t border-wpr-rule pt-3">
+        {snowSeason(new Date().getMonth()) && (
+          <ToggleRow
+            label="Enough snow to ski or snowshoe"
+            checked={state.snowReadyOnly}
+            onChange={(v) => onChange({ ...state, snowReadyOnly: v })}
+          />
+        )}
         <ToggleRow
           label="Family-friendly only"
           checked={state.familyOnly}

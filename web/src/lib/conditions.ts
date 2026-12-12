@@ -1,4 +1,4 @@
-import type { RankedTrail, TrailIndexEntry } from "../types/trail";
+import type { RankedTrail, SnowReadiness, TrailIndexEntry } from "../types/trail";
 
 /** How a trail's score for today reads, in three fixed bands. */
 export type BandKey = "good" | "fair" | "poor";
@@ -110,4 +110,18 @@ export function clockTime(d: Date): string {
     })
     .replace("AM", "a.m.")
     .replace("PM", "p.m.");
+}
+
+/** December through March: when the page talks about snow. `month` is 0-based. */
+export function snowSeason(month: number): boolean {
+  return month <= 2 || month === 11;
+}
+
+const SNOW_VERB: Record<string, string> = { xc_ski: "ski", snowshoe: "snowshoe" };
+
+/** One plain line per winter activity, e.g. "Too thin to ski (needs about 4 in.)". */
+export function readinessLine(r: SnowReadiness): string {
+  if (r.ready === null) return "Snowmobile trails open and close by county order, which this page does not track yet";
+  const verb = SNOW_VERB[r.activity];
+  return r.ready ? `Enough snow to ${verb}` : `Too thin to ${verb} (needs about ${r.needs_in} in.)`;
 }

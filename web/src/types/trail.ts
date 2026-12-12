@@ -110,6 +110,13 @@ export interface ScoreFactor {
   note: string;
 }
 
+/** Whether there is enough snow for one activity; snowmobile has no verdict (null). */
+export interface SnowReadiness {
+  activity: Activity;
+  needs_in: number | null;
+  ready: boolean | null;
+}
+
 export interface RankedTrail {
   trail_id: string;
   name: string;
@@ -117,7 +124,14 @@ export interface RankedTrail {
   factors: ScoreFactor[];
   hard_filters_failed: string[];
   /** Snow at the weather station nearest the trail. */
-  snow: { depth_in: number; new_snow_in: number | null; station: string; date: string };
+  snow: {
+    depth_in: number;
+    new_snow_in: number | null;
+    station: string;
+    date: string;
+    /** One entry per winter activity the trail allows. */
+    readiness: SnowReadiness[];
+  };
 }
 
 export interface FilteredOutTrail {

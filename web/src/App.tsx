@@ -23,6 +23,7 @@ const INITIAL_FILTERS: FilterState = {
   scenery: new Set(),
   familyOnly: false,
   favoritesOnly: false,
+  snowReadyOnly: false,
   maxDriveMin: null,
   lengthMi: [0, LENGTH_MAX_MI],
 };
@@ -43,6 +44,11 @@ export default function App() {
   const weekend = useWeekend();
 
   const allTrails = indexState.status === "ready" ? indexState.trails : [];
+
+  const rankedById = useMemo(() => {
+    if (scoresState.status !== "ready") return new Map<string, RankedTrail>();
+    return new Map(scoresState.scores.ranked.map((r) => [r.trail_id, r]));
+  }, [scoresState]);
 
   const filtered = useMemo(() => {
     const [loMi, hiMi] = filters.lengthMi;
@@ -71,14 +77,16 @@ export default function App() {
       }
       if (filters.familyOnly && t.editorial.family_friendly !== true) return false;
       if (filters.favoritesOnly && !favorites.has(t.id)) return false;
+      if (filters.snowReadyOnly) {
+        // Ready for skiing or snowshoeing; if either is picked above, for that one.
+        const ready = (rankedById.get(t.id)?.snow.readiness ?? []).filter((r) => r.ready === true);
+        const picked = ready.filter((r) => filters.activities.has(r.activity));
+        const anyWinterPicked = filters.activities.has("xc_ski") || filters.activities.has("snowshoe");
+        if ((anyWinterPicked ? picked : ready).length === 0) return false;
+      }
       return true;
     });
-  }, [allTrails, filters, favorites]);
-
-  const rankedById = useMemo(() => {
-    if (scoresState.status !== "ready") return new Map<string, RankedTrail>();
-    return new Map(scoresState.scores.ranked.map((r) => [r.trail_id, r]));
-  }, [scoresState]);
+  }, [allTrails, filters, favorites, rankedById]);
 
   const bets = useMemo(() => bestBets(filtered, rankedById, 5), [filtered, rankedById]);
   const sunDown =
