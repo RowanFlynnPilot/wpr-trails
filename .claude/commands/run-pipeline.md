@@ -14,9 +14,9 @@ python -m scrapers.county_boundaries
 python -m scrapers.osm_trails
 python -m scrapers.dnr_ice_age
 python -m scrapers.dnr_state_trails
-python -m scrapers.osm_landcover
 python -m transforms.build_trails
 python -m transforms.enrich_elevation
+python -m scrapers.nlcd_landcover
 python -m transforms.enrich_editorial_auto
 ```
 

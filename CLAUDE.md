@@ -71,7 +71,7 @@ python -m scrapers.osm_named_paths       # catches county-forest trails OSM
                                          # mappers tagged as ways, not relations
 python -m scrapers.iata_segments
 python -m scrapers.dnr_state_trails
-python -m scrapers.osm_landcover
+python -m scrapers.nlcd_landcover        # land cover grid, after build_trails
 python -m transforms.build_trails
 python -m transforms.enrich_elevation
 python -m scrapers.usda_ssurgo           # depends on built trails
@@ -95,9 +95,9 @@ python -m transforms.build_weekend       # five picks for the weekend + newslett
 
 ## Known limitations (Phase 2 work)
 
-1. **Exposure is approximate**. OSM forest polygons are coarse-grained (whole
-   parks), so trails crossing exposed ridges *within* a tagged forest get
-   flagged sheltered. Editorial overrides for the trails that matter.
+1. **Exposure is approximate**. It is the share of a trail on forest or wooded
+   wetland in the USGS land cover grid, so a wooded ridge reads sheltered and a
+   tree-lined rail bed reads open. Editorial overrides for the trails that matter.
 
 2. **Frontend is scaffolded, not feature-complete**. `web/` has the map view
    with filter chips and a per-trail detail panel; deployed to GitHub Pages.
@@ -136,7 +136,7 @@ python -m transforms.build_weekend       # five picks for the weekend + newslett
   depend on each other (see import statements).
 - `transforms/build_index.py`: factored helper called by both `build_trails`
   and `enrich_elevation` to keep `data/processed/index.json` in sync.
-- `transforms/forest_coverage.py`: spatial index module, not a transform proper.
+- `transforms/land_cover.py`: reads the land cover grid, not a transform proper.
   Loaded once per `enrich_editorial_auto` run.
 
 ## When extending

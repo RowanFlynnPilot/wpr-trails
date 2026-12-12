@@ -39,7 +39,7 @@ python -m scrapers.county_boundaries     # one-time
 python -m scrapers.osm_trails
 python -m scrapers.iata_segments
 python -m scrapers.dnr_state_trails
-python -m scrapers.osm_landcover              # ~1 min, 6500+ forest polygons
+python -m scrapers.nlcd_landcover             # ~10 sec, 85MB land cover grid (run after build_trails)
 python -m transforms.build_trails
 python -m transforms.enrich_elevation         # ~3 min, samples 10K+ points
 python -m transforms.enrich_editorial_auto    # ~10 min, OSM features per trail
@@ -70,6 +70,7 @@ python -m transforms.build_weekend       # five picks for the weekend + newslett
 | OpenStreetMap (Overpass API) | Every parking lot around the built trails, for trailheads | Weekly |
 | WI DNR ArcGIS REST (State Trail layer) | State recreational trails + activity codes | Weekly |
 | Open Topo Data (USGS 3DEP NED10m) | Per-point elevation for profile + gain | Weekly |
+| USGS Annual NLCD (MRLC coverage service) | Land cover grid: the share of each trail under trees, for exposure | Weekly (a new edition each year) |
 | NWS API (forecast + observations) | Forecast, recent precip from KCWA | Hourly |
 | NWS API (alerts) | Active warnings / closure triggers | Hourly |
 | NWS API (gridpoint feed) | Forecast rain and snow amounts, for the weekend picks | Hourly |
@@ -108,8 +109,7 @@ dog policy, family-friendliness, seasonality) live in two YAML files:
 - **`data/editorial_auto.yaml`** — machine-generated drafts for every trail.
   Built by `transforms/enrich_editorial_auto.py`, which combines:
   - OSM nearby features along trail geometry (scenery, parking)
-  - OSM forest/wood polygon coverage (exposure)
-  - Elevation profile (high-elevation exposure check)
+  - Share of the trail on forest or wooded wetland in the USGS land cover grid (exposure)
   - Managing authority (dog policy default)
   - Trail attributes (family-friendly from difficulty + length)
 
@@ -120,11 +120,10 @@ dog policy, family-friendliness, seasonality) live in two YAML files:
   score time. Add an entry here when you want to correct an auto value.
 
 **Known limitations of auto-enrichment** (all overrideable in editorial.yaml):
-- OSM forest data is incomplete in central WI; some national/state forests
-  aren't tagged. Conservative default is "sheltered" when uncertain.
-- Whole-park forest polygons (e.g. Rib Mtn State Park) can't distinguish
-  canopy variation, so trails crossing exposed ridges within a "forest"
-  polygon get tagged sheltered. Editorial overrides for ridgeline trails.
+- Exposure is the share of a trail on forest or wooded wetland in the USGS
+  Annual NLCD grid: 70% or more is sheltered, 30% to 70% mixed, less exposed.
+  A rail bed or road reads as developed even when trees line it, and a
+  wooded ridge still reads as forest. Editorial overrides for those.
 - `mud_susceptibility` and `drainage` are derived from USDA SSURGO soil data
   via per-trail line-intersection queries to the Soil Data Access service.
   Trails crossing wetland soils (poorly drained ≥30% of crossed map units)

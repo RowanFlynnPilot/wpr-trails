@@ -8,7 +8,7 @@ Sources used:
 - OSM nearby features along trail geometry (scenery, parking)
 - Trail attributes (difficulty_estimated, length, activities)
 - Managing authority (dog policy default)
-- Elevation profile (exposure heuristic)
+- USGS land cover grid (exposure)
 
 Each derived value includes provenance in a parallel _provenance dict so the
 human reviewer can see exactly where it came from.
@@ -22,7 +22,7 @@ from pathlib import Path
 import yaml
 
 from scrapers import overpass
-from transforms.forest_coverage import ForestIndex
+from transforms.land_cover import LandCover
 
 TRAILS_DIR = Path("data/processed/trails")
 OUTPUT_PATH = Path("data/editorial_auto.yaml")
@@ -31,6 +31,9 @@ SSURGO_PATH = Path("data/raw/ssurgo.json")
 SEARCH_RADIUS_M = 100             # scenery features within this distance count
 PARKING_RADIUS_M = 300            # parking can be slightly further from trail line
 SAMPLE_COUNT = 10                 # evenly-spaced points along each trail
+LAND_COVER_SAMPLES = 50           # more of them for tree cover: reading the grid costs nothing
+SHELTERED_MIN_SHARE = 0.70        # share of a trail under trees to call it sheltered
+MIXED_MIN_SHARE = 0.30            # below this it is exposed
 RATE_LIMIT_SEC = 5.0              # Overpass fair-use buffer between queries
 
 
@@ -44,7 +47,7 @@ def sample_along(coords: list, n: int = SAMPLE_COUNT) -> list:
     return [coords[int(i * step)] for i in range(n)]
 
 
-def trail_sample_points(trail: dict) -> list:
+def trail_sample_points(trail: dict, n: int = SAMPLE_COUNT) -> list:
     geom = trail["geometry"]
     if geom["type"] == "LineString":
         coords = geom["coordinates"]
@@ -52,7 +55,7 @@ def trail_sample_points(trail: dict) -> list:
         coords = [c for line in geom["coordinates"] for c in line]
     else:
         raise ValueError(f"Unexpected geometry type: {geom['type']}")
-    return sample_along(coords)
+    return sample_along(coords, n)
 
 
 # --- OSM query ------------------------------------------------------------
@@ -187,34 +190,21 @@ def derive_accessibility(trail: dict) -> tuple:
     return "varied", f"diff={diff} / {miles:.1f}mi / {gain_ft:.0f}ft gain"
 
 
-def derive_exposure(trail: dict, forest_coverage: float) -> tuple:
-    """Conservative exposure heuristic.
+def derive_exposure(tree_share: float) -> tuple:
+    """Label a trail by the share of it that runs under trees.
 
-    Auto-deriving exposure from spatial data is genuinely hard - tree canopy,
-    summit prominence, ridge orientation, and nearby water all matter. So this
-    function takes a deliberately simple two-tier approach and the human-edited
-    editorial.yaml overrides per-trail when nuance is needed.
-
-    - High OSM forest coverage (>=30%) -> sheltered (confident)
-    - High elevation (>570m, ~Rib Mountain area) -> exposed (confident)
-    - Else -> sheltered (default; most central WI is forested even if OSM
-      doesn't tag the polygon)
+    The share comes from the USGS land cover grid (transforms/land_cover.py),
+    which covers every trail, so there is no default for missing data. The
+    two cutoffs are rules of thumb set Dec. 12, 2026. A trail on a rail bed or
+    road reads more open than it may feel: its 30-meter square is classed as
+    developed even when trees line it. editorial.yaml overrides per trail.
     """
-    e_max = trail["attributes"].get("elevation_max_m") or 0
-    pct = forest_coverage * 100
-
-    if forest_coverage >= 0.30:
-        return "sheltered", f"{pct:.0f}% of sample points in OSM forest polygons"
-
-    if e_max > 570:
-        return "exposed", (
-            f"max elev {e_max:.0f}m suggests prominent ridge "
-            f"(forest coverage {pct:.0f}%)"
-        )
-
-    return "sheltered", (
-        f"default for central WI; OSM forest data sparse ({pct:.0f}%)"
-    )
+    note = f"{tree_share * 100:.0f}% of sample points on forest or wooded wetland (Annual NLCD)"
+    if tree_share >= SHELTERED_MIN_SHARE:
+        return "sheltered", note
+    if tree_share >= MIXED_MIN_SHARE:
+        return "mixed", note
+    return "exposed", note
 
 
 def derive_family_friendly(trail: dict) -> bool:
@@ -327,14 +317,17 @@ def derive_bike_allowed(trail: dict) -> bool:
 
 # --- Main -----------------------------------------------------------------
 
-def enrich_trail(trail: dict, forest_index: ForestIndex, ssurgo: dict) -> dict:
+def trail_exposure(trail: dict, land_cover: LandCover) -> tuple:
+    return derive_exposure(land_cover.tree_share(trail_sample_points(trail, LAND_COVER_SAMPLES)))
+
+
+def enrich_trail(trail: dict, land_cover: LandCover, ssurgo: dict) -> dict:
     features = fetch_nearby_features(trail)
-    forest_cov = forest_index.coverage(trail_sample_points(trail))
 
     scenery, scenery_counts = derive_scenery_tags(features)
     parking, n_parking = derive_parking(features)
     dog_policy, dog_note = derive_dog_policy(trail)
-    exposure, exposure_note = derive_exposure(trail, forest_cov)
+    exposure, exposure_note = trail_exposure(trail, land_cover)
     family_friendly = derive_family_friendly(trail)
     seasonality = derive_seasonality(trail, scenery)
     bike_allowed = derive_bike_allowed(trail)
@@ -380,9 +373,8 @@ def main() -> None:
     if not trail_files:
         raise FileNotFoundError(f"No trails in {TRAILS_DIR} - run build_trails first")
 
-    print("Loading forest polygon index...")
-    forest_index = ForestIndex()
-    print(f"  {len(forest_index.polygons)} forest/wood polygons indexed")
+    land_cover = LandCover()
+    print(f"Land cover grid loaded ({land_cover.frame['year']} Annual NLCD)")
 
     if not SSURGO_PATH.exists():
         raise FileNotFoundError(
@@ -406,8 +398,12 @@ def main() -> None:
     for i, tp in enumerate(trail_files, 1):
         trail = json.loads(tp.read_text())
         if trail["id"] in output:
+            # Already enriched: the Overpass lookups are kept, but exposure is
+            # read again from the land cover grid, which costs nothing.
+            entry = output[trail["id"]]
+            entry["exposure"], entry["_provenance"]["exposure"] = trail_exposure(trail, land_cover)
             continue
-        editorial = enrich_trail(trail, forest_index, ssurgo)
+        editorial = enrich_trail(trail, land_cover, ssurgo)
         output[trail["id"]] = editorial
         # Write after every trail so progress survives crashes / timeouts
         OUTPUT_PATH.write_text(yaml.safe_dump(output, sort_keys=False, default_flow_style=False))
@@ -418,6 +414,7 @@ def main() -> None:
         )
         time.sleep(RATE_LIMIT_SEC)
 
+    OUTPUT_PATH.write_text(yaml.safe_dump(output, sort_keys=False, default_flow_style=False))
     elapsed = time.time() - started
     print(f"\nWrote {len(output)} entries to {OUTPUT_PATH} (this run: {elapsed:.0f}s)")
 
