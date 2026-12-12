@@ -13,7 +13,7 @@ import re
 from pathlib import Path
 from typing import Iterable
 
-from shapely.geometry import LineString, mapping, shape
+from shapely.geometry import LineString, MultiLineString, mapping, shape
 from shapely.ops import linemerge, unary_union
 
 from transforms.county_filter import TARGET_COUNTIES, counties_for
@@ -73,7 +73,58 @@ def length_m(geom) -> float:
 def merge_lines(lines: list):
     """Union + linemerge that handles the single-line case shapely chokes on."""
     unioned = unary_union(lines)
-    return linemerge(unioned) if unioned.geom_type == "MultiLineString" else unioned
+    merged = linemerge(unioned) if unioned.geom_type == "MultiLineString" else unioned
+    return walking_order(merged)
+
+
+MAX_STARTS = 40   # past this many pieces, only the first piece is tried as the start
+
+
+def walking_order(geom):
+    """Put the pieces of a trail in the order, and facing the way, you'd walk them.
+
+    linemerge hands back the pieces it could not join in no useful order: the
+    Mountain-Bay State Trail's three came out 83 miles of jumps apart, and an
+    elevation chart drawn along them leapt from one end of a trail to the
+    other. Each next piece is the one whose end is nearest where the last one
+    stopped, turned round if its far end is the near one; every piece is tried
+    as the start, either way round, and the chain with the least jumping wins.
+    """
+    if geom.geom_type != "MultiLineString":
+        return geom
+    pieces = [list(line.coords) for line in geom.geoms]
+    kx = math.cos(math.radians(geom.centroid.y))
+
+    def gap(a, b):
+        return math.hypot((a[0] - b[0]) * kx, a[1] - b[1])
+
+    def chain(first: int, turned: bool):
+        order = [pieces[first][::-1] if turned else pieces[first]]
+        left = [i for i in range(len(pieces)) if i != first]
+        jumped = 0.0
+        while left:
+            here = order[-1][-1]
+            dist, i, flip = min(
+                (gap(here, pieces[i][-1] if flip else pieces[i][0]), i, flip)
+                for i in left for flip in (False, True)
+            )
+            jumped += dist
+            order.append(pieces[i][::-1] if flip else pieces[i])
+            left.remove(i)
+        return jumped, order
+
+    starts = range(len(pieces)) if len(pieces) <= MAX_STARTS else [0]
+    # On a tie the earliest start, unturned, wins: min() keeps the first it sees.
+    _, best = min(
+        (chain(first, turned) for first in starts for turned in (False, True)),
+        key=lambda found: found[0],
+    )
+    # A chain walked backwards jumps just as little, so which end is the start
+    # is ours to choose: the trail faces the way its longest piece was drawn.
+    longest = max(pieces, key=lambda piece: LineString(piece).length)
+    if longest not in best:
+        best = [piece[::-1] for piece in reversed(best)]
+    return MultiLineString(best)
 
 
 def derive_state_trail_activities(feats: list) -> list:

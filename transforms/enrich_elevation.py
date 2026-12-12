@@ -141,7 +141,7 @@ def compute_profile(pieces: list, elevations: list) -> tuple:
     per point, in the same order.
     profile: list of [distance_along_trail_m, elevation_m] pairs. Distance
     and climb are counted inside each piece only: the gap between two pieces
-    of a trail is not trail, and the pieces aren't in walking order.
+    of a trail is not trail. build_trails puts the pieces in walking order.
     gain_m: cumulative ascent (sum of positive deltas).
     """
     if sum(len(points) for points in pieces) != len(elevations):
