@@ -48,7 +48,7 @@ iat-antigo-heights:
     scenery_tags: 'OSM: {''water'': 1} features within 80m'
     parking: 'OSM: 2 amenity=parking within 300m'
     dog_policy: WI public-land default; authority='IATA / WI DNR'
-    exposure: 90% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 92% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=2.6mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -311,7 +311,7 @@ iat-highland-lakes:
     scenery_tags: 'OSM: {''water'': 12} features within 80m'
     parking: 'OSM: 2 amenity=parking within 300m'
     dog_policy: WI public-land default; authority='IATA / WI DNR'
-    exposure: 100% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 94% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=8.2mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -856,7 +856,7 @@ iat-underdown:
     scenery_tags: 'OSM: {''water'': 1} features within 100m'
     parking: 'OSM: 0 amenity=parking within 300m'
     dog_policy: WI public-land default; authority='IATA / WI DNR'
-    exposure: 88% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 86% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=6.3mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -943,7 +943,7 @@ osm-big-eau-pleine-bridle-trail:
     parking: 'OSM: 1 amenity=parking within 300m'
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
-    exposure: 98% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 96% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=7.7mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -1933,7 +1933,7 @@ osm-turkey-vulture-trail:
     parking: 'OSM: 0 amenity=parking within 300m'
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
-    exposure: 100% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 98% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.4mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -1960,7 +1960,7 @@ osm-west-unit-trail:
     parking: 'OSM: 0 amenity=parking within 300m'
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
-    exposure: 82% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 84% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.3mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -1991,7 +1991,7 @@ osm-yellow-trail:
     parking: 'OSM: 9 amenity=parking within 300m'
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
-    exposure: 96% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 98% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=4.8mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -2026,7 +2026,7 @@ state-green-circle-state-trail:
       2} features within 100m'
     parking: 'OSM: 84 amenity=parking within 300m'
     dog_policy: WI public-land default; authority='WI DNR'
-    exposure: 54% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 52% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=difficult, length=30.8mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -2047,7 +2047,7 @@ state-mountain-bay-state-trail:
   - winter_snowshoe
   - winter_xc
   mud_susceptibility: high
-  exposure: mixed
+  exposure: exposed
   drainage: loamy
   notes: null
   last_field_check: null
@@ -2056,7 +2056,7 @@ state-mountain-bay-state-trail:
     scenery_tags: 'OSM: {''water'': 75} features within 100m'
     parking: 'OSM: 13 amenity=parking within 300m'
     dog_policy: WI public-land default; authority='WI DNR'
-    exposure: 30% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 28% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=strenuous, length=76.5mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -2238,7 +2238,7 @@ osm-sam-campbell-memorial-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=easy / 1.7mi / 211ft gain
-    exposure: 94% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 96% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.7mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -2289,7 +2289,7 @@ state-bearskin-state-trail:
   - winter_snowshoe
   - winter_xc
   mud_susceptibility: low
-  exposure: sheltered
+  exposure: mixed
   drainage: sandy
   notes: null
   last_field_check: null
@@ -2300,7 +2300,7 @@ state-bearskin-state-trail:
     parking: 'OSM: 3 amenity=parking within 300m'
     dog_policy: WI public-land default; authority='WI DNR'
     accessibility: diff=difficult / 825ft gain
-    exposure: 70% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 60% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=difficult, length=19.4mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -2747,7 +2747,7 @@ osmway-boundary-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: "easy / 1.2mi / 81ft gain \u2014 gentle walking"
-    exposure: 90% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 92% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.2mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -3177,7 +3177,7 @@ osmway-dragonfly-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: "easy / 0.6mi / 47ft gain \u2014 gentle walking"
-    exposure: 76% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 74% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=0.6mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -3260,7 +3260,7 @@ osmway-eau-claire-river-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: "easy / 1.4mi / 24ft gain \u2014 gentle walking"
-    exposure: 88% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 90% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.4mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -3289,7 +3289,7 @@ osmway-edgar-fenwood-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=moderate / 9.4mi / 327ft gain
-    exposure: 70% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 72% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=9.4mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -3343,7 +3343,7 @@ osmway-fitness-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: "easy / 1.2mi / 15ft gain \u2014 gentle walking"
-    exposure: 62% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 66% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.2mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -3401,7 +3401,7 @@ osmway-flambeau-atv-trail-102:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=moderate / 7.8mi / 283ft gain
-    exposure: 82% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 86% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=7.8mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -3485,7 +3485,7 @@ osmway-flambeau-atv-trail-121:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=difficult / 356ft gain
-    exposure: 88% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 90% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=difficult, length=12.4mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -6212,7 +6212,7 @@ osmway-forest-trail-300:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=difficult / 1046ft gain
-    exposure: 96% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 98% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=difficult, length=11.1mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -7049,7 +7049,7 @@ osmway-hidden-lakes-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=difficult / 1116ft gain
-    exposure: 94% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 96% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=difficult, length=13.5mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -7193,7 +7193,7 @@ osmway-iat---emmons-creek-segment-faraway-valley-loop:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=easy / 1.4mi / 135ft gain
-    exposure: 66% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 62% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.4mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -7514,7 +7514,7 @@ osmway-lost-lake-hunter-hiking-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=moderate / 3.1mi / 248ft gain
-    exposure: 96% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 100% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=3.1mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -7627,7 +7627,7 @@ osmway-main-course:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=difficult / 884ft gain
-    exposure: 96% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 92% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=difficult, length=8.3mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -8202,7 +8202,7 @@ osmway-oneida-cty-snowmobile-route-15:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=easy / 2.4mi / 66ft gain
-    exposure: 68% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 66% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=2.4mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -8459,7 +8459,7 @@ osmway-rat-river-recreation-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=moderate / 6.1mi / 121ft gain
-    exposure: 96% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 94% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=moderate, length=6.1mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -8544,7 +8544,7 @@ osmway-river-bend-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: diff=easy / 2.6mi / 75ft gain
-    exposure: 8% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 6% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=2.6mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -8681,7 +8681,7 @@ osmway-rosholt-track-cross-country-trails:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: "easy / 1.1mi / 25ft gain \u2014 gentle walking"
-    exposure: 84% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 86% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.1mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
@@ -9768,7 +9768,7 @@ osmway-halley-creek-bird-trail:
     dog_policy: WI public-land default; trail has no managing authority (OSM-only),
       assumed public per regional pattern
     accessibility: "easy / 1.3mi / 37ft gain \u2014 gentle walking"
-    exposure: 98% of sample points on forest or wooded wetland (Annual NLCD)
+    exposure: 100% of sample points on forest or wooded wetland (Annual NLCD)
     family_friendly: difficulty=easy, length=1.3mi
     seasonality: derived from activities + scenery_tags
     bike_allowed: state-trail default; others conservative=false
