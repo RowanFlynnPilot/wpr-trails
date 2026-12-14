@@ -1,72 +1,72 @@
 {
-  "computed_at": "2026-12-13T08:57:20.629046+00:00",
-  "day": "Sunday",
-  "date": "2026-12-13",
+  "computed_at": "2026-12-14T00:32:19.873960+00:00",
+  "day": "Saturday",
+  "date": "2026-12-19",
   "forecast": {
-    "name": "Sunday",
-    "start_time": "2026-12-13T06:00:00-06:00",
-    "end_time": "2026-12-13T18:00:00-06:00",
+    "name": "Saturday",
+    "start_time": "2026-12-19T06:00:00-06:00",
+    "end_time": "2026-12-19T18:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 30,
-    "wind_mph_low": 9.0,
-    "wind_mph_high": 20.0,
-    "precip_chance": 10,
-    "short_forecast": "Chance Snow Showers"
+    "temp_f": 34,
+    "wind_mph_low": 3.0,
+    "wind_mph_high": 12.0,
+    "precip_chance": 4,
+    "short_forecast": "Mostly Sunny"
   },
   "forecast_precip_in": 0.0,
   "forecast_snow_in": 0.0,
   "snow_note": "No snow on the ground in Wausau.",
-  "rain_forecast_through": "2026-12-13T18:00:00+00:00",
+  "rain_forecast_through": "2026-12-17T00:00:00+00:00",
   "picks": [
     {
-      "trail_id": "osm-homestead-loop-trail",
-      "name": "Homestead Loop Trail",
-      "score": 90.3,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 2068.7,
-      "drive_minutes_from_wausau": 7,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
-      "trail_id": "iat-dells-of-the-eau-claire",
-      "name": "Ice Age Trail - Dells of the Eau Claire",
-      "score": 90.3,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 4184.3,
-      "drive_minutes_from_wausau": 22,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
-      "trail_id": "iat-plover-river",
-      "name": "Ice Age Trail - Plover River",
-      "score": 90.3,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 9495.1,
-      "drive_minutes_from_wausau": 30,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
-      "trail_id": "iat-hartman-creek",
-      "name": "Ice Age Trail - Hartman Creek",
-      "score": 90.3,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 8851.4,
-      "drive_minutes_from_wausau": 75,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
-      "trail_id": "iat-grandfather-falls",
-      "name": "Ice Age Trail - Grandfather Falls",
+      "trail_id": "osm-red-trail",
+      "name": "Red Trail",
       "score": 89.2,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 6437.4,
-      "drive_minutes_from_wausau": 38,
+      "length_m": 2185.4,
+      "drive_minutes_from_wausau": 7,
       "why": "Trail should be dry \u00b7 Mostly comfortable conditions"
+    },
+    {
+      "trail_id": "osmway-eau-claire-river-trail",
+      "name": "Eau Claire River Trail",
+      "score": 86.8,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 2182.1,
+      "drive_minutes_from_wausau": 9,
+      "why": "Trail should be dry \u00b7 Sheltered from weather"
+    },
+    {
+      "trail_id": "osmway-brickyard",
+      "name": "Brickyard",
+      "score": 86.8,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 1727.1,
+      "drive_minutes_from_wausau": 20,
+      "why": "Trail should be dry \u00b7 Sheltered from weather"
+    },
+    {
+      "trail_id": "iat-ringle",
+      "name": "Ice Age Trail - Ringle",
+      "score": 86.8,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 15449.7,
+      "drive_minutes_from_wausau": 21,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 No snow cover"
+    },
+    {
+      "trail_id": "iat-thornapple-creek",
+      "name": "Ice Age Trail - Thornapple Creek",
+      "score": 86.8,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 4828.0,
+      "drive_minutes_from_wausau": 21,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 No snow cover"
     }
   ]
 }
