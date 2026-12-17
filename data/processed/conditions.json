@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T04:10:56.916827+00:00",
+  "fetched_at": "2026-12-17T11:23:59.277538+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -12,31 +12,31 @@
     "observation_station": "KCWA"
   },
   "precipitation": {
-    "last_24h_in": 0.0,
-    "last_72h_in": 0.0
+    "last_24h_in": 0.01,
+    "last_72h_in": 0.01
   },
   "forecast": {
     "periods": [
       {
-        "name": "Tonight",
-        "start_time": "2026-12-16T21:00:00-06:00",
+        "name": "Overnight",
+        "start_time": "2026-12-17T05:00:00-06:00",
         "end_time": "2026-12-17T06:00:00-06:00",
         "is_daytime": false,
         "temp_f": 23,
         "wind_mph_low": 2.0,
-        "wind_mph_high": 8.0,
-        "precip_chance": 89,
-        "short_forecast": "Light Snow"
+        "wind_mph_high": 2.0,
+        "precip_chance": 51,
+        "short_forecast": "Chance Light Snow"
       },
       {
         "name": "Thursday",
         "start_time": "2026-12-17T06:00:00-06:00",
         "end_time": "2026-12-17T18:00:00-06:00",
         "is_daytime": true,
-        "temp_f": 32,
+        "temp_f": 31,
         "wind_mph_low": 2.0,
         "wind_mph_high": 10.0,
-        "precip_chance": 42,
+        "precip_chance": 29,
         "short_forecast": "Chance Light Snow then Chance Snow Showers"
       },
       {
@@ -44,7 +44,7 @@
         "start_time": "2026-12-17T18:00:00-06:00",
         "end_time": "2026-12-18T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 17,
+        "temp_f": 16,
         "wind_mph_low": 7.0,
         "wind_mph_high": 7.0,
         "precip_chance": 10,
@@ -55,11 +55,11 @@
         "start_time": "2026-12-18T06:00:00-06:00",
         "end_time": "2026-12-18T18:00:00-06:00",
         "is_daytime": true,
-        "temp_f": 27,
+        "temp_f": 26,
         "wind_mph_low": 5.0,
         "wind_mph_high": 5.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       }
     ],
     "areas": {
@@ -70,10 +70,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
+          "temp_f": 33,
           "wind_mph_low": 0.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 71,
+          "precip_chance": 68,
           "short_forecast": "Light Snow Likely then Chance Snow Showers"
         },
         "weekend": {
@@ -82,10 +82,10 @@
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 37,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 14.0,
-          "precip_chance": 28,
-          "short_forecast": "Chance Light Snow"
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 15.0,
+          "precip_chance": 23,
+          "short_forecast": "Slight Chance Light Snow"
         }
       },
       "177,-359": {
@@ -95,10 +95,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 1.0,
+          "temp_f": 32,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 44,
+          "precip_chance": 32,
           "short_forecast": "Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
@@ -108,9 +108,9 @@
           "is_daytime": true,
           "temp_f": 38,
           "wind_mph_low": 8.0,
-          "wind_mph_high": 13.0,
-          "precip_chance": 27,
-          "short_forecast": "Chance Light Snow"
+          "wind_mph_high": 14.0,
+          "precip_chance": 21,
+          "short_forecast": "Slight Chance Light Snow"
         }
       },
       "178,-356": {
@@ -120,21 +120,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 1.0,
+          "temp_f": 33,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 75,
-          "short_forecast": "Light Snow then Chance Snow Showers"
+          "precip_chance": 74,
+          "short_forecast": "Light Snow Likely then Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
+          "temp_f": 36,
           "wind_mph_low": 7.0,
-          "wind_mph_high": 14.0,
-          "precip_chance": 32,
+          "wind_mph_high": 15.0,
+          "precip_chance": 27,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -145,10 +145,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
+          "temp_f": 32,
           "wind_mph_low": 1.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 70,
+          "precip_chance": 63,
           "short_forecast": "Light Snow Likely then Chance Snow Showers"
         },
         "weekend": {
@@ -158,8 +158,8 @@
           "is_daytime": true,
           "temp_f": 36,
           "wind_mph_low": 7.0,
-          "wind_mph_high": 14.0,
-          "precip_chance": 29,
+          "wind_mph_high": 15.0,
+          "precip_chance": 25,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -170,22 +170,22 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
+          "temp_f": 32,
           "wind_mph_low": 1.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 63,
-          "short_forecast": "Light Snow Likely then Chance Snow Showers"
+          "precip_chance": 48,
+          "short_forecast": "Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 8.0,
+          "temp_f": 36,
+          "wind_mph_low": 9.0,
           "wind_mph_high": 15.0,
-          "precip_chance": 29,
-          "short_forecast": "Chance Light Snow"
+          "precip_chance": 24,
+          "short_forecast": "Slight Chance Light Snow"
         }
       },
       "178,-359": {
@@ -195,10 +195,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 1.0,
+          "temp_f": 32,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 44,
+          "precip_chance": 31,
           "short_forecast": "Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
@@ -208,9 +208,9 @@
           "is_daytime": true,
           "temp_f": 37,
           "wind_mph_low": 8.0,
-          "wind_mph_high": 13.0,
-          "precip_chance": 27,
-          "short_forecast": "Chance Light Snow"
+          "wind_mph_high": 14.0,
+          "precip_chance": 22,
+          "short_forecast": "Slight Chance Light Snow"
         }
       },
       "178,-360": {
@@ -220,11 +220,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 31,
           "wind_mph_low": 3.0,
           "wind_mph_high": 13.0,
-          "precip_chance": 30,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 17,
+          "short_forecast": "Slight Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
@@ -234,8 +234,8 @@
           "temp_f": 37,
           "wind_mph_low": 12.0,
           "wind_mph_high": 16.0,
-          "precip_chance": 30,
-          "short_forecast": "Chance Light Snow"
+          "precip_chance": 22,
+          "short_forecast": "Slight Chance Light Snow"
         }
       },
       "178,-361": {
@@ -245,11 +245,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 2.0,
+          "temp_f": 32,
+          "wind_mph_low": 0.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 29,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 13,
+          "short_forecast": "Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
@@ -259,8 +259,8 @@
           "temp_f": 38,
           "wind_mph_low": 8.0,
           "wind_mph_high": 13.0,
-          "precip_chance": 27,
-          "short_forecast": "Chance Light Snow"
+          "precip_chance": 20,
+          "short_forecast": "Slight Chance Light Snow"
         }
       },
       "178,-362": {
@@ -273,8 +273,8 @@
           "temp_f": 32,
           "wind_mph_low": 3.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 24,
-          "short_forecast": "Slight Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 12,
+          "short_forecast": "Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
@@ -282,10 +282,10 @@
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 12.0,
-          "wind_mph_high": 12.0,
-          "precip_chance": 28,
-          "short_forecast": "Chance Light Snow"
+          "wind_mph_low": 13.0,
+          "wind_mph_high": 13.0,
+          "precip_chance": 23,
+          "short_forecast": "Slight Chance Light Snow"
         }
       },
       "178,-363": {
@@ -295,11 +295,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
+          "temp_f": 34,
           "wind_mph_low": 2.0,
-          "wind_mph_high": 9.0,
-          "precip_chance": 20,
-          "short_forecast": "Slight Chance Light Snow then Chance Snow Showers"
+          "wind_mph_high": 8.0,
+          "precip_chance": 12,
+          "short_forecast": "Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
@@ -307,9 +307,9 @@
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 39,
-          "wind_mph_low": 6.0,
+          "wind_mph_low": 9.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 24,
+          "precip_chance": 22,
           "short_forecast": "Slight Chance Light Snow"
         }
       },
@@ -320,10 +320,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
+          "temp_f": 33,
           "wind_mph_low": 1.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 73,
+          "precip_chance": 71,
           "short_forecast": "Light Snow Likely then Chance Snow Showers"
         },
         "weekend": {
@@ -331,10 +331,10 @@
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 35,
           "wind_mph_low": 6.0,
-          "wind_mph_high": 12.0,
-          "precip_chance": 39,
+          "wind_mph_high": 13.0,
+          "precip_chance": 44,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -345,10 +345,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 31,
           "wind_mph_low": 2.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 61,
+          "precip_chance": 55,
           "short_forecast": "Light Snow Likely then Chance Snow Showers"
         },
         "weekend": {
@@ -358,8 +358,8 @@
           "is_daytime": true,
           "temp_f": 35,
           "wind_mph_low": 8.0,
-          "wind_mph_high": 14.0,
-          "precip_chance": 36,
+          "wind_mph_high": 15.0,
+          "precip_chance": 35,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -370,11 +370,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 3.0,
+          "temp_f": 31,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 34,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 22,
+          "short_forecast": "Slight Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
@@ -384,7 +384,7 @@
           "temp_f": 36,
           "wind_mph_low": 10.0,
           "wind_mph_high": 15.0,
-          "precip_chance": 34,
+          "precip_chance": 30,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -395,11 +395,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
-          "wind_mph_low": 3.0,
+          "temp_f": 30,
+          "wind_mph_low": 1.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 30,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 14,
+          "short_forecast": "Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
@@ -407,9 +407,9 @@
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 10.0,
-          "wind_mph_high": 15.0,
-          "precip_chance": 36,
+          "wind_mph_low": 12.0,
+          "wind_mph_high": 16.0,
+          "precip_chance": 34,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -420,11 +420,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
+          "temp_f": 30,
           "wind_mph_low": 3.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 29,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 14,
+          "short_forecast": "Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
@@ -434,7 +434,7 @@
           "temp_f": 36,
           "wind_mph_low": 12.0,
           "wind_mph_high": 15.0,
-          "precip_chance": 33,
+          "precip_chance": 26,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -445,10 +445,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
-          "wind_mph_low": 2.0,
+          "temp_f": 29,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 52,
+          "precip_chance": 51,
           "short_forecast": "Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
@@ -458,7 +458,7 @@
           "is_daytime": true,
           "temp_f": 32,
           "wind_mph_low": 9.0,
-          "wind_mph_high": 15.0,
+          "wind_mph_high": 16.0,
           "precip_chance": 57,
           "short_forecast": "Light Snow Likely"
         }
@@ -470,10 +470,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
-          "wind_mph_low": 2.0,
+          "temp_f": 30,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 48,
+          "precip_chance": 46,
           "short_forecast": "Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
@@ -484,7 +484,7 @@
           "temp_f": 33,
           "wind_mph_low": 8.0,
           "wind_mph_high": 14.0,
-          "precip_chance": 49,
+          "precip_chance": 52,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -495,10 +495,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
-          "wind_mph_low": 2.0,
+          "temp_f": 30,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 49,
+          "precip_chance": 41,
           "short_forecast": "Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
@@ -508,8 +508,8 @@
           "is_daytime": true,
           "temp_f": 34,
           "wind_mph_low": 9.0,
-          "wind_mph_high": 15.0,
-          "precip_chance": 42,
+          "wind_mph_high": 16.0,
+          "precip_chance": 43,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -520,10 +520,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 2.0,
+          "temp_f": 31,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 40,
+          "precip_chance": 26,
           "short_forecast": "Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
@@ -534,7 +534,7 @@
           "temp_f": 35,
           "wind_mph_low": 10.0,
           "wind_mph_high": 15.0,
-          "precip_chance": 40,
+          "precip_chance": 45,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -548,7 +548,7 @@
           "temp_f": 31,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 7,
+          "precip_chance": 4,
           "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
@@ -559,7 +559,7 @@
           "temp_f": 37,
           "wind_mph_low": 10.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 33,
+          "precip_chance": 37,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -570,10 +570,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 1.0,
+          "temp_f": 31,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 63,
+          "precip_chance": 61,
           "short_forecast": "Light Snow Likely then Chance Snow Showers"
         },
         "weekend": {
@@ -584,7 +584,7 @@
           "temp_f": 32,
           "wind_mph_low": 6.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 60,
+          "precip_chance": 59,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -595,10 +595,10 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
-          "wind_mph_low": 1.0,
+          "temp_f": 29,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 52,
+          "precip_chance": 50,
           "short_forecast": "Chance Light Snow then Chance Snow Showers"
         },
         "weekend": {
@@ -606,10 +606,10 @@
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 31,
           "wind_mph_low": 8.0,
           "wind_mph_high": 13.0,
-          "precip_chance": 60,
+          "precip_chance": 59,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -620,19 +620,19 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 29,
-          "wind_mph_low": 2.0,
+          "temp_f": 28,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 36,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 38,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 9.0,
+          "temp_f": 31,
+          "wind_mph_low": 10.0,
           "wind_mph_high": 14.0,
           "precip_chance": 59,
           "short_forecast": "Light Snow Likely"
@@ -645,11 +645,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
-          "wind_mph_low": 1.0,
+          "temp_f": 29,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 32,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 27,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
@@ -659,8 +659,8 @@
           "temp_f": 33,
           "wind_mph_low": 9.0,
           "wind_mph_high": 14.0,
-          "precip_chance": 52,
-          "short_forecast": "Chance Light Snow"
+          "precip_chance": 58,
+          "short_forecast": "Light Snow Likely"
         }
       },
       "181,-359": {
@@ -670,22 +670,22 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
-          "wind_mph_low": 2.0,
+          "temp_f": 29,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 31,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 22,
+          "short_forecast": "Slight Chance Light Snow then Patchy Freezing Drizzle"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 12.0,
-          "wind_mph_high": 12.0,
-          "precip_chance": 49,
-          "short_forecast": "Chance Light Snow"
+          "temp_f": 33,
+          "wind_mph_low": 9.0,
+          "wind_mph_high": 13.0,
+          "precip_chance": 56,
+          "short_forecast": "Light Snow Likely"
         }
       },
       "181,-360": {
@@ -695,11 +695,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
-          "wind_mph_low": 1.0,
+          "temp_f": 29,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 30,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 17,
+          "short_forecast": "Slight Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
@@ -707,10 +707,10 @@
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 12.0,
-          "precip_chance": 46,
-          "short_forecast": "Chance Light Snow"
+          "wind_mph_low": 9.0,
+          "wind_mph_high": 13.0,
+          "precip_chance": 55,
+          "short_forecast": "Light Snow Likely"
         }
       },
       "181,-361": {
@@ -720,11 +720,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 9.0,
-          "precip_chance": 24,
-          "short_forecast": "Slight Chance Light Snow then Chance Snow Showers"
+          "temp_f": 29,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 13,
+          "short_forecast": "Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
@@ -732,9 +732,9 @@
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 12.0,
-          "wind_mph_high": 12.0,
-          "precip_chance": 40,
+          "wind_mph_low": 13.0,
+          "wind_mph_high": 13.0,
+          "precip_chance": 53,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -745,21 +745,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
+          "temp_f": 30,
           "wind_mph_low": 2.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 18,
-          "short_forecast": "Slight Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 12,
+          "short_forecast": "Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
-          "wind_mph_low": 10.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 36,
+          "temp_f": 36,
+          "wind_mph_low": 12.0,
+          "wind_mph_high": 12.0,
+          "precip_chance": 49,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -770,21 +770,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
+          "temp_f": 30,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 9.0,
-          "precip_chance": 16,
-          "short_forecast": "Slight Chance Light Snow then Chance Snow Showers"
+          "wind_mph_high": 8.0,
+          "precip_chance": 12,
+          "short_forecast": "Chance Snow Showers"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
-          "wind_mph_low": 10.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 36,
+          "temp_f": 36,
+          "wind_mph_low": 12.0,
+          "wind_mph_high": 12.0,
+          "precip_chance": 46,
           "short_forecast": "Chance Light Snow"
         }
       },
@@ -795,21 +795,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
-          "wind_mph_low": 1.0,
+          "temp_f": 30,
+          "wind_mph_low": 7.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 54,
-          "short_forecast": "Chance Light Snow then Slight Chance Snow Showers"
+          "precip_chance": 55,
+          "short_forecast": "Light Snow Likely"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 31,
           "wind_mph_low": 6.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 64,
+          "precip_chance": 62,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -820,21 +820,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
-          "wind_mph_low": 2.0,
+          "temp_f": 29,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 48,
-          "short_forecast": "Chance Light Snow then Slight Chance Snow Showers"
+          "precip_chance": 45,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
-          "wind_mph_low": 12.0,
+          "temp_f": 30,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 64,
+          "precip_chance": 62,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -845,21 +845,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 28,
-          "wind_mph_low": 2.0,
+          "temp_f": 27,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 41,
-          "short_forecast": "Chance Light Snow then Slight Chance Snow Showers"
+          "precip_chance": 42,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
+          "temp_f": 30,
           "wind_mph_low": 9.0,
           "wind_mph_high": 13.0,
-          "precip_chance": 62,
+          "precip_chance": 60,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -870,21 +870,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 29,
-          "wind_mph_low": 2.0,
+          "temp_f": 28,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 9.0,
           "precip_chance": 32,
-          "short_forecast": "Chance Light Snow then Slight Chance Snow Showers"
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 13.0,
-          "wind_mph_high": 13.0,
-          "precip_chance": 60,
+          "temp_f": 31,
+          "wind_mph_low": 10.0,
+          "wind_mph_high": 14.0,
+          "precip_chance": 58,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -895,21 +895,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 29,
-          "wind_mph_low": 2.0,
+          "temp_f": 28,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 30,
-          "short_forecast": "Chance Light Snow then Slight Chance Snow Showers"
+          "precip_chance": 29,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 13.0,
-          "precip_chance": 59,
+          "temp_f": 32,
+          "wind_mph_low": 10.0,
+          "wind_mph_high": 14.0,
+          "precip_chance": 58,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -921,10 +921,10 @@
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 29,
-          "wind_mph_low": 0.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 2,
-          "short_forecast": "Chance Snow Showers then Mostly Cloudy"
+          "precip_chance": 19,
+          "short_forecast": "Slight Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
@@ -945,21 +945,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 29,
-          "wind_mph_low": 2.0,
+          "temp_f": 28,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 36,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 35,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
+          "temp_f": 30,
           "wind_mph_low": 8.0,
           "wind_mph_high": 12.0,
-          "precip_chance": 63,
+          "precip_chance": 64,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -970,11 +970,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 29,
-          "wind_mph_low": 2.0,
+          "temp_f": 28,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 31,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 34,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
@@ -982,9 +982,9 @@
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 32,
-          "wind_mph_low": 9.0,
+          "wind_mph_low": 13.0,
           "wind_mph_high": 13.0,
-          "precip_chance": 61,
+          "precip_chance": 60,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -995,21 +995,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 29,
-          "wind_mph_low": 3.0,
+          "temp_f": 28,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 28,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 37,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 12.0,
+          "temp_f": 32,
+          "wind_mph_low": 15.0,
           "wind_mph_high": 15.0,
-          "precip_chance": 61,
+          "precip_chance": 59,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -1020,11 +1020,11 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 29,
-          "wind_mph_low": 2.0,
+          "temp_f": 28,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 27,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 29,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
@@ -1032,9 +1032,9 @@
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 33,
-          "wind_mph_low": 9.0,
+          "wind_mph_low": 10.0,
           "wind_mph_high": 14.0,
-          "precip_chance": 58,
+          "precip_chance": 55,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -1048,8 +1048,8 @@
           "temp_f": 29,
           "wind_mph_low": 0.0,
           "wind_mph_high": 5.0,
-          "precip_chance": 17,
-          "short_forecast": "Chance Snow Showers then Mostly Cloudy"
+          "precip_chance": 21,
+          "short_forecast": "Slight Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
@@ -1059,8 +1059,8 @@
           "temp_f": 34,
           "wind_mph_low": 10.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 54,
-          "short_forecast": "Chance Light Snow"
+          "precip_chance": 58,
+          "short_forecast": "Light Snow Likely"
         }
       },
       "183,-364": {
@@ -1073,8 +1073,8 @@
           "temp_f": 29,
           "wind_mph_low": 0.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 9,
-          "short_forecast": "Slight Chance Freezing Drizzle then Mostly Cloudy"
+          "precip_chance": 19,
+          "short_forecast": "Slight Chance Light Snow then Cloudy"
         },
         "weekend": {
           "name": "Saturday",
@@ -1084,8 +1084,8 @@
           "temp_f": 36,
           "wind_mph_low": 10.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 45,
-          "short_forecast": "Chance Light Snow"
+          "precip_chance": 55,
+          "short_forecast": "Light Snow Likely"
         }
       },
       "184,-356": {
@@ -1095,21 +1095,21 @@
           "start_time": "2026-12-17T06:00:00-06:00",
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 29,
-          "wind_mph_low": 2.0,
+          "temp_f": 28,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 39,
-          "short_forecast": "Chance Light Snow then Chance Snow Showers"
+          "precip_chance": 37,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-19T06:00:00-06:00",
           "end_time": "2026-12-19T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
+          "temp_f": 30,
           "wind_mph_low": 10.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 64,
+          "precip_chance": 71,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -1121,10 +1121,10 @@
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 29,
-          "wind_mph_low": 0.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 17,
-          "short_forecast": "Chance Snow Showers"
+          "precip_chance": 31,
+          "short_forecast": "Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
@@ -1134,7 +1134,7 @@
           "temp_f": 33,
           "wind_mph_low": 10.0,
           "wind_mph_high": 15.0,
-          "precip_chance": 55,
+          "precip_chance": 58,
           "short_forecast": "Light Snow Likely"
         }
       },
@@ -1146,10 +1146,10 @@
           "end_time": "2026-12-17T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 29,
-          "wind_mph_low": 0.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 5.0,
-          "precip_chance": 16,
-          "short_forecast": "Chance Snow Showers then Mostly Cloudy"
+          "precip_chance": 24,
+          "short_forecast": "Slight Chance Light Snow"
         },
         "weekend": {
           "name": "Saturday",
@@ -1159,20 +1159,20 @@
           "temp_f": 33,
           "wind_mph_low": 10.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 54,
-          "short_forecast": "Chance Light Snow"
+          "precip_chance": 59,
+          "short_forecast": "Light Snow Likely"
         }
       }
     }
   },
   "snow": {
     "wausau": {
-      "name": "Wausau 1.6 ENE",
-      "lng": -89.61594,
-      "lat": 44.97329,
+      "name": "Wausau Wsaw Tv",
+      "lng": -89.6222,
+      "lat": 44.9464,
       "date": "2026-12-16",
-      "depth_in": 0.0,
-      "new_snow_in": 0.0
+      "depth_in": 1.0,
+      "new_snow_in": 0.9
     },
     "stations": [
       {
@@ -1200,14 +1200,6 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Chippewa Valley Regional Airport",
-        "lng": -91.48809,
-        "lat": 44.86654,
-        "date": "2026-12-15",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "Chippewa Falls",
         "lng": -91.4081,
         "lat": 44.9277,
@@ -1216,26 +1208,10 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Eau Claire 3SW",
-        "lng": -91.51639,
-        "lat": 44.78778,
-        "date": "2026-12-15",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "Altoona 0.4 SW",
         "lng": -91.44819,
         "lat": 44.80128,
         "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Eau Claire 1.0 SW",
-        "lng": -91.50579,
-        "lat": 44.80993,
-        "date": "2026-12-15",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1267,15 +1243,7 @@
         "name": "Couderay 7 W",
         "lng": -91.4594,
         "lat": 45.8003,
-        "date": "2026-12-15",
-        "depth_in": 1.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Hayward Ranger Sta",
-        "lng": -91.5074,
-        "lat": 46.0002,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "depth_in": 1.0,
         "new_snow_in": 0.0
       },
@@ -1312,28 +1280,12 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "La Crescent Dam 7",
-        "lng": -91.31,
-        "lat": 43.8657,
-        "date": "2026-12-15",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "La Crosse Regional Airport",
-        "lng": -91.25301,
-        "lat": 43.87922,
-        "date": "2026-12-15",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "La Crosse Wfo",
         "lng": -91.1915,
         "lat": 43.8225,
         "date": "2026-12-16",
         "depth_in": 0.0,
-        "new_snow_in": null
+        "new_snow_in": 0.7
       },
       {
         "name": "La Crosse 4NNW",
@@ -1387,7 +1339,7 @@
         "name": "Ladysmith Wtp",
         "lng": -91.08978,
         "lat": 45.4429,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1395,7 +1347,7 @@
         "name": "Jim Falls 3NW",
         "lng": -91.33133,
         "lat": 45.08272,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1472,94 +1424,6 @@
         "new_snow_in": 0.1
       },
       {
-        "name": "Butternut 5.9 SW",
-        "lng": -90.5975,
-        "lat": 45.96501,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Mercer 2.0 SE",
-        "lng": -90.03097,
-        "lat": 46.14749,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.2
-      },
-      {
-        "name": "Phillips 4.8 NW",
-        "lng": -90.47136,
-        "lat": 45.74148,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Montello Wwtp",
-        "lng": -89.31713,
-        "lat": 43.7801,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Friendship",
-        "lng": -89.8309,
-        "lat": 43.975,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Wis Rapids Grand Av B",
-        "lng": -89.8305,
-        "lat": 44.3994,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Stevens Point",
-        "lng": -89.5853,
-        "lat": 44.5115,
-        "date": "2026-12-15",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Wausau Asos",
-        "lng": -89.62528,
-        "lat": 44.9275,
-        "date": "2026-12-15",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Rudolph 2.1 NNE",
-        "lng": -89.78677,
-        "lat": 44.52553,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Wausau 2.4 W",
-        "lng": -89.69321,
-        "lat": 44.95813,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Plover 1.4 S",
-        "lng": -89.54716,
-        "lat": 44.44225,
-        "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "Wausau 7.8 ENE",
         "lng": -89.49259,
         "lat": 44.99757,
@@ -1595,17 +1459,17 @@
         "name": "Rhinelander Oneida County Airport",
         "lng": -89.4824,
         "lat": 45.63143,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "depth_in": 0.0,
-        "new_snow_in": 0.0
+        "new_snow_in": 0.1
       },
       {
         "name": "Rhinelander Wjfw Tv-12",
         "lng": -89.41,
         "lat": 45.6222,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "depth_in": 0.0,
-        "new_snow_in": 0.0
+        "new_snow_in": 0.1
       },
       {
         "name": "Merrill 7.0 W",
@@ -1672,6 +1536,94 @@
         "new_snow_in": 0.0
       },
       {
+        "name": "Butternut 5.9 SW",
+        "lng": -90.5975,
+        "lat": 45.96501,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Mercer 2.0 SE",
+        "lng": -90.03097,
+        "lat": 46.14749,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.2
+      },
+      {
+        "name": "Phillips 4.8 NW",
+        "lng": -90.47136,
+        "lat": 45.74148,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Montello Wwtp",
+        "lng": -89.31713,
+        "lat": 43.7801,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Friendship",
+        "lng": -89.8309,
+        "lat": 43.975,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Wis Rapids Grand Av B",
+        "lng": -89.8305,
+        "lat": 44.3994,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Wausau Asos",
+        "lng": -89.62528,
+        "lat": 44.9275,
+        "date": "2026-12-16",
+        "depth_in": 1.0,
+        "new_snow_in": 0.9
+      },
+      {
+        "name": "Wausau Wsaw Tv",
+        "lng": -89.6222,
+        "lat": 44.9464,
+        "date": "2026-12-16",
+        "depth_in": 1.0,
+        "new_snow_in": 0.9
+      },
+      {
+        "name": "Rudolph 2.1 NNE",
+        "lng": -89.78677,
+        "lat": 44.52553,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Wausau 2.4 W",
+        "lng": -89.69321,
+        "lat": 44.95813,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Plover 1.4 S",
+        "lng": -89.54716,
+        "lat": 44.44225,
+        "date": "2026-12-16",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
         "name": "Shawano 2SSW",
         "lng": -88.61838,
         "lat": 44.76306,
@@ -1684,14 +1636,6 @@
         "lng": -88.90443,
         "lat": 44.86989,
         "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Antigo",
-        "lng": -89.11304,
-        "lat": 45.16043,
-        "date": "2026-12-15",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1781,15 +1725,15 @@
         "lat": 44.49824,
         "date": "2026-12-16",
         "depth_in": 0.0,
-        "new_snow_in": 0.0
+        "new_snow_in": 0.1
       },
       {
         "name": "Green Bay A S Intl Airport",
         "lng": -88.1371,
         "lat": 44.47958,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "depth_in": 0.0,
-        "new_snow_in": 0.0
+        "new_snow_in": 0.1
       },
       {
         "name": "Shiocton",
@@ -1800,26 +1744,10 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Pulaski 3.7 W",
-        "lng": -88.31156,
-        "lat": 44.6678,
-        "date": "2026-12-15",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "Green Bay 3.3 E",
         "lng": -87.92289,
         "lat": 44.5288,
         "date": "2026-12-16",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Howard 1.7 SSW",
-        "lng": -88.09457,
-        "lat": 44.5518,
-        "date": "2026-12-15",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1835,15 +1763,7 @@
         "name": "Wausaukee",
         "lng": -87.9566,
         "lat": 45.3802,
-        "date": "2026-12-15",
-        "depth_in": 0.0,
-        "new_snow_in": null
-      },
-      {
-        "name": "Mountain 1.1 SW",
-        "lng": -88.48989,
-        "lat": 45.17239,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1906,13 +1826,13 @@
     ]
   },
   "scoring_context": {
-    "recent_precip_in_24h": 0.0,
-    "recent_precip_in_72h": 0.0,
-    "forecast_temp_f": 32,
+    "recent_precip_in_24h": 0.01,
+    "recent_precip_in_72h": 0.01,
+    "forecast_temp_f": 31,
     "forecast_wind_mph": 10.0,
-    "forecast_precip_chance": 42,
-    "daylight_remaining_minutes": 0,
-    "snow_depth_in": 0.0,
+    "forecast_precip_chance": 29,
+    "daylight_remaining_minutes": 652,
+    "snow_depth_in": 1.0,
     "active_closure_ids": []
   },
   "weekend": {
@@ -1926,21 +1846,21 @@
       "temp_f": 35,
       "wind_mph_low": 9.0,
       "wind_mph_high": 15.0,
-      "precip_chance": 41,
+      "precip_chance": 47,
       "short_forecast": "Chance Light Snow"
     },
-    "forecast_precip_in": 0.04,
-    "forecast_snow_in": 0.73,
+    "forecast_precip_in": 0.03,
+    "forecast_snow_in": 0.35,
     "rain_forecast_through": "2026-12-19T18:00:00+00:00",
     "as_of": "2026-12-19T12:00:00-06:00",
     "scoring_context": {
-      "recent_precip_in_24h": 0.0,
+      "recent_precip_in_24h": 0.02,
       "recent_precip_in_72h": 0.04,
       "forecast_temp_f": 35,
       "forecast_wind_mph": 15.0,
-      "forecast_precip_chance": 41,
+      "forecast_precip_chance": 47,
       "daylight_remaining_minutes": 514,
-      "snow_depth_in": 0.7,
+      "snow_depth_in": 1.4,
       "active_closure_ids": []
     }
   }
