@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-18T01:07:57.500919+00:00",
+  "computed_at": "2026-12-18T07:36:50.049944+00:00",
   "day": "Saturday",
   "date": "2026-12-19",
   "forecast": {
@@ -7,21 +7,21 @@
     "start_time": "2026-12-19T06:00:00-06:00",
     "end_time": "2026-12-19T18:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 36,
+    "temp_f": 35,
     "wind_mph_low": 9.0,
     "wind_mph_high": 15.0,
-    "precip_chance": 31,
+    "precip_chance": 39,
     "short_forecast": "Chance Light Snow"
   },
-  "forecast_precip_in": 0.0,
-  "forecast_snow_in": 0.0,
+  "forecast_precip_in": 0.02,
+  "forecast_snow_in": 0.2,
   "snow_note": "About 2 in. of snow on the ground in Wausau.",
   "rain_forecast_through": "2026-12-19T18:00:00+00:00",
   "picks": [
     {
       "trail_id": "osm-red-trail",
       "name": "Red Trail",
-      "score": 89.2,
+      "score": 89.1,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 2185.4,
@@ -29,19 +29,9 @@
       "why": "Trail should be dry \u00b7 Mostly comfortable conditions"
     },
     {
-      "trail_id": "osmway-eau-claire-river-trail",
-      "name": "Eau Claire River Trail",
-      "score": 86.7,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 2182.1,
-      "drive_minutes_from_wausau": 9,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
       "trail_id": "osmway-brickyard",
       "name": "Brickyard",
-      "score": 86.7,
+      "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 1727.1,
@@ -49,23 +39,33 @@
       "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "iat-ringle",
-      "name": "Ice Age Trail - Ringle",
-      "score": 86.7,
+      "trail_id": "osmway-rosholt-track-cross-country-trails",
+      "name": "Rosholt Track / Cross Country Trails",
+      "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 15449.7,
-      "drive_minutes_from_wausau": 21,
-      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Thin snow cover (1 in.)"
+      "length_m": 6923.6,
+      "drive_minutes_from_wausau": 43,
+      "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "iat-thornapple-creek",
-      "name": "Ice Age Trail - Thornapple Creek",
-      "score": 86.7,
+      "trail_id": "iat-antigo-heights",
+      "name": "Ice Age Trail - Antigo Heights",
+      "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 4828.0,
-      "drive_minutes_from_wausau": 21,
+      "drive_minutes_from_wausau": 50,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Thin snow cover (1 in.)"
+    },
+    {
+      "trail_id": "iat-iola-ski-hill",
+      "name": "Ice Age Trail - Iola Ski Hill",
+      "score": 86.6,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 4023.4,
+      "drive_minutes_from_wausau": 55,
       "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Thin snow cover (1 in.)"
     }
   ]
