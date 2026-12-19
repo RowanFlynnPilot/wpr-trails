@@ -1,17 +1,17 @@
 {
-  "computed_at": "2026-12-19T09:47:41.080582+00:00",
+  "computed_at": "2026-12-19T15:17:44.472608+00:00",
   "day": "Saturday",
   "date": "2026-12-19",
   "forecast": {
-    "name": "Saturday",
-    "start_time": "2026-12-19T06:00:00-06:00",
+    "name": "Today",
+    "start_time": "2026-12-19T08:00:00-06:00",
     "end_time": "2026-12-19T18:00:00-06:00",
     "is_daytime": true,
     "temp_f": 36,
     "wind_mph_low": 8.0,
     "wind_mph_high": 15.0,
-    "precip_chance": 23,
-    "short_forecast": "Chance Snow Showers then Partly Sunny"
+    "precip_chance": 27,
+    "short_forecast": "Chance Light Snow then Chance Snow Showers"
   },
   "forecast_precip_in": 0.0,
   "forecast_snow_in": 0.0,
@@ -31,7 +31,7 @@
     {
       "trail_id": "osmway-eau-claire-river-trail",
       "name": "Eau Claire River Trail",
-      "score": 86.7,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 2182.1,
@@ -41,7 +41,7 @@
     {
       "trail_id": "osmway-brickyard",
       "name": "Brickyard",
-      "score": 86.7,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 1727.1,
@@ -51,7 +51,7 @@
     {
       "trail_id": "iat-ringle",
       "name": "Ice Age Trail - Ringle",
-      "score": 86.7,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 15449.7,
@@ -61,7 +61,7 @@
     {
       "trail_id": "iat-thornapple-creek",
       "name": "Ice Age Trail - Thornapple Creek",
-      "score": 86.7,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 4828.0,
