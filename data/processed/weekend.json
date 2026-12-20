@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-20T01:36:15.327902+00:00",
+  "computed_at": "2026-12-20T07:28:05.569456+00:00",
   "day": "Sunday",
   "date": "2026-12-20",
   "forecast": {
@@ -8,13 +8,13 @@
     "end_time": "2026-12-20T18:00:00-06:00",
     "is_daytime": true,
     "temp_f": 37,
-    "wind_mph_low": 3.0,
-    "wind_mph_high": 12.0,
-    "precip_chance": 60,
-    "short_forecast": "Light Snow Likely"
+    "wind_mph_low": 5.0,
+    "wind_mph_high": 9.0,
+    "precip_chance": 21,
+    "short_forecast": "Slight Chance Light Snow then Partly Sunny"
   },
-  "forecast_precip_in": 0.05,
-  "forecast_snow_in": 0.5,
+  "forecast_precip_in": 0.04,
+  "forecast_snow_in": 0.2,
   "snow_note": "About 1 in. of snow on the ground in Wausau.",
   "rain_forecast_through": "2026-12-20T18:00:00+00:00",
   "picks": [
@@ -29,6 +29,16 @@
       "why": "Trail should be dry \u00b7 Mostly comfortable conditions"
     },
     {
+      "trail_id": "osmway-eau-claire-river-trail",
+      "name": "Eau Claire River Trail",
+      "score": 85.7,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 2182.1,
+      "drive_minutes_from_wausau": 9,
+      "why": "Trail should be dry \u00b7 Sheltered from weather"
+    },
+    {
       "trail_id": "osmway-brickyard",
       "name": "Brickyard",
       "score": 86.5,
@@ -39,34 +49,24 @@
       "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "osmway-heinemania",
-      "name": "Heinemania",
-      "score": 86.1,
+      "trail_id": "iat-ringle",
+      "name": "Ice Age Trail - Ringle",
+      "score": 85.7,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 4495.5,
-      "drive_minutes_from_wausau": 34,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
+      "length_m": 15449.7,
+      "drive_minutes_from_wausau": 21,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Thin snow cover (1 in.)"
     },
     {
-      "trail_id": "osmway-bluejay-loop",
-      "name": "Bluejay Loop",
-      "score": 86.1,
+      "trail_id": "iat-thornapple-creek",
+      "name": "Ice Age Trail - Thornapple Creek",
+      "score": 85.7,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 3729.7,
-      "drive_minutes_from_wausau": 37,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
-      "trail_id": "osmway-rosholt-track-cross-country-trails",
-      "name": "Rosholt Track / Cross Country Trails",
-      "score": 86.5,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 6923.6,
-      "drive_minutes_from_wausau": 43,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
+      "length_m": 4828.0,
+      "drive_minutes_from_wausau": 21,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Thin snow cover (1 in.)"
     }
   ]
 }
