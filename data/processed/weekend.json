@@ -1,72 +1,72 @@
 {
-  "computed_at": "2026-12-20T22:05:28.908034+00:00",
-  "day": "Sunday",
-  "date": "2026-12-20",
+  "computed_at": "2026-12-21T01:45:56.714619+00:00",
+  "day": "Saturday",
+  "date": "2026-12-26",
   "forecast": {
-    "name": "This Afternoon",
-    "start_time": "2026-12-20T16:00:00-06:00",
-    "end_time": "2026-12-20T18:00:00-06:00",
+    "name": "Saturday",
+    "start_time": "2026-12-26T06:00:00-06:00",
+    "end_time": "2026-12-26T18:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 40,
-    "wind_mph_low": 8.0,
-    "wind_mph_high": 8.0,
-    "precip_chance": 1,
+    "temp_f": 28,
+    "wind_mph_low": 6.0,
+    "wind_mph_high": 10.0,
+    "precip_chance": 2,
     "short_forecast": "Mostly Sunny"
   },
-  "forecast_precip_in": 0.0,
+  "forecast_precip_in": 0.75,
   "forecast_snow_in": 0.0,
   "snow_note": "About 1 in. of snow on the ground in Wausau.",
-  "rain_forecast_through": "2026-12-20T22:05:28.908034+00:00",
+  "rain_forecast_through": "2026-12-24T00:00:00+00:00",
   "picks": [
     {
-      "trail_id": "osm-red-trail",
-      "name": "Red Trail",
-      "score": 89.2,
+      "trail_id": "osm-yellow-trail",
+      "name": "Yellow Trail",
+      "score": 86.9,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 2185.4,
+      "length_m": 7664.0,
+      "drive_minutes_from_wausau": 6,
+      "why": "Trail should be dry \u00b7 Open trail, comfortable today \u00b7 Thin snow cover (1 in.)"
+    },
+    {
+      "trail_id": "osm-turkey-vulture-trail",
+      "name": "Turkey Vulture Trail",
+      "score": 86.9,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 2207.5,
       "drive_minutes_from_wausau": 7,
-      "why": "Trail should be dry \u00b7 Mostly comfortable conditions"
+      "why": "Trail should be dry \u00b7 Open trail, comfortable today"
     },
     {
-      "trail_id": "osmway-eau-claire-river-trail",
-      "name": "Eau Claire River Trail",
-      "score": 86.8,
+      "trail_id": "osmway-lost-40",
+      "name": "Lost 40",
+      "score": 86.4,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 2182.1,
-      "drive_minutes_from_wausau": 9,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
-      "trail_id": "osmway-brickyard",
-      "name": "Brickyard",
-      "score": 86.8,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 1727.1,
+      "length_m": 2559.3,
       "drive_minutes_from_wausau": 20,
       "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "iat-ringle",
-      "name": "Ice Age Trail - Ringle",
-      "score": 86.8,
+      "trail_id": "osmway-heinemania",
+      "name": "Heinemania",
+      "score": 86.0,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 15449.7,
-      "drive_minutes_from_wausau": 21,
-      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 No snow cover"
+      "length_m": 4495.5,
+      "drive_minutes_from_wausau": 34,
+      "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "iat-thornapple-creek",
-      "name": "Ice Age Trail - Thornapple Creek",
-      "score": 86.8,
+      "trail_id": "osmway-bluejay-loop",
+      "name": "Bluejay Loop",
+      "score": 86.0,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 4828.0,
-      "drive_minutes_from_wausau": 21,
-      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 No snow cover"
+      "length_m": 3729.7,
+      "drive_minutes_from_wausau": 37,
+      "why": "Trail should be dry \u00b7 Sheltered from weather"
     }
   ]
 }
