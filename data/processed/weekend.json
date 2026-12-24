@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-24T16:58:12.258997+00:00",
+  "computed_at": "2026-12-24T21:51:03.095608+00:00",
   "day": "Saturday",
   "date": "2026-12-26",
   "forecast": {
@@ -7,15 +7,15 @@
     "start_time": "2026-12-26T06:00:00-06:00",
     "end_time": "2026-12-26T18:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 31,
-    "wind_mph_low": 9.0,
-    "wind_mph_high": 9.0,
-    "precip_chance": 1,
+    "temp_f": 32,
+    "wind_mph_low": 7.0,
+    "wind_mph_high": 7.0,
+    "precip_chance": 0,
     "short_forecast": "Mostly Sunny"
   },
-  "forecast_precip_in": 0.02,
-  "forecast_snow_in": 0.3,
-  "snow_note": "No snow on the ground in Wausau.",
+  "forecast_precip_in": 0.0,
+  "forecast_snow_in": 0.07,
+  "snow_note": "About 1 in. of snow on the ground in Wausau.",
   "rain_forecast_through": "2026-12-26T18:00:00+00:00",
   "picks": [
     {
@@ -31,7 +31,7 @@
     {
       "trail_id": "osmway-homestead-trail",
       "name": "Homestead Trail",
-      "score": 86.6,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 2068.7,
@@ -41,7 +41,7 @@
     {
       "trail_id": "osmway-lost-40",
       "name": "Lost 40",
-      "score": 86.7,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 2559.3,
@@ -51,7 +51,7 @@
     {
       "trail_id": "osmway-kalinke-to-doering",
       "name": "Kalinke to Doering",
-      "score": 86.6,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 3314.7,
@@ -61,7 +61,7 @@
     {
       "trail_id": "osm-big-eau-pleine-bridle-trail",
       "name": "Big Eau Pleine Bridle Trail",
-      "score": 86.6,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 12463.8,
