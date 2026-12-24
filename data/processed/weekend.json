@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-24T02:08:19.463889+00:00",
+  "computed_at": "2026-12-24T09:43:24.101767+00:00",
   "day": "Saturday",
   "date": "2026-12-26",
   "forecast": {
@@ -7,31 +7,31 @@
     "start_time": "2026-12-26T06:00:00-06:00",
     "end_time": "2026-12-26T18:00:00-06:00",
     "is_daytime": true,
-    "temp_f": 29,
-    "wind_mph_low": 6.0,
+    "temp_f": 31,
+    "wind_mph_low": 9.0,
     "wind_mph_high": 9.0,
-    "precip_chance": 0,
+    "precip_chance": 1,
     "short_forecast": "Mostly Sunny"
   },
-  "forecast_precip_in": 0.27,
-  "forecast_snow_in": 1.86,
-  "snow_note": "No snow on the ground in Wausau, with about 2 in. more forecast by Saturday.",
+  "forecast_precip_in": 0.06,
+  "forecast_snow_in": 1.04,
+  "snow_note": "No snow on the ground in Wausau, with about 1 in. more forecast by Saturday.",
   "rain_forecast_through": "2026-12-26T18:00:00+00:00",
   "picks": [
     {
       "trail_id": "osm-yellow-trail",
       "name": "Yellow Trail",
-      "score": 86.8,
+      "score": 87.1,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 7664.0,
       "drive_minutes_from_wausau": 6,
-      "why": "Trail should be dry \u00b7 Open trail, comfortable today \u00b7 Thin snow cover (2 in.)"
+      "why": "Trail should be dry \u00b7 Open trail, comfortable today \u00b7 Thin snow cover (1 in.)"
     },
     {
       "trail_id": "osm-turkey-vulture-trail",
       "name": "Turkey Vulture Trail",
-      "score": 86.8,
+      "score": 87.1,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 2207.5,
@@ -41,7 +41,7 @@
     {
       "trail_id": "osmway-lost-40",
       "name": "Lost 40",
-      "score": 86.3,
+      "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 2559.3,
@@ -49,24 +49,24 @@
       "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "osmway-heinemania",
-      "name": "Heinemania",
-      "score": 85.6,
+      "trail_id": "osmway-rosholt-track-cross-country-trails",
+      "name": "Rosholt Track / Cross Country Trails",
+      "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 4495.5,
-      "drive_minutes_from_wausau": 34,
+      "length_m": 6923.6,
+      "drive_minutes_from_wausau": 43,
       "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "osmway-bluejay-loop",
-      "name": "Bluejay Loop",
-      "score": 85.6,
+      "trail_id": "iat-antigo-heights",
+      "name": "Ice Age Trail - Antigo Heights",
+      "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 3729.7,
-      "drive_minutes_from_wausau": 37,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
+      "length_m": 4828.0,
+      "drive_minutes_from_wausau": 50,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Thin snow cover (1 in.)"
     }
   ]
 }
