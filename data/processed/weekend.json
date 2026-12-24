@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-24T09:43:24.101767+00:00",
+  "computed_at": "2026-12-24T16:58:12.258997+00:00",
   "day": "Saturday",
   "date": "2026-12-26",
   "forecast": {
@@ -13,15 +13,15 @@
     "precip_chance": 1,
     "short_forecast": "Mostly Sunny"
   },
-  "forecast_precip_in": 0.06,
-  "forecast_snow_in": 1.04,
-  "snow_note": "No snow on the ground in Wausau, with about 1 in. more forecast by Saturday.",
+  "forecast_precip_in": 0.02,
+  "forecast_snow_in": 0.3,
+  "snow_note": "No snow on the ground in Wausau.",
   "rain_forecast_through": "2026-12-26T18:00:00+00:00",
   "picks": [
     {
       "trail_id": "osm-yellow-trail",
       "name": "Yellow Trail",
-      "score": 87.1,
+      "score": 87.2,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 7664.0,
@@ -29,19 +29,19 @@
       "why": "Trail should be dry \u00b7 Open trail, comfortable today \u00b7 Thin snow cover (1 in.)"
     },
     {
-      "trail_id": "osm-turkey-vulture-trail",
-      "name": "Turkey Vulture Trail",
-      "score": 87.1,
+      "trail_id": "osmway-homestead-trail",
+      "name": "Homestead Trail",
+      "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 2207.5,
+      "length_m": 2068.7,
       "drive_minutes_from_wausau": 7,
-      "why": "Trail should be dry \u00b7 Open trail, comfortable today"
+      "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
       "trail_id": "osmway-lost-40",
       "name": "Lost 40",
-      "score": 86.6,
+      "score": 86.7,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 2559.3,
@@ -49,24 +49,24 @@
       "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "osmway-rosholt-track-cross-country-trails",
-      "name": "Rosholt Track / Cross Country Trails",
+      "trail_id": "osmway-kalinke-to-doering",
+      "name": "Kalinke to Doering",
       "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 6923.6,
-      "drive_minutes_from_wausau": 43,
+      "length_m": 3314.7,
+      "drive_minutes_from_wausau": 25,
       "why": "Trail should be dry \u00b7 Sheltered from weather"
     },
     {
-      "trail_id": "iat-antigo-heights",
-      "name": "Ice Age Trail - Antigo Heights",
+      "trail_id": "osm-big-eau-pleine-bridle-trail",
+      "name": "Big Eau Pleine Bridle Trail",
       "score": 86.6,
       "band": "Good",
       "band_color": "#2f7d4f",
-      "length_m": 4828.0,
-      "drive_minutes_from_wausau": 50,
-      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Thin snow cover (1 in.)"
+      "length_m": 12463.8,
+      "drive_minutes_from_wausau": 28,
+      "why": "Trail should be dry \u00b7 Sheltered from weather"
     }
   ]
 }
