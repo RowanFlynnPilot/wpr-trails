@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T01:58:15.937458+00:00",
+  "fetched_at": "2026-12-26T08:13:36.759323+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -18,14 +18,14 @@
   "forecast": {
     "periods": [
       {
-        "name": "Tonight",
-        "start_time": "2026-12-25T19:00:00-06:00",
+        "name": "Overnight",
+        "start_time": "2026-12-26T01:00:00-06:00",
         "end_time": "2026-12-26T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 18,
-        "wind_mph_low": 1.0,
-        "wind_mph_high": 8.0,
-        "precip_chance": 1,
+        "temp_f": 17,
+        "wind_mph_low": 2.0,
+        "wind_mph_high": 7.0,
+        "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
       },
       {
@@ -44,9 +44,9 @@
         "start_time": "2026-12-26T18:00:00-06:00",
         "end_time": "2026-12-27T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 16,
-        "wind_mph_low": 3.0,
-        "wind_mph_high": 3.0,
+        "temp_f": 17,
+        "wind_mph_low": 1.0,
+        "wind_mph_high": 5.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
       },
@@ -55,11 +55,11 @@
         "start_time": "2026-12-27T06:00:00-06:00",
         "end_time": "2026-12-27T18:00:00-06:00",
         "is_daytime": true,
-        "temp_f": 37,
+        "temp_f": 38,
         "wind_mph_low": 3.0,
         "wind_mph_high": 3.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Sunny"
       }
     ],
     "areas": {
@@ -72,7 +72,7 @@
           "is_daytime": true,
           "temp_f": 40,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -83,7 +83,7 @@
           "is_daytime": true,
           "temp_f": 40,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -96,8 +96,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 7.0,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -107,8 +107,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 7.0,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -121,8 +121,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 39,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -132,8 +132,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 39,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -146,8 +146,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -157,8 +157,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -171,8 +171,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -182,8 +182,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -196,8 +196,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 7.0,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -207,8 +207,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 7.0,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -221,7 +221,7 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 8.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -232,7 +232,7 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 8.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -245,9 +245,9 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 7.0,
+          "temp_f": 38,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -256,9 +256,9 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 7.0,
+          "temp_f": 38,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -270,7 +270,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
+          "temp_f": 36,
           "wind_mph_low": 6.0,
           "wind_mph_high": 6.0,
           "precip_chance": 0,
@@ -281,7 +281,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
+          "temp_f": 36,
           "wind_mph_low": 6.0,
           "wind_mph_high": 6.0,
           "precip_chance": 0,
@@ -295,22 +295,22 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
+          "temp_f": 37,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 3.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Sunny"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
+          "temp_f": 37,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 3.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Sunny"
         }
       },
       "179,-355": {
@@ -322,7 +322,7 @@
           "is_daytime": true,
           "temp_f": 38,
           "wind_mph_low": 5.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -333,7 +333,7 @@
           "is_daytime": true,
           "temp_f": 38,
           "wind_mph_low": 5.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -346,10 +346,10 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 37,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Sunny"
         },
         "weekend": {
           "name": "Saturday",
@@ -357,10 +357,10 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 37,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Sunny"
         }
       },
       "179,-359": {
@@ -371,10 +371,10 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 5.0,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Sunny"
         },
         "weekend": {
           "name": "Saturday",
@@ -382,10 +382,10 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 5.0,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Sunny"
         }
       },
       "179,-360": {
@@ -395,9 +395,9 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
+          "temp_f": 35,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -406,9 +406,9 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
+          "temp_f": 35,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -421,7 +421,7 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 8.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -432,7 +432,7 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 8.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -446,8 +446,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 12.0,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 10.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -457,8 +457,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 12.0,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 10.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -471,8 +471,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -482,8 +482,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -496,8 +496,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -507,8 +507,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -521,7 +521,7 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 5.0,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
@@ -532,7 +532,7 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 5.0,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
@@ -545,22 +545,22 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
+          "temp_f": 31,
           "wind_mph_low": 0.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Sunny"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 30,
+          "temp_f": 31,
           "wind_mph_low": 0.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Sunny"
         }
       },
       "181,-355": {
@@ -571,8 +571,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -582,8 +582,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -595,9 +595,9 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 9.0,
+          "temp_f": 35,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -606,9 +606,9 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 9.0,
+          "temp_f": 35,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -621,8 +621,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -632,8 +632,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 9.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -645,7 +645,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
+          "temp_f": 35,
           "wind_mph_low": 7.0,
           "wind_mph_high": 7.0,
           "precip_chance": 0,
@@ -656,7 +656,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
+          "temp_f": 35,
           "wind_mph_low": 7.0,
           "wind_mph_high": 7.0,
           "precip_chance": 0,
@@ -671,8 +671,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -682,8 +682,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -695,9 +695,9 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 8.0,
+          "temp_f": 34,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -706,9 +706,9 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 8.0,
+          "temp_f": 34,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -721,8 +721,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 32,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 7.0,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -732,189 +732,14 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 32,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 7.0,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
       },
       "181,-362": {
         "place": "Whittlesey",
-        "today": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
-        },
-        "weekend": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
-        }
-      },
-      "181,-363": {
-        "place": "Gilman",
-        "today": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 31,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
-        },
-        "weekend": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 31,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
-        }
-      },
-      "182,-354": {
-        "place": "Wabeno",
-        "today": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        },
-        "weekend": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        }
-      },
-      "182,-355": {
-        "place": "Crandon",
-        "today": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 10.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        },
-        "weekend": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 10.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        }
-      },
-      "182,-356": {
-        "place": "Crandon",
-        "today": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 10.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        },
-        "weekend": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 10.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        }
-      },
-      "182,-357": {
-        "place": "Elcho",
-        "today": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        },
-        "weekend": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        }
-      },
-      "182,-358": {
-        "place": "Tomahawk",
-        "today": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        },
-        "weekend": {
-          "name": "Saturday",
-          "start_time": "2026-12-26T06:00:00-06:00",
-          "end_time": "2026-12-26T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 8.0,
-          "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
-        }
-      },
-      "182,-361": {
-        "place": "Ogema",
         "today": {
           "name": "Saturday",
           "start_time": "2026-12-26T06:00:00-06:00",
@@ -932,6 +757,181 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 32,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        }
+      },
+      "181,-363": {
+        "place": "Gilman",
+        "today": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 31,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        },
+        "weekend": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 31,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        }
+      },
+      "182,-354": {
+        "place": "Wabeno",
+        "today": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 36,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        },
+        "weekend": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 36,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        }
+      },
+      "182,-355": {
+        "place": "Crandon",
+        "today": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 34,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        },
+        "weekend": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 34,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        }
+      },
+      "182,-356": {
+        "place": "Crandon",
+        "today": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 33,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        },
+        "weekend": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 33,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        }
+      },
+      "182,-357": {
+        "place": "Elcho",
+        "today": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 34,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        },
+        "weekend": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 34,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        }
+      },
+      "182,-358": {
+        "place": "Tomahawk",
+        "today": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 34,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        },
+        "weekend": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 34,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        }
+      },
+      "182,-361": {
+        "place": "Ogema",
+        "today": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 33,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 0,
+          "short_forecast": "Mostly Sunny"
+        },
+        "weekend": {
+          "name": "Saturday",
+          "start_time": "2026-12-26T06:00:00-06:00",
+          "end_time": "2026-12-26T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -946,9 +946,9 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 33,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 1,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
         "weekend": {
@@ -957,9 +957,9 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 33,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 1,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
       },
@@ -971,9 +971,9 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
-          "precip_chance": 1,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
         "weekend": {
@@ -982,9 +982,9 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
-          "precip_chance": 1,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
       },
@@ -995,10 +995,10 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
-          "precip_chance": 1,
+          "temp_f": 33,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
         "weekend": {
@@ -1006,10 +1006,10 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
-          "precip_chance": 1,
+          "temp_f": 33,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
       },
@@ -1021,8 +1021,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 32,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -1032,8 +1032,8 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 32,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -1045,7 +1045,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -1056,7 +1056,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -1070,7 +1070,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 34,
           "wind_mph_low": 0.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -1081,7 +1081,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 34,
           "wind_mph_low": 0.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -1096,9 +1096,9 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 33,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 1,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
         "weekend": {
@@ -1107,9 +1107,9 @@
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 33,
-          "wind_mph_low": 7.0,
-          "wind_mph_high": 10.0,
-          "precip_chance": 1,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
       },
@@ -1120,7 +1120,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -1131,7 +1131,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -1145,7 +1145,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -1156,7 +1156,7 @@
           "start_time": "2026-12-26T06:00:00-06:00",
           "end_time": "2026-12-26T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 31,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 5.0,
           "precip_chance": 0,
@@ -1167,12 +1167,12 @@
   },
   "snow": {
     "wausau": {
-      "name": "Wausau Wsaw Tv",
-      "lng": -89.6222,
-      "lat": 44.9464,
-      "date": "2026-12-24",
-      "depth_in": 1.0,
-      "new_snow_in": 0.6
+      "name": "Wausau 1.6 ENE",
+      "lng": -89.61594,
+      "lat": 44.97329,
+      "date": "2026-12-25",
+      "depth_in": 2.0,
+      "new_snow_in": 0.3
     },
     "stations": [
       {
@@ -1190,14 +1190,6 @@
         "date": "2026-12-25",
         "depth_in": 1.0,
         "new_snow_in": 0.0
-      },
-      {
-        "name": "La Crosse Regional Airport",
-        "lng": -91.25301,
-        "lat": 43.87922,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": 0.1
       },
       {
         "name": "Black River Falls Sewage",
@@ -1224,14 +1216,6 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Cashton 3NNW",
-        "lng": -90.7952,
-        "lat": 43.786,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 1.1
-      },
-      {
         "name": "Holmen 1.7 SSE",
         "lng": -91.2449,
         "lat": 43.9344,
@@ -1256,419 +1240,11 @@
         "new_snow_in": 0.2
       },
       {
-        "name": "La Crescent 4.0 NNW",
-        "lng": -91.34025,
-        "lat": 43.87973,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 0.8
-      },
-      {
-        "name": "Chippewa Falls 1.2 E",
-        "lng": -91.3673,
-        "lat": 44.9292,
-        "date": "2026-12-24",
-        "depth_in": 4.0,
-        "new_snow_in": 2.5
-      },
-      {
-        "name": "Chippewa Falls 0.6 SSE",
-        "lng": -91.38624,
-        "lat": 44.92453,
-        "date": "2026-12-24",
-        "depth_in": 7.0,
-        "new_snow_in": 5.1
-      },
-      {
         "name": "Ladysmith Wtp",
         "lng": -91.08978,
         "lat": 45.4429,
         "date": "2026-12-25",
         "depth_in": 8.0,
-        "new_snow_in": 0.2
-      },
-      {
-        "name": "Winona Dam 5 A",
-        "lng": -91.6703,
-        "lat": 44.0876,
-        "date": "2026-12-25",
-        "depth_in": 3.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Trempealeau Dam 6",
-        "lng": -91.4378,
-        "lat": 43.9994,
-        "date": "2026-12-25",
-        "depth_in": 1.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Hokah 4NW",
-        "lng": -91.42694,
-        "lat": 43.79529,
-        "date": "2026-12-25",
-        "depth_in": 1.0,
-        "new_snow_in": 0.5
-      },
-      {
-        "name": "Mondovi",
-        "lng": -91.6719,
-        "lat": 44.5647,
-        "date": "2026-12-24",
-        "depth_in": 6.0,
-        "new_snow_in": 2.5
-      },
-      {
-        "name": "Chippewa Valley Regional Airport",
-        "lng": -91.48809,
-        "lat": 44.86654,
-        "date": "2026-12-24",
-        "depth_in": 8.0,
-        "new_snow_in": 1.5
-      },
-      {
-        "name": "Chippewa Falls",
-        "lng": -91.4081,
-        "lat": 44.9277,
-        "date": "2026-12-25",
-        "depth_in": 6.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Eau Claire 3SW",
-        "lng": -91.51639,
-        "lat": 44.78778,
-        "date": "2026-12-24",
-        "depth_in": 9.0,
-        "new_snow_in": 2.0
-      },
-      {
-        "name": "Altoona 0.4 SW",
-        "lng": -91.44819,
-        "lat": 44.80128,
-        "date": "2026-12-25",
-        "depth_in": 6.0,
-        "new_snow_in": 0.2
-      },
-      {
-        "name": "Mondovi 12.1 SSE",
-        "lng": -91.60314,
-        "lat": 44.39991,
-        "date": "2026-12-24",
-        "depth_in": 7.0,
-        "new_snow_in": 3.0
-      },
-      {
-        "name": "Eau Claire 3.7 S",
-        "lng": -91.49899,
-        "lat": 44.76858,
-        "date": "2026-12-25",
-        "depth_in": 7.0,
-        "new_snow_in": 0.1
-      },
-      {
-        "name": "Eau Claire 1.0 SW",
-        "lng": -91.50579,
-        "lat": 44.80993,
-        "date": "2026-12-25",
-        "depth_in": 6.0,
-        "new_snow_in": 0.4
-      },
-      {
-        "name": "Bloomer",
-        "lng": -91.48664,
-        "lat": 45.09084,
-        "date": "2026-12-25",
-        "depth_in": 8.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Chetek 2.0 SE",
-        "lng": -91.62475,
-        "lat": 45.29427,
-        "date": "2026-12-25",
-        "depth_in": 6.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Couderay 7 W",
-        "lng": -91.4594,
-        "lat": 45.8003,
-        "date": "2026-12-24",
-        "depth_in": 10.0,
-        "new_snow_in": 5.3
-      },
-      {
-        "name": "Hayward Ranger Sta",
-        "lng": -91.5074,
-        "lat": 46.0002,
-        "date": "2026-12-25",
-        "depth_in": 9.0,
-        "new_snow_in": 0.4
-      },
-      {
-        "name": "Stone Lake 2.0 NW",
-        "lng": -91.57713,
-        "lat": 45.8596,
-        "date": "2026-12-25",
-        "depth_in": 8.0,
-        "new_snow_in": 1.7
-      },
-      {
-        "name": "Sarona 4.5 NNE",
-        "lng": -91.7689,
-        "lat": 45.7703,
-        "date": "2026-12-25",
-        "depth_in": 10.0,
-        "new_snow_in": 0.4
-      },
-      {
-        "name": "Sarona 4.9 E",
-        "lng": -91.7061,
-        "lat": 45.7172,
-        "date": "2026-12-24",
-        "depth_in": 9.0,
-        "new_snow_in": 8.5
-      },
-      {
-        "name": "Sarona 6.8 ENE",
-        "lng": -91.67867,
-        "lat": 45.75095,
-        "date": "2026-12-25",
-        "depth_in": 10.0,
-        "new_snow_in": 1.5
-      },
-      {
-        "name": "Hayward 4.4 SSE",
-        "lng": -91.43826,
-        "lat": 45.95322,
-        "date": "2026-12-25",
-        "depth_in": 10.0,
-        "new_snow_in": 2.2
-      },
-      {
-        "name": "Jim Falls 3NW",
-        "lng": -91.33133,
-        "lat": 45.08272,
-        "date": "2026-12-25",
-        "depth_in": 7.0,
-        "new_snow_in": 0.1
-      },
-      {
-        "name": "Ladysmith 2.8 WNW",
-        "lng": -91.1468,
-        "lat": 45.4818,
-        "date": "2026-12-25",
-        "depth_in": 6.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Clam Lake 4W",
-        "lng": -90.9808,
-        "lat": 46.1694,
-        "date": "2026-12-25",
-        "depth_in": 8.0,
-        "new_snow_in": 1.7
-      },
-      {
-        "name": "Hayward 9.2 NNE",
-        "lng": -91.40497,
-        "lat": 46.13255,
-        "date": "2026-12-25",
-        "depth_in": 10.0,
-        "new_snow_in": 2.7
-      },
-      {
-        "name": "Hayward 9.7 NE",
-        "lng": -91.3537,
-        "lat": 46.1203,
-        "date": "2026-12-25",
-        "depth_in": 8.0,
-        "new_snow_in": 2.5
-      },
-      {
-        "name": "Mauston 1 SE",
-        "lng": -90.0597,
-        "lat": 43.7899,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Stratford 1 NW",
-        "lng": -90.08987,
-        "lat": 44.8175,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 1.0
-      },
-      {
-        "name": "Babcock 0.6 W",
-        "lng": -90.12315,
-        "lat": 44.3012,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 1.0
-      },
-      {
-        "name": "Marshfield 6.5 S",
-        "lng": -90.18387,
-        "lat": 44.57003,
-        "date": "2026-12-25",
-        "depth_in": 1.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Phillips 1.3 S",
-        "lng": -90.39543,
-        "lat": 45.67677,
-        "date": "2026-12-25",
-        "depth_in": 3.0,
-        "new_snow_in": 0.5
-      },
-      {
-        "name": "Phillips 0.4 SSW",
-        "lng": -90.402,
-        "lat": 45.69086,
-        "date": "2026-12-24",
-        "depth_in": 4.0,
-        "new_snow_in": 3.3
-      },
-      {
-        "name": "Medford 0.8 ENE",
-        "lng": -90.3335,
-        "lat": 45.14421,
-        "date": "2026-12-25",
-        "depth_in": 4.0,
-        "new_snow_in": 0.9
-      },
-      {
-        "name": "Brantwood 2.5 S",
-        "lng": -90.10474,
-        "lat": 45.5273,
-        "date": "2026-12-25",
-        "depth_in": 4.0,
-        "new_snow_in": 1.0
-      },
-      {
-        "name": "Westboro 0.1 NW",
-        "lng": -90.29713,
-        "lat": 45.3561,
-        "date": "2026-12-24",
-        "depth_in": 3.0,
-        "new_snow_in": 3.0
-      },
-      {
-        "name": "Appleton",
-        "lng": -88.43772,
-        "lat": 44.27703,
-        "date": "2026-12-25",
-        "depth_in": 1.0,
-        "new_snow_in": 0.4
-      },
-      {
-        "name": "Neenah 1.1 ENE",
-        "lng": -88.4513,
-        "lat": 44.1737,
-        "date": "2026-12-25",
-        "depth_in": 1.0,
-        "new_snow_in": 0.5
-      },
-      {
-        "name": "Valders 3.3 WSW",
-        "lng": -87.94202,
-        "lat": 44.03991,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Menasha 0.3 W",
-        "lng": -88.44197,
-        "lat": 44.21087,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": 0.1
-      },
-      {
-        "name": "Appleton 3.0 ESE",
-        "lng": -88.3437,
-        "lat": 44.2452,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.2
-      },
-      {
-        "name": "Neenah 0.8 SE",
-        "lng": -88.46184,
-        "lat": 44.16142,
-        "date": "2026-12-25",
-        "depth_in": 1.0,
-        "new_snow_in": null
-      },
-      {
-        "name": "Suring",
-        "lng": -88.3786,
-        "lat": 44.9958,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay Wfo",
-        "lng": -88.11205,
-        "lat": 44.49824,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.1
-      },
-      {
-        "name": "Green Bay A S Intl Airport",
-        "lng": -88.1371,
-        "lat": 44.47958,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": 0.3
-      },
-      {
-        "name": "Shiocton",
-        "lng": -88.58385,
-        "lat": 44.43887,
-        "date": "2026-12-25",
-        "depth_in": 1.0,
-        "new_snow_in": 0.2
-      },
-      {
-        "name": "Green Bay 3.8 SSE",
-        "lng": -87.97353,
-        "lat": 44.46772,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Pulaski 3.7 W",
-        "lng": -88.31156,
-        "lat": 44.6678,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": null
-      },
-      {
-        "name": "Wrightstown 0.4 ENE",
-        "lng": -88.16669,
-        "lat": 44.32735,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Howard 1.7 SSW",
-        "lng": -88.09457,
-        "lat": 44.5518,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
         "new_snow_in": 0.2
       },
       {
@@ -1678,22 +1254,6 @@
         "date": "2026-12-25",
         "depth_in": 1.0,
         "new_snow_in": 0.1
-      },
-      {
-        "name": "New London 4.1 N",
-        "lng": -88.72876,
-        "lat": 44.45298,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": 0.5
-      },
-      {
-        "name": "Birnamwood 5.9 ENE",
-        "lng": -89.09222,
-        "lat": 44.95139,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": null
       },
       {
         "name": "Amherst 2.6 SSE",
@@ -1728,14 +1288,6 @@
         "new_snow_in": 0.8
       },
       {
-        "name": "Eagle River",
-        "lng": -89.2563,
-        "lat": 45.9169,
-        "date": "2026-12-24",
-        "depth_in": 2.0,
-        "new_snow_in": 2.1
-      },
-      {
         "name": "Chilton",
         "lng": -88.14683,
         "lat": 44.03279,
@@ -1755,78 +1307,6 @@
         "name": "Brillion",
         "lng": -88.0802,
         "lat": 44.1613,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay 4.9 SSW",
-        "lng": -88.02725,
-        "lat": 44.45564,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": 0.3
-      },
-      {
-        "name": "Green Bay 2.3 E",
-        "lng": -87.9423,
-        "lat": 44.51993,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Mountain 1.1 SW",
-        "lng": -88.48989,
-        "lat": 45.17239,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": 0.4
-      },
-      {
-        "name": "Florence 5.6 ESE",
-        "lng": -88.14151,
-        "lat": 45.8937,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Iron Mountain 1.1 W",
-        "lng": -88.08416,
-        "lat": 45.82719,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.2
-      },
-      {
-        "name": "Niagara 5.1 SE",
-        "lng": -87.91679,
-        "lat": 45.73565,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Aurora 0.7 E",
-        "lng": -88.08582,
-        "lat": 45.78401,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.1
-      },
-      {
-        "name": "Kingsford 1.4 SE",
-        "lng": -88.07603,
-        "lat": 45.79613,
-        "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.1
-      },
-      {
-        "name": "Denmark Wwtp",
-        "lng": -87.812,
-        "lat": 44.3514,
         "date": "2026-12-25",
         "depth_in": 0.0,
         "new_snow_in": 0.0
@@ -1864,28 +1344,12 @@
         "new_snow_in": 0.5
       },
       {
-        "name": "Rhinelander Oneida County Airport",
-        "lng": -89.4824,
-        "lat": 45.63143,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 1.5
-      },
-      {
         "name": "Rice Reservoir Tomahawk-2",
         "lng": -89.7322,
         "lat": 45.5377,
         "date": "2026-12-25",
         "depth_in": 2.0,
         "new_snow_in": 0.3
-      },
-      {
-        "name": "Rhinelander Wjfw Tv-12",
-        "lng": -89.41,
-        "lat": 45.6222,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 1.5
       },
       {
         "name": "Merrill 7.0 W",
@@ -1944,52 +1408,12 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Wild Rose 0.5 E",
-        "lng": -89.23812,
-        "lat": 44.17765,
-        "date": "2026-12-24",
-        "depth_in": 2.0,
-        "new_snow_in": 2.1
-      },
-      {
-        "name": "Green Lake 0.8 E",
-        "lng": -88.94067,
-        "lat": 43.84369,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 1.0
-      },
-      {
-        "name": "Eldorado 2.3 S",
-        "lng": -88.6164,
-        "lat": 43.79184,
-        "date": "2026-12-24",
-        "depth_in": 0.0,
-        "new_snow_in": 0.2
-      },
-      {
-        "name": "Ripon",
-        "lng": -88.8426,
-        "lat": 43.8334,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 0.8
-      },
-      {
         "name": "Butternut 5.9 SW",
         "lng": -90.5975,
         "lat": 45.96501,
         "date": "2026-12-25",
         "depth_in": 6.0,
         "new_snow_in": 2.2
-      },
-      {
-        "name": "Phillips 4.8 NW",
-        "lng": -90.47136,
-        "lat": 45.74148,
-        "date": "2026-12-24",
-        "depth_in": 3.0,
-        "new_snow_in": 3.0
       },
       {
         "name": "Montello Wwtp",
@@ -2020,14 +1444,6 @@
         "lng": -89.84798,
         "lat": 44.20534,
         "date": "2026-12-25",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Oxford 4.0 W",
-        "lng": -89.64166,
-        "lat": 43.78639,
-        "date": "2026-12-24",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -2072,22 +1488,6 @@
         "new_snow_in": 0.8
       },
       {
-        "name": "Wausau Asos",
-        "lng": -89.62528,
-        "lat": 44.9275,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 0.6
-      },
-      {
-        "name": "Wausau Wsaw Tv",
-        "lng": -89.6222,
-        "lat": 44.9464,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 0.6
-      },
-      {
         "name": "Schofield 3.3 E",
         "lng": -89.54472,
         "lat": 44.91806,
@@ -2102,14 +1502,6 @@
         "date": "2026-12-25",
         "depth_in": 1.0,
         "new_snow_in": 0.3
-      },
-      {
-        "name": "Wausau 5.4 SSW",
-        "lng": -89.69407,
-        "lat": 44.8916,
-        "date": "2026-12-24",
-        "depth_in": 1.0,
-        "new_snow_in": 1.2
       },
       {
         "name": "Wausau 2.4 W",
@@ -2134,6 +1526,366 @@
         "date": "2026-12-25",
         "depth_in": 1.0,
         "new_snow_in": 0.2
+      },
+      {
+        "name": "Green Bay 2.3 E",
+        "lng": -87.9423,
+        "lat": 44.51993,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Shawano 6.8 NE",
+        "lng": -88.49942,
+        "lat": 44.8513,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": null
+      },
+      {
+        "name": "Mountain 1.1 SW",
+        "lng": -88.48989,
+        "lat": 45.17239,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Florence 5.6 ESE",
+        "lng": -88.14151,
+        "lat": 45.8937,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Iron Mountain 1.1 W",
+        "lng": -88.08416,
+        "lat": 45.82719,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.2
+      },
+      {
+        "name": "Niagara 5.1 SE",
+        "lng": -87.91679,
+        "lat": 45.73565,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Aurora 0.7 E",
+        "lng": -88.08582,
+        "lat": 45.78401,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.1
+      },
+      {
+        "name": "Kingsford 1.4 SE",
+        "lng": -88.07603,
+        "lat": 45.79613,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.1
+      },
+      {
+        "name": "Denmark Wwtp",
+        "lng": -87.812,
+        "lat": 44.3514,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Winona Dam 5 A",
+        "lng": -91.6703,
+        "lat": 44.0876,
+        "date": "2026-12-25",
+        "depth_in": 3.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Trempealeau Dam 6",
+        "lng": -91.4378,
+        "lat": 43.9994,
+        "date": "2026-12-25",
+        "depth_in": 1.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Hokah 4NW",
+        "lng": -91.42694,
+        "lat": 43.79529,
+        "date": "2026-12-25",
+        "depth_in": 1.0,
+        "new_snow_in": 0.5
+      },
+      {
+        "name": "Chippewa Falls",
+        "lng": -91.4081,
+        "lat": 44.9277,
+        "date": "2026-12-25",
+        "depth_in": 6.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Altoona 0.4 SW",
+        "lng": -91.44819,
+        "lat": 44.80128,
+        "date": "2026-12-25",
+        "depth_in": 6.0,
+        "new_snow_in": 0.2
+      },
+      {
+        "name": "Eau Claire 3.7 S",
+        "lng": -91.49899,
+        "lat": 44.76858,
+        "date": "2026-12-25",
+        "depth_in": 7.0,
+        "new_snow_in": 0.1
+      },
+      {
+        "name": "Eau Claire 1.0 SW",
+        "lng": -91.50579,
+        "lat": 44.80993,
+        "date": "2026-12-25",
+        "depth_in": 6.0,
+        "new_snow_in": 0.4
+      },
+      {
+        "name": "Bloomer",
+        "lng": -91.48664,
+        "lat": 45.09084,
+        "date": "2026-12-25",
+        "depth_in": 8.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Chetek 2.0 SE",
+        "lng": -91.62475,
+        "lat": 45.29427,
+        "date": "2026-12-25",
+        "depth_in": 6.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Couderay 7 W",
+        "lng": -91.4594,
+        "lat": 45.8003,
+        "date": "2026-12-25",
+        "depth_in": 10.0,
+        "new_snow_in": 0.1
+      },
+      {
+        "name": "Hayward Ranger Sta",
+        "lng": -91.5074,
+        "lat": 46.0002,
+        "date": "2026-12-25",
+        "depth_in": 9.0,
+        "new_snow_in": 0.4
+      },
+      {
+        "name": "Stone Lake 2.0 NW",
+        "lng": -91.57713,
+        "lat": 45.8596,
+        "date": "2026-12-25",
+        "depth_in": 8.0,
+        "new_snow_in": 1.7
+      },
+      {
+        "name": "Sarona 4.5 NNE",
+        "lng": -91.7689,
+        "lat": 45.7703,
+        "date": "2026-12-25",
+        "depth_in": 10.0,
+        "new_snow_in": 0.4
+      },
+      {
+        "name": "Sarona 6.8 ENE",
+        "lng": -91.67867,
+        "lat": 45.75095,
+        "date": "2026-12-25",
+        "depth_in": 10.0,
+        "new_snow_in": 1.5
+      },
+      {
+        "name": "Hayward 4.4 SSE",
+        "lng": -91.43826,
+        "lat": 45.95322,
+        "date": "2026-12-25",
+        "depth_in": 10.0,
+        "new_snow_in": 2.2
+      },
+      {
+        "name": "Appleton",
+        "lng": -88.43772,
+        "lat": 44.27703,
+        "date": "2026-12-25",
+        "depth_in": 1.0,
+        "new_snow_in": 0.4
+      },
+      {
+        "name": "Neenah 1.1 ENE",
+        "lng": -88.4513,
+        "lat": 44.1737,
+        "date": "2026-12-25",
+        "depth_in": 1.0,
+        "new_snow_in": 0.5
+      },
+      {
+        "name": "Valders 3.3 WSW",
+        "lng": -87.94202,
+        "lat": 44.03991,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Appleton 3.0 ESE",
+        "lng": -88.3437,
+        "lat": 44.2452,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.2
+      },
+      {
+        "name": "Neenah 0.8 SE",
+        "lng": -88.46184,
+        "lat": 44.16142,
+        "date": "2026-12-25",
+        "depth_in": 1.0,
+        "new_snow_in": null
+      },
+      {
+        "name": "Suring",
+        "lng": -88.3786,
+        "lat": 44.9958,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Green Bay Wfo",
+        "lng": -88.11205,
+        "lat": 44.49824,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.1
+      },
+      {
+        "name": "Shiocton",
+        "lng": -88.58385,
+        "lat": 44.43887,
+        "date": "2026-12-25",
+        "depth_in": 1.0,
+        "new_snow_in": 0.2
+      },
+      {
+        "name": "Green Bay 3.8 SSE",
+        "lng": -87.97353,
+        "lat": 44.46772,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Pulaski 3.7 W",
+        "lng": -88.31156,
+        "lat": 44.6678,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": null
+      },
+      {
+        "name": "Wrightstown 0.4 ENE",
+        "lng": -88.16669,
+        "lat": 44.32735,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Howard 1.7 SSW",
+        "lng": -88.09457,
+        "lat": 44.5518,
+        "date": "2026-12-25",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Jim Falls 3NW",
+        "lng": -91.33133,
+        "lat": 45.08272,
+        "date": "2026-12-25",
+        "depth_in": 7.0,
+        "new_snow_in": 0.1
+      },
+      {
+        "name": "Ladysmith 2.8 WNW",
+        "lng": -91.1468,
+        "lat": 45.4818,
+        "date": "2026-12-25",
+        "depth_in": 6.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Clam Lake 4W",
+        "lng": -90.9808,
+        "lat": 46.1694,
+        "date": "2026-12-25",
+        "depth_in": 8.0,
+        "new_snow_in": 1.7
+      },
+      {
+        "name": "Hayward 9.2 NNE",
+        "lng": -91.40497,
+        "lat": 46.13255,
+        "date": "2026-12-25",
+        "depth_in": 10.0,
+        "new_snow_in": 2.7
+      },
+      {
+        "name": "Hayward 9.7 NE",
+        "lng": -91.3537,
+        "lat": 46.1203,
+        "date": "2026-12-25",
+        "depth_in": 8.0,
+        "new_snow_in": 2.5
+      },
+      {
+        "name": "Marshfield 6.5 S",
+        "lng": -90.18387,
+        "lat": 44.57003,
+        "date": "2026-12-25",
+        "depth_in": 1.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Phillips 1.3 S",
+        "lng": -90.39543,
+        "lat": 45.67677,
+        "date": "2026-12-25",
+        "depth_in": 3.0,
+        "new_snow_in": 0.5
+      },
+      {
+        "name": "Medford 0.8 ENE",
+        "lng": -90.3335,
+        "lat": 45.14421,
+        "date": "2026-12-25",
+        "depth_in": 4.0,
+        "new_snow_in": 0.9
+      },
+      {
+        "name": "Brantwood 2.5 S",
+        "lng": -90.10474,
+        "lat": 45.5273,
+        "date": "2026-12-25",
+        "depth_in": 4.0,
+        "new_snow_in": 1.0
       }
     ]
   },
@@ -2143,8 +1895,8 @@
     "forecast_temp_f": 36,
     "forecast_wind_mph": 8.0,
     "forecast_precip_chance": 0,
-    "daylight_remaining_minutes": 0,
-    "snow_depth_in": 1.0,
+    "daylight_remaining_minutes": 842,
+    "snow_depth_in": 2.0,
     "active_closure_ids": []
   },
   "weekend": {
@@ -2172,7 +1924,7 @@
       "forecast_wind_mph": 8.0,
       "forecast_precip_chance": 0,
       "daylight_remaining_minutes": 515,
-      "snow_depth_in": 1.0,
+      "snow_depth_in": 2.0,
       "active_closure_ids": []
     }
   }

@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-26T01:58:15.937458+00:00",
+  "computed_at": "2026-12-26T08:13:36.759323+00:00",
   "day": "Saturday",
   "date": "2026-12-26",
   "forecast": {
@@ -15,9 +15,29 @@
   },
   "forecast_precip_in": 0.0,
   "forecast_snow_in": 0.0,
-  "snow_note": "About 1 in. of snow on the ground in Wausau.",
+  "snow_note": "About 2 in. of snow on the ground in Wausau.",
   "rain_forecast_through": "2026-12-26T18:00:00+00:00",
   "picks": [
+    {
+      "trail_id": "osmway-championship-trail",
+      "name": "Championship Trail",
+      "score": 91.3,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 2392.7,
+      "drive_minutes_from_wausau": 61,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Good winter trail (4 in. of snow)"
+    },
+    {
+      "trail_id": "osmway-wintergreen-loop-b",
+      "name": "Wintergreen Loop B",
+      "score": 91.3,
+      "band": "Good",
+      "band_color": "#2f7d4f",
+      "length_m": 2281.3,
+      "drive_minutes_from_wausau": 114,
+      "why": "Trail should be dry \u00b7 Sheltered from weather \u00b7 Good winter trail (6 in. of snow)"
+    },
     {
       "trail_id": "osmway-a-loop",
       "name": "A Loop",
@@ -46,26 +66,6 @@
       "band_color": "#2f7d4f",
       "length_m": 2068.7,
       "drive_minutes_from_wausau": 7,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
-      "trail_id": "osmway-lost-40",
-      "name": "Lost 40",
-      "score": 86.8,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 2559.3,
-      "drive_minutes_from_wausau": 20,
-      "why": "Trail should be dry \u00b7 Sheltered from weather"
-    },
-    {
-      "trail_id": "osmway-kalinke-to-doering",
-      "name": "Kalinke to Doering",
-      "score": 86.8,
-      "band": "Good",
-      "band_color": "#2f7d4f",
-      "length_m": 3314.7,
-      "drive_minutes_from_wausau": 25,
       "why": "Trail should be dry \u00b7 Sheltered from weather"
     }
   ]
