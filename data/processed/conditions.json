@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T21:46:02.525118+00:00",
+  "fetched_at": "2026-12-28T01:52:49.860336+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -18,23 +18,12 @@
   "forecast": {
     "periods": [
       {
-        "name": "This Afternoon",
-        "start_time": "2026-12-27T15:00:00-06:00",
-        "end_time": "2026-12-27T18:00:00-06:00",
-        "is_daytime": true,
-        "temp_f": 37,
-        "wind_mph_low": 2.0,
-        "wind_mph_high": 2.0,
-        "precip_chance": 0,
-        "short_forecast": "Sunny"
-      },
-      {
         "name": "Tonight",
-        "start_time": "2026-12-27T18:00:00-06:00",
+        "start_time": "2026-12-27T19:00:00-06:00",
         "end_time": "2026-12-28T06:00:00-06:00",
         "is_daytime": false,
         "temp_f": 20,
-        "wind_mph_low": 0.0,
+        "wind_mph_low": 3.0,
         "wind_mph_high": 3.0,
         "precip_chance": 0,
         "short_forecast": "Patchy Fog then Mostly Cloudy"
@@ -60,1107 +49,1118 @@
         "wind_mph_high": 5.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
+      },
+      {
+        "name": "Tuesday",
+        "start_time": "2026-12-29T06:00:00-06:00",
+        "end_time": "2026-12-29T18:00:00-06:00",
+        "is_daytime": true,
+        "temp_f": 36,
+        "wind_mph_low": 1.0,
+        "wind_mph_high": 1.0,
+        "precip_chance": 0,
+        "short_forecast": "Partly Sunny"
       }
     ],
     "areas": {
       "177,-357": {
         "place": "Chain O' Lakes",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
+          "temp_f": 37,
+          "wind_mph_low": 0.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Areas Of Fog then Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 41,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 9.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "177,-359": {
         "place": "Port Edwards",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
+          "temp_f": 38,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 41,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "178,-356": {
         "place": "Manawa",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
+          "temp_f": 37,
+          "wind_mph_low": 0.0,
+          "wind_mph_high": 5.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Areas Of Fog then Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
+          "temp_f": 41,
           "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 8.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "178,-357": {
         "place": "Nelsonville",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
+          "temp_f": 36,
           "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Areas Of Fog then Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 40,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 9.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "178,-358": {
         "place": "Stevens Point",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
+          "temp_f": 37,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 40,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "178,-359": {
         "place": "Wisconsin Rapids",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
+          "temp_f": 37,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 41,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "178,-360": {
         "place": "Arpin",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
+          "temp_f": 36,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 39,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 13.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "178,-361": {
         "place": "Pittsville",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
+          "temp_f": 38,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 8.0,
+          "precip_chance": 1,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 41,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "178,-362": {
         "place": "Neillsville",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
+          "temp_f": 37,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
+          "precip_chance": 8,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
+          "temp_f": 40,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 6,
+          "short_forecast": "Partly Sunny"
         }
       },
       "178,-363": {
         "place": "Hatfield",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 42,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
+          "temp_f": 38,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 8,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 42,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Sunny"
+          "temp_f": 41,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 7.0,
+          "precip_chance": 7,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "179,-355": {
         "place": "Leopolis",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
+          "temp_f": 37,
+          "wind_mph_low": 0.0,
+          "wind_mph_high": 5.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 40,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_low": 1.0,
+          "wind_mph_high": 7.0,
+          "precip_chance": 6,
+          "short_forecast": "Partly Sunny"
         }
       },
       "179,-357": {
         "place": "Elderon",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
+          "temp_f": 36,
+          "wind_mph_low": 1.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 39,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 9.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "179,-359": {
         "place": "Mosinee",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
+          "temp_f": 36,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 39,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "179,-360": {
         "place": "Fenwood",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
+          "temp_f": 35,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 9.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "179,-361": {
         "place": "Marshfield",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
+          "temp_f": 36,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 9.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 38,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 12.0,
+          "precip_chance": 5,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "180,-356": {
         "place": "Antigo",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 33,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 1,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 36,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 9.0,
+          "precip_chance": 6,
+          "short_forecast": "Partly Sunny"
         }
       },
       "180,-357": {
         "place": "Aniwa",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 34,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 1,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 37,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 9.0,
+          "precip_chance": 6,
+          "short_forecast": "Partly Sunny"
         }
       },
       "180,-358": {
         "place": "Hatley",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
+          "temp_f": 35,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 38,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 6,
+          "short_forecast": "Partly Sunny"
         }
       },
       "180,-359": {
         "place": "Rib Mountain",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
+          "temp_f": 36,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 38,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "180,-364": {
         "place": "Stanley",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog"
+          "temp_f": 34,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 9,
+          "short_forecast": "Patchy Fog then Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog"
+          "temp_f": 38,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 6,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-355": {
         "place": "White Lake",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
+          "temp_f": 34,
+          "wind_mph_low": 0.0,
+          "wind_mph_high": 6.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
+          "temp_f": 36,
           "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 6.0,
+          "precip_chance": 6,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-356": {
         "place": "Post Lake",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 34,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 7.0,
+          "precip_chance": 1,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 36,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-357": {
         "place": "Summit Lake",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
+          "temp_f": 34,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 35,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 9.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-358": {
         "place": "Merrill",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
+          "temp_f": 34,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 8.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-359": {
         "place": "Merrill",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
+          "temp_f": 34,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 36,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-360": {
         "place": "Rib Lake",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
+          "temp_f": 35,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 36,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-361": {
         "place": "Rib Lake",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 34,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
+          "precip_chance": 1,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 36,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-362": {
         "place": "Whittlesey",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 35,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 7.0,
+          "precip_chance": 6,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 37,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "181,-363": {
         "place": "Gilman",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 7,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 1.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 37,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 9.0,
+          "precip_chance": 6,
+          "short_forecast": "Partly Sunny"
         }
       },
       "182,-354": {
         "place": "Wabeno",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
+          "temp_f": 34,
+          "wind_mph_low": 1.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 41,
+          "temp_f": 36,
           "wind_mph_low": 2.0,
-          "wind_mph_high": 2.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 6.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "182,-355": {
         "place": "Crandon",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
+          "temp_f": 34,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
+          "temp_f": 35,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 7.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "182,-356": {
         "place": "Crandon",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 34,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 35,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 7.0,
+          "precip_chance": 4,
+          "short_forecast": "Partly Sunny"
         }
       },
       "182,-357": {
         "place": "Elcho",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
+          "temp_f": 34,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 35,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 4,
+          "short_forecast": "Partly Sunny"
         }
       },
       "182,-358": {
         "place": "Tomahawk",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
+          "temp_f": 34,
           "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
+          "temp_f": 36,
           "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 9.0,
+          "precip_chance": 4,
+          "short_forecast": "Partly Sunny"
         }
       },
       "182,-361": {
         "place": "Ogema",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 34,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 5,
+          "short_forecast": "Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 40,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 36,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 4,
+          "short_forecast": "Partly Sunny"
         }
       },
       "183,-356": {
         "place": "Three Lakes",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
+          "temp_f": 35,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
-          "wind_mph_low": 6.0,
+          "temp_f": 35,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "precip_chance": 3,
+          "short_forecast": "Partly Sunny"
         }
       },
       "183,-357": {
         "place": "Rhinelander",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
+          "temp_f": 35,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 36,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 7.0,
+          "precip_chance": 3,
+          "short_forecast": "Partly Sunny"
         }
       },
       "183,-359": {
         "place": "Lake Tomahawk",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
+          "temp_f": 34,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 9.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 3.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 35,
+          "wind_mph_low": 8.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 3,
+          "short_forecast": "Partly Sunny"
         }
       },
       "183,-360": {
         "place": "Lac du Flambeau",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
+          "temp_f": 34,
           "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
+          "wind_mph_high": 9.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 5.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 35,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 8.0,
+          "precip_chance": 2,
+          "short_forecast": "Partly Sunny"
         }
       },
       "183,-361": {
         "place": "Park Falls",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 35,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 4,
+          "short_forecast": "Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
+          "temp_f": 36,
           "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "wind_mph_high": 5.0,
+          "precip_chance": 2,
+          "short_forecast": "Partly Sunny"
         }
       },
       "183,-364": {
         "place": "Winter",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog"
+          "temp_f": 35,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 11,
+          "short_forecast": "Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
+          "temp_f": 37,
           "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog"
+          "wind_mph_high": 5.0,
+          "precip_chance": 5,
+          "short_forecast": "Partly Sunny"
         }
       },
       "184,-356": {
         "place": "Three Lakes",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 6.0,
+          "temp_f": 36,
+          "wind_mph_low": 2.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 6.0,
+          "temp_f": 35,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "precip_chance": 2,
+          "short_forecast": "Partly Sunny"
         }
       },
       "184,-360": {
         "place": "Lac du Flambeau",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 34,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 3,
+          "short_forecast": "Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 39,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 35,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 2,
+          "short_forecast": "Partly Sunny"
         }
       },
       "184,-361": {
         "place": "Park Falls",
         "today": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Monday",
+          "start_time": "2026-12-28T06:00:00-06:00",
+          "end_time": "2026-12-28T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 35,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 4,
+          "short_forecast": "Cloudy"
         },
         "weekend": {
-          "name": "This Afternoon",
-          "start_time": "2026-12-27T15:00:00-06:00",
-          "end_time": "2026-12-27T18:00:00-06:00",
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 0.0,
-          "wind_mph_high": 0.0,
-          "precip_chance": 0,
-          "short_forecast": "Sunny"
+          "temp_f": 36,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 5.0,
+          "precip_chance": 2,
+          "short_forecast": "Partly Sunny"
         }
       }
     }
@@ -1176,67 +1176,59 @@
     },
     "stations": [
       {
-        "name": "Shawano 6.8 NE",
-        "lng": -88.49942,
-        "lat": 44.8513,
+        "name": "Jim Falls 3NW",
+        "lng": -91.33133,
+        "lat": 45.08272,
+        "date": "2026-12-27",
+        "depth_in": 6.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Ladysmith 2.8 WNW",
+        "lng": -91.1468,
+        "lat": 45.4818,
+        "date": "2026-12-27",
+        "depth_in": 6.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Clam Lake 4W",
+        "lng": -90.9808,
+        "lat": 46.1694,
+        "date": "2026-12-27",
+        "depth_in": 7.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Hayward 9.2 NNE",
+        "lng": -91.40497,
+        "lat": 46.13255,
+        "date": "2026-12-27",
+        "depth_in": 8.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Mauston 1 SE",
+        "lng": -90.0597,
+        "lat": 43.7899,
         "date": "2026-12-26",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Mountain 1.1 SW",
-        "lng": -88.48989,
-        "lat": 45.17239,
+        "name": "Phillips 1.3 S",
+        "lng": -90.39543,
+        "lat": 45.67677,
         "date": "2026-12-27",
-        "depth_in": 0.0,
+        "depth_in": 3.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Florence 5.6 ESE",
-        "lng": -88.14151,
-        "lat": 45.8937,
+        "name": "Medford 0.8 ENE",
+        "lng": -90.3335,
+        "lat": 45.14421,
         "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Iron Mountain 1.1 W",
-        "lng": -88.08416,
-        "lat": 45.82719,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Niagara 5.1 SE",
-        "lng": -87.91679,
-        "lat": 45.73565,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Aurora 0.7 E",
-        "lng": -88.08582,
-        "lat": 45.78401,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Kingsford 1.4 SE",
-        "lng": -88.07603,
-        "lat": 45.79613,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Denmark Wwtp",
-        "lng": -87.812,
-        "lat": 44.3514,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
+        "depth_in": 3.0,
         "new_snow_in": 0.0
       },
       {
@@ -1323,102 +1315,6 @@
         "name": "La Crescent 4.0 NNW",
         "lng": -91.34025,
         "lat": 43.87973,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Appleton",
-        "lng": -88.43772,
-        "lat": 44.27703,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Neenah 1.1 ENE",
-        "lng": -88.4513,
-        "lat": 44.1737,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Valders 3.3 WSW",
-        "lng": -87.94202,
-        "lat": 44.03991,
-        "date": "2026-12-26",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Appleton 3.0 ESE",
-        "lng": -88.3437,
-        "lat": 44.2452,
-        "date": "2026-12-26",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Neenah 0.8 SE",
-        "lng": -88.46184,
-        "lat": 44.16142,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay Wfo",
-        "lng": -88.11205,
-        "lat": 44.49824,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay A S Intl Airport",
-        "lng": -88.1371,
-        "lat": 44.47958,
-        "date": "2026-12-26",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Shiocton",
-        "lng": -88.58385,
-        "lat": 44.43887,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay 3.8 SSE",
-        "lng": -87.97353,
-        "lat": 44.46772,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Pulaski 3.7 W",
-        "lng": -88.31156,
-        "lat": 44.6678,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Wrightstown 0.4 ENE",
-        "lng": -88.16669,
-        "lat": 44.32735,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Howard 1.7 SSW",
-        "lng": -88.09457,
-        "lat": 44.5518,
         "date": "2026-12-27",
         "depth_in": 0.0,
         "new_snow_in": 0.0
@@ -1544,59 +1440,131 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Jim Falls 3NW",
-        "lng": -91.33133,
-        "lat": 45.08272,
+        "name": "Wausau 7.8 ENE",
+        "lng": -89.49259,
+        "lat": 44.99757,
         "date": "2026-12-27",
-        "depth_in": 6.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Ladysmith 2.8 WNW",
-        "lng": -91.1468,
-        "lat": 45.4818,
-        "date": "2026-12-27",
-        "depth_in": 6.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Clam Lake 4W",
-        "lng": -90.9808,
-        "lat": 46.1694,
-        "date": "2026-12-27",
-        "depth_in": 7.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Hayward 9.2 NNE",
-        "lng": -91.40497,
-        "lat": 46.13255,
-        "date": "2026-12-27",
-        "depth_in": 8.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Mauston 1 SE",
-        "lng": -90.0597,
-        "lat": 43.7899,
-        "date": "2026-12-26",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Phillips 1.3 S",
-        "lng": -90.39543,
-        "lat": 45.67677,
+        "name": "Wausau 1.6 ENE",
+        "lng": -89.61594,
+        "lat": 44.97329,
+        "date": "2026-12-27",
+        "depth_in": 1.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Merrill",
+        "lng": -89.66154,
+        "lat": 45.17849,
+        "date": "2026-12-27",
+        "depth_in": 1.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Rhinelander",
+        "lng": -89.45081,
+        "lat": 45.59852,
+        "date": "2026-12-27",
+        "depth_in": 2.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Rhinelander Oneida County Airport",
+        "lng": -89.4824,
+        "lat": 45.63143,
+        "date": "2026-12-26",
+        "depth_in": 1.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Rice Reservoir Tomahawk-2",
+        "lng": -89.7322,
+        "lat": 45.5377,
+        "date": "2026-12-27",
+        "depth_in": 2.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Rhinelander Wjfw Tv-12",
+        "lng": -89.41,
+        "lat": 45.6222,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Merrill 7.0 W",
+        "lng": -89.84818,
+        "lat": 45.17746,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Minocqua",
+        "lng": -89.7322,
+        "lat": 45.8865,
+        "date": "2026-12-27",
+        "depth_in": 4.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Rest Lake",
+        "lng": -89.8772,
+        "lat": 46.1222,
+        "date": "2026-12-27",
+        "depth_in": 3.0,
+        "new_snow_in": null
+      },
+      {
+        "name": "Rhinelander 5.2 N",
+        "lng": -89.42151,
+        "lat": 45.71388,
+        "date": "2026-12-27",
+        "depth_in": 1.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Land O' Lakes 11.7 W",
+        "lng": -89.45787,
+        "lat": 46.19023,
         "date": "2026-12-27",
         "depth_in": 3.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Medford 0.8 ENE",
-        "lng": -90.3335,
-        "lat": 45.14421,
+        "name": "Omro 2.3 WSW",
+        "lng": -88.77975,
+        "lat": 44.02074,
         "date": "2026-12-27",
-        "depth_in": 3.0,
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Green Lake 0.8 E",
+        "lng": -88.94067,
+        "lat": 43.84369,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Eldorado 2.3 S",
+        "lng": -88.6164,
+        "lat": 43.79184,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Ripon",
+        "lng": -88.8426,
+        "lat": 43.8334,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
@@ -1696,129 +1664,161 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Wausau 7.8 ENE",
-        "lng": -89.49259,
-        "lat": 44.99757,
-        "date": "2026-12-27",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Wausau 1.6 ENE",
-        "lng": -89.61594,
-        "lat": 44.97329,
-        "date": "2026-12-27",
-        "depth_in": 1.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Merrill",
-        "lng": -89.66154,
-        "lat": 45.17849,
-        "date": "2026-12-27",
-        "depth_in": 1.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Rhinelander",
-        "lng": -89.45081,
-        "lat": 45.59852,
-        "date": "2026-12-27",
-        "depth_in": 2.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Rhinelander Oneida County Airport",
-        "lng": -89.4824,
-        "lat": 45.63143,
+        "name": "Shawano 6.8 NE",
+        "lng": -88.49942,
+        "lat": 44.8513,
         "date": "2026-12-26",
-        "depth_in": 1.0,
+        "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Rice Reservoir Tomahawk-2",
-        "lng": -89.7322,
-        "lat": 45.5377,
+        "name": "Mountain 1.1 SW",
+        "lng": -88.48989,
+        "lat": 45.17239,
         "date": "2026-12-27",
-        "depth_in": 2.0,
+        "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Rhinelander Wjfw Tv-12",
-        "lng": -89.41,
-        "lat": 45.6222,
+        "name": "Florence 5.6 ESE",
+        "lng": -88.14151,
+        "lat": 45.8937,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Iron Mountain 1.1 W",
+        "lng": -88.08416,
+        "lat": 45.82719,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Niagara 5.1 SE",
+        "lng": -87.91679,
+        "lat": 45.73565,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Aurora 0.7 E",
+        "lng": -88.08582,
+        "lat": 45.78401,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Kingsford 1.4 SE",
+        "lng": -88.07603,
+        "lat": 45.79613,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Denmark Wwtp",
+        "lng": -87.812,
+        "lat": 44.3514,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Appleton",
+        "lng": -88.43772,
+        "lat": 44.27703,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Neenah 1.1 ENE",
+        "lng": -88.4513,
+        "lat": 44.1737,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Valders 3.3 WSW",
+        "lng": -87.94202,
+        "lat": 44.03991,
         "date": "2026-12-26",
-        "depth_in": 1.0,
+        "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Merrill 7.0 W",
-        "lng": -89.84818,
-        "lat": 45.17746,
+        "name": "Appleton 3.0 ESE",
+        "lng": -88.3437,
+        "lat": 44.2452,
+        "date": "2026-12-26",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Neenah 0.8 SE",
+        "lng": -88.46184,
+        "lat": 44.16142,
         "date": "2026-12-27",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Minocqua",
-        "lng": -89.7322,
-        "lat": 45.8865,
-        "date": "2026-12-27",
-        "depth_in": 4.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Rest Lake",
-        "lng": -89.8772,
-        "lat": 46.1222,
-        "date": "2026-12-27",
-        "depth_in": 3.0,
-        "new_snow_in": null
-      },
-      {
-        "name": "Rhinelander 5.2 N",
-        "lng": -89.42151,
-        "lat": 45.71388,
-        "date": "2026-12-27",
-        "depth_in": 1.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Land O' Lakes 11.7 W",
-        "lng": -89.45787,
-        "lat": 46.19023,
-        "date": "2026-12-27",
-        "depth_in": 3.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Omro 2.3 WSW",
-        "lng": -88.77975,
-        "lat": 44.02074,
+        "name": "Green Bay Wfo",
+        "lng": -88.11205,
+        "lat": 44.49824,
         "date": "2026-12-27",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Green Lake 0.8 E",
-        "lng": -88.94067,
-        "lat": 43.84369,
+        "name": "Green Bay A S Intl Airport",
+        "lng": -88.1371,
+        "lat": 44.47958,
+        "date": "2026-12-26",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Shiocton",
+        "lng": -88.58385,
+        "lat": 44.43887,
         "date": "2026-12-27",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Eldorado 2.3 S",
-        "lng": -88.6164,
-        "lat": 43.79184,
+        "name": "Green Bay 3.8 SSE",
+        "lng": -87.97353,
+        "lat": 44.46772,
         "date": "2026-12-27",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
       {
-        "name": "Ripon",
-        "lng": -88.8426,
-        "lat": 43.8334,
+        "name": "Pulaski 3.7 W",
+        "lng": -88.31156,
+        "lat": 44.6678,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Wrightstown 0.4 ENE",
+        "lng": -88.16669,
+        "lat": 44.32735,
+        "date": "2026-12-27",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Howard 1.7 SSW",
+        "lng": -88.09457,
+        "lat": 44.5518,
         "date": "2026-12-27",
         "depth_in": 0.0,
         "new_snow_in": 0.0
@@ -1948,38 +1948,38 @@
   "scoring_context": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
-    "forecast_temp_f": 37,
-    "forecast_wind_mph": 2.0,
+    "forecast_temp_f": 36,
+    "forecast_wind_mph": 8.0,
     "forecast_precip_chance": 0,
-    "daylight_remaining_minutes": 30,
+    "daylight_remaining_minutes": 0,
     "snow_depth_in": 1.0,
     "active_closure_ids": []
   },
   "weekend": {
-    "day": "Sunday",
-    "date": "2026-12-27",
+    "day": "Saturday",
+    "date": "2027-01-02",
     "period": {
-      "name": "This Afternoon",
-      "start_time": "2026-12-27T15:00:00-06:00",
-      "end_time": "2026-12-27T18:00:00-06:00",
+      "name": "Saturday",
+      "start_time": "2027-01-02T06:00:00-06:00",
+      "end_time": "2027-01-02T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 37,
-      "wind_mph_low": 2.0,
-      "wind_mph_high": 2.0,
-      "precip_chance": 0,
-      "short_forecast": "Sunny"
+      "temp_f": 39,
+      "wind_mph_low": 5.0,
+      "wind_mph_high": 10.0,
+      "precip_chance": 5,
+      "short_forecast": "Partly Sunny"
     },
     "forecast_precip_in": 0.0,
     "forecast_snow_in": 0.0,
-    "rain_forecast_through": "2026-12-27T21:46:02.525118+00:00",
-    "as_of": "2026-12-27T21:46:02.525118+00:00",
+    "rain_forecast_through": "2026-12-31T00:00:00+00:00",
+    "as_of": "2027-01-02T12:00:00-06:00",
     "scoring_context": {
       "recent_precip_in_24h": 0.0,
       "recent_precip_in_72h": 0.0,
-      "forecast_temp_f": 37,
-      "forecast_wind_mph": 2.0,
-      "forecast_precip_chance": 0,
-      "daylight_remaining_minutes": 516,
+      "forecast_temp_f": 39,
+      "forecast_wind_mph": 10.0,
+      "forecast_precip_chance": 5,
+      "daylight_remaining_minutes": 520,
       "snow_depth_in": 1.0,
       "active_closure_ids": []
     }
