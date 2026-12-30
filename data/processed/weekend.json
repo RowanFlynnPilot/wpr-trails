@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-30T01:05:11.711021+00:00",
+  "computed_at": "2026-12-30T08:53:08.479507+00:00",
   "day": "Saturday",
   "date": "2027-01-02",
   "forecast": {
@@ -8,15 +8,15 @@
     "end_time": "2027-01-02T18:00:00-06:00",
     "is_daytime": true,
     "temp_f": 37,
-    "wind_mph_low": 6.0,
-    "wind_mph_high": 6.0,
+    "wind_mph_low": 3.0,
+    "wind_mph_high": 7.0,
     "precip_chance": 1,
     "short_forecast": "Partly Sunny"
   },
-  "forecast_precip_in": 0.02,
-  "forecast_snow_in": 0.1,
-  "snow_note": "No snow on the ground in Wausau.",
-  "rain_forecast_through": "2027-01-02T00:00:00+00:00",
+  "forecast_precip_in": 0.0,
+  "forecast_snow_in": 0.0,
+  "snow_note": "About 1 in. of snow on the ground in Wausau.",
+  "rain_forecast_through": "2027-01-02T12:00:00+00:00",
   "picks": [
     {
       "trail_id": "osm-turkey-vulture-trail",
@@ -31,7 +31,7 @@
     {
       "trail_id": "osmway-rock-the-wierzba",
       "name": "Rock the Wierzba",
-      "score": 86.7,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 2990.9,
@@ -41,7 +41,7 @@
     {
       "trail_id": "osm-big-eau-pleine-bridle-trail",
       "name": "Big Eau Pleine Bridle Trail",
-      "score": 86.6,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 12463.8,
@@ -51,7 +51,7 @@
     {
       "trail_id": "osmway-edgar-fenwood-trail",
       "name": "Edgar-Fenwood Trail",
-      "score": 86.6,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 15157.1,
@@ -61,7 +61,7 @@
     {
       "trail_id": "osmway-prairie-dells-loop",
       "name": "Prairie Dells Loop",
-      "score": 86.6,
+      "score": 86.8,
       "band": "Good",
       "band_color": "#2f7d4f",
       "length_m": 8199.6,
