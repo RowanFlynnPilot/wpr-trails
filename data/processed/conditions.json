@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T04:24:50.514331+00:00",
+  "fetched_at": "2027-01-02T11:53:32.327367+00:00",
   "location": {
     "name": "Wausau, WI",
     "lat": 44.9591,
@@ -18,13 +18,13 @@
   "forecast": {
     "periods": [
       {
-        "name": "Tonight",
-        "start_time": "2027-01-01T22:00:00-06:00",
+        "name": "Overnight",
+        "start_time": "2027-01-02T05:00:00-06:00",
         "end_time": "2027-01-02T06:00:00-06:00",
         "is_daytime": false,
-        "temp_f": 21,
-        "wind_mph_low": 5.0,
-        "wind_mph_high": 5.0,
+        "temp_f": 20,
+        "wind_mph_low": 3.0,
+        "wind_mph_high": 3.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
       },
@@ -33,8 +33,8 @@
         "start_time": "2027-01-02T06:00:00-06:00",
         "end_time": "2027-01-02T18:00:00-06:00",
         "is_daytime": true,
-        "temp_f": 36,
-        "wind_mph_low": 5.0,
+        "temp_f": 34,
+        "wind_mph_low": 3.0,
         "wind_mph_high": 10.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
@@ -59,7 +59,7 @@
         "wind_mph_low": 13.0,
         "wind_mph_high": 17.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       }
     ],
     "areas": {
@@ -70,8 +70,8 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 2.0,
+          "temp_f": 37,
+          "wind_mph_low": 0.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -81,8 +81,8 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 2.0,
+          "temp_f": 37,
+          "wind_mph_low": 0.0,
           "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -95,8 +95,8 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 3.0,
+          "temp_f": 35,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 9.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -106,8 +106,8 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 3.0,
+          "temp_f": 35,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 9.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -120,22 +120,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 8.0,
+          "temp_f": 37,
+          "wind_mph_low": 1.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 8.0,
+          "temp_f": 37,
+          "wind_mph_low": 1.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "178,-357": {
@@ -145,7 +145,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
+          "temp_f": 35,
           "wind_mph_low": 2.0,
           "wind_mph_high": 9.0,
           "precip_chance": 0,
@@ -156,7 +156,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
+          "temp_f": 35,
           "wind_mph_low": 2.0,
           "wind_mph_high": 9.0,
           "precip_chance": 0,
@@ -170,7 +170,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
+          "temp_f": 35,
           "wind_mph_low": 3.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
@@ -181,7 +181,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
+          "temp_f": 35,
           "wind_mph_low": 3.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
@@ -195,8 +195,8 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 3.0,
+          "temp_f": 35,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 9.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -206,8 +206,8 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 3.0,
+          "temp_f": 35,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 9.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -220,9 +220,9 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 13.0,
+          "temp_f": 34,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 12.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -231,9 +231,9 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 13.0,
+          "temp_f": 34,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 12.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -245,8 +245,8 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 5.0,
+          "temp_f": 36,
+          "wind_mph_low": 1.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -256,8 +256,8 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 38,
-          "wind_mph_low": 5.0,
+          "temp_f": 36,
+          "wind_mph_low": 1.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -271,8 +271,8 @@
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 37,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 12.0,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -282,8 +282,8 @@
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 37,
-          "wind_mph_low": 6.0,
-          "wind_mph_high": 12.0,
+          "wind_mph_low": 5.0,
+          "wind_mph_high": 10.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -297,7 +297,7 @@
           "is_daytime": true,
           "temp_f": 38,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         },
@@ -308,7 +308,7 @@
           "is_daytime": true,
           "temp_f": 38,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Mostly Sunny"
         }
@@ -320,10 +320,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 7.0,
-          "precip_chance": 0,
+          "temp_f": 36,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
+          "precip_chance": 1,
           "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
@@ -331,10 +331,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 37,
-          "wind_mph_low": 1.0,
-          "wind_mph_high": 7.0,
-          "precip_chance": 0,
+          "temp_f": 36,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
+          "precip_chance": 1,
           "short_forecast": "Mostly Cloudy"
         }
       },
@@ -345,7 +345,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 34,
           "wind_mph_low": 3.0,
           "wind_mph_high": 9.0,
           "precip_chance": 0,
@@ -356,7 +356,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 34,
           "wind_mph_low": 3.0,
           "wind_mph_high": 9.0,
           "precip_chance": 0,
@@ -370,22 +370,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 34,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "short_forecast": "Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 34,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "short_forecast": "Partly Sunny"
         }
       },
       "179,-360": {
@@ -395,32 +395,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 12.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
-        },
-        "weekend": {
-          "name": "Saturday",
-          "start_time": "2027-01-02T06:00:00-06:00",
-          "end_time": "2027-01-02T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 35,
-          "wind_mph_low": 5.0,
-          "wind_mph_high": 12.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
-        }
-      },
-      "179,-361": {
-        "place": "Marshfield",
-        "today": {
-          "name": "Saturday",
-          "start_time": "2027-01-02T06:00:00-06:00",
-          "end_time": "2027-01-02T18:00:00-06:00",
-          "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 33,
           "wind_mph_low": 6.0,
           "wind_mph_high": 12.0,
           "precip_chance": 0,
@@ -431,8 +406,33 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 33,
           "wind_mph_low": 6.0,
+          "wind_mph_high": 12.0,
+          "precip_chance": 0,
+          "short_forecast": "Partly Sunny"
+        }
+      },
+      "179,-361": {
+        "place": "Marshfield",
+        "today": {
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 34,
+          "wind_mph_low": 3.0,
+          "wind_mph_high": 12.0,
+          "precip_chance": 0,
+          "short_forecast": "Partly Sunny"
+        },
+        "weekend": {
+          "name": "Saturday",
+          "start_time": "2027-01-02T06:00:00-06:00",
+          "end_time": "2027-01-02T18:00:00-06:00",
+          "is_daytime": true,
+          "temp_f": 34,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 12.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
@@ -445,10 +445,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 3.0,
+          "temp_f": 32,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
@@ -456,10 +456,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 3.0,
+          "temp_f": 32,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
@@ -470,10 +470,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 3.0,
+          "temp_f": 33,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
@@ -481,10 +481,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 3.0,
+          "temp_f": 33,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Mostly Cloudy"
         }
       },
@@ -495,7 +495,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
@@ -506,7 +506,7 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
+          "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
@@ -521,10 +521,10 @@
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 5.0,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "short_forecast": "Patchy Fog then Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
@@ -532,10 +532,10 @@
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 35,
-          "wind_mph_low": 5.0,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 10.0,
           "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "short_forecast": "Patchy Fog then Partly Sunny"
         }
       },
       "180,-364": {
@@ -545,10 +545,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
+          "temp_f": 34,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 1,
+          "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
         "weekend": {
@@ -556,10 +556,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 35,
+          "temp_f": 34,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 1,
+          "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
       },
@@ -570,10 +570,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
+          "temp_f": 32,
           "wind_mph_low": 1.0,
           "wind_mph_high": 6.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
@@ -581,10 +581,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
+          "temp_f": 32,
           "wind_mph_low": 1.0,
           "wind_mph_high": 6.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Mostly Cloudy"
         }
       },
@@ -595,22 +595,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 2.0,
+          "temp_f": 31,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 2.0,
+          "temp_f": 31,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
       "181,-357": {
@@ -620,22 +620,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 3.0,
+          "temp_f": 31,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 3.0,
+          "temp_f": 31,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
       "181,-358": {
@@ -645,22 +645,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
+          "temp_f": 32,
           "wind_mph_low": 3.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog then Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
+          "temp_f": 32,
           "wind_mph_low": 3.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog then Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Mostly Cloudy"
         }
       },
       "181,-359": {
@@ -670,22 +670,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 3.0,
+          "temp_f": 32,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog then Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 3.0,
+          "temp_f": 32,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog then Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Partly Sunny"
         }
       },
       "181,-360": {
@@ -695,22 +695,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 2.0,
+          "temp_f": 32,
+          "wind_mph_low": 0.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog then Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 34,
-          "wind_mph_low": 2.0,
+          "temp_f": 32,
+          "wind_mph_low": 0.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
-          "short_forecast": "Patchy Fog then Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Partly Sunny"
         }
       },
       "181,-361": {
@@ -722,7 +722,7 @@
           "is_daytime": true,
           "temp_f": 33,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -733,7 +733,7 @@
           "is_daytime": true,
           "temp_f": 33,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -747,7 +747,7 @@
           "is_daytime": true,
           "temp_f": 34,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -758,7 +758,7 @@
           "is_daytime": true,
           "temp_f": 34,
           "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
+          "wind_mph_high": 7.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -772,7 +772,7 @@
           "is_daytime": true,
           "temp_f": 34,
           "wind_mph_low": 5.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         },
@@ -783,7 +783,7 @@
           "is_daytime": true,
           "temp_f": 34,
           "wind_mph_low": 5.0,
-          "wind_mph_high": 9.0,
+          "wind_mph_high": 8.0,
           "precip_chance": 0,
           "short_forecast": "Partly Sunny"
         }
@@ -795,22 +795,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 1.0,
+          "temp_f": 32,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 1.0,
+          "temp_f": 32,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 6.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
       "182,-355": {
@@ -821,10 +821,10 @@
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 32,
-          "wind_mph_low": 3.0,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
@@ -832,10 +832,10 @@
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 32,
-          "wind_mph_low": 3.0,
+          "wind_mph_low": 2.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
       "182,-356": {
@@ -848,8 +848,8 @@
           "temp_f": 31,
           "wind_mph_low": 3.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
@@ -859,8 +859,8 @@
           "temp_f": 31,
           "wind_mph_low": 3.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
       "182,-357": {
@@ -870,10 +870,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 3.0,
+          "temp_f": 31,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
@@ -881,10 +881,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 3.0,
+          "temp_f": 31,
+          "wind_mph_low": 8.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
@@ -895,10 +895,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 3.0,
+          "temp_f": 32,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
@@ -906,10 +906,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 3.0,
+          "temp_f": 32,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
@@ -923,8 +923,8 @@
           "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 1,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Areas Of Fog then Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
@@ -934,8 +934,8 @@
           "temp_f": 33,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 1,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Areas Of Fog then Partly Sunny"
         }
       },
       "183,-356": {
@@ -945,22 +945,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 2.0,
+          "temp_f": 31,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 32,
-          "wind_mph_low": 2.0,
+          "temp_f": 31,
+          "wind_mph_low": 3.0,
           "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
       "183,-357": {
@@ -970,10 +970,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 2.0,
+          "temp_f": 32,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
@@ -981,10 +981,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 2.0,
+          "temp_f": 32,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 8.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
@@ -995,10 +995,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 5.0,
+          "temp_f": 31,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
@@ -1006,10 +1006,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 5.0,
+          "temp_f": 31,
+          "wind_mph_low": 6.0,
           "wind_mph_high": 9.0,
-          "precip_chance": 0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
@@ -1020,10 +1020,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
-          "precip_chance": 0,
+          "temp_f": 31,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Partly Sunny"
         },
         "weekend": {
@@ -1031,10 +1031,10 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 3.0,
-          "wind_mph_high": 8.0,
-          "precip_chance": 0,
+          "temp_f": 31,
+          "wind_mph_low": 7.0,
+          "wind_mph_high": 10.0,
+          "precip_chance": 1,
           "short_forecast": "Patchy Fog then Partly Sunny"
         }
       },
@@ -1046,10 +1046,10 @@
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 0.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 2,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Patchy Fog then Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
@@ -1057,10 +1057,10 @@
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
           "temp_f": 34,
-          "wind_mph_low": 0.0,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 2,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Patchy Fog then Partly Sunny"
         }
       },
       "183,-364": {
@@ -1070,22 +1070,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 34,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 2,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 36,
+          "temp_f": 34,
           "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 2,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Partly Sunny"
         }
       },
       "184,-356": {
@@ -1095,22 +1095,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "temp_f": 32,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 2.0,
-          "wind_mph_high": 7.0,
-          "precip_chance": 0,
-          "short_forecast": "Partly Sunny"
+          "temp_f": 32,
+          "wind_mph_low": 6.0,
+          "wind_mph_high": 6.0,
+          "precip_chance": 1,
+          "short_forecast": "Patchy Fog then Mostly Cloudy"
         }
       },
       "184,-360": {
@@ -1120,22 +1120,22 @@
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 0.0,
+          "temp_f": 32,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 1,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
           "start_time": "2027-01-02T06:00:00-06:00",
           "end_time": "2027-01-02T18:00:00-06:00",
           "is_daytime": true,
-          "temp_f": 33,
-          "wind_mph_low": 0.0,
+          "temp_f": 32,
+          "wind_mph_low": 5.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 1,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Partly Sunny"
         }
       },
       "184,-361": {
@@ -1148,8 +1148,8 @@
           "temp_f": 33,
           "wind_mph_low": 0.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 2,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Patchy Fog then Partly Sunny"
         },
         "weekend": {
           "name": "Saturday",
@@ -1159,8 +1159,8 @@
           "temp_f": 33,
           "wind_mph_low": 0.0,
           "wind_mph_high": 10.0,
-          "precip_chance": 2,
-          "short_forecast": "Mostly Cloudy"
+          "precip_chance": 0,
+          "short_forecast": "Patchy Fog then Partly Sunny"
         }
       }
     }
@@ -1170,275 +1170,11 @@
       "name": "Wausau Wsaw Tv",
       "lng": -89.6222,
       "lat": 44.9464,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "depth_in": 0.0,
       "new_snow_in": 0.0
     },
     "stations": [
-      {
-        "name": "Jim Falls 3NW",
-        "lng": -91.33133,
-        "lat": 45.08272,
-        "date": "2027-01-01",
-        "depth_in": 4.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Ladysmith 2.8 WNW",
-        "lng": -91.1468,
-        "lat": 45.4818,
-        "date": "2027-01-01",
-        "depth_in": 5.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Clam Lake 4W",
-        "lng": -90.9808,
-        "lat": 46.1694,
-        "date": "2027-01-01",
-        "depth_in": 6.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Hayward 9.2 NNE",
-        "lng": -91.40497,
-        "lat": 46.13255,
-        "date": "2027-01-01",
-        "depth_in": 7.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Mauston 1 SE",
-        "lng": -90.0597,
-        "lat": 43.7899,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Mather 3 NW",
-        "lng": -90.3482,
-        "lat": 44.1746,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Marshfield Exp Farm",
-        "lng": -90.13332,
-        "lat": 44.64113,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Colby 5.9 WSW",
-        "lng": -90.42463,
-        "lat": 44.87209,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Marshfield 6.5 S",
-        "lng": -90.18387,
-        "lat": 44.57003,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Phillips 1.3 S",
-        "lng": -90.39543,
-        "lat": 45.67677,
-        "date": "2027-01-01",
-        "depth_in": 2.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Phillips 0.4 SSW",
-        "lng": -90.402,
-        "lat": 45.69086,
-        "date": "2026-12-31",
-        "depth_in": 2.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Medford 0.8 ENE",
-        "lng": -90.3335,
-        "lat": 45.14421,
-        "date": "2027-01-01",
-        "depth_in": 2.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Appleton",
-        "lng": -88.43772,
-        "lat": 44.27703,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Neenah 1.1 ENE",
-        "lng": -88.4513,
-        "lat": 44.1737,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Valders 3.3 WSW",
-        "lng": -87.94202,
-        "lat": 44.03991,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Appleton 3.0 ESE",
-        "lng": -88.3437,
-        "lat": 44.2452,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Neenah 0.8 SE",
-        "lng": -88.46184,
-        "lat": 44.16142,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay Wfo",
-        "lng": -88.11205,
-        "lat": 44.49824,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay A S Intl Airport",
-        "lng": -88.1371,
-        "lat": 44.47958,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Shiocton",
-        "lng": -88.58385,
-        "lat": 44.43887,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay 3.8 SSE",
-        "lng": -87.97353,
-        "lat": 44.46772,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Pulaski 3.7 W",
-        "lng": -88.31156,
-        "lat": 44.6678,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Wrightstown 0.4 ENE",
-        "lng": -88.16669,
-        "lat": 44.32735,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Green Bay 3.3 E",
-        "lng": -87.92289,
-        "lat": 44.5288,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Howard 1.7 SSW",
-        "lng": -88.09457,
-        "lat": 44.5518,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Shawano 6.8 NE",
-        "lng": -88.49942,
-        "lat": 44.8513,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Mountain 1.1 SW",
-        "lng": -88.48989,
-        "lat": 45.17239,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Florence 5.6 ESE",
-        "lng": -88.14151,
-        "lat": 45.8937,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Iron Mountain 1.1 W",
-        "lng": -88.08416,
-        "lat": 45.82719,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Aurora 0.7 E",
-        "lng": -88.08582,
-        "lat": 45.78401,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Kingsford 1.4 SE",
-        "lng": -88.07603,
-        "lat": 45.79613,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Denmark Wwtp",
-        "lng": -87.812,
-        "lat": 44.3514,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Springbrook 4.0 N",
-        "lng": -91.69809,
-        "lat": 46.00526,
-        "date": "2026-12-31",
-        "depth_in": 7.0,
-        "new_snow_in": 0.0
-      },
       {
         "name": "La Crescent Dam 7",
         "lng": -91.31,
@@ -1448,34 +1184,18 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "La Crosse Regional Airport",
-        "lng": -91.25301,
-        "lat": 43.87922,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "La Crosse Wfo",
         "lng": -91.1915,
         "lat": 43.8225,
         "date": "2027-01-01",
         "depth_in": 0.0,
-        "new_snow_in": null
+        "new_snow_in": 0.0
       },
       {
         "name": "La Crosse 4NNW",
         "lng": -91.2725,
         "lat": 43.867,
         "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Cashton 3NNW",
-        "lng": -90.7952,
-        "lat": 43.786,
-        "date": "2026-12-31",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1528,12 +1248,68 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Mercer 2.0 SE",
-        "lng": -90.03097,
-        "lat": 46.14749,
-        "date": "2026-12-31",
-        "depth_in": 3.0,
-        "new_snow_in": null
+        "name": "Jim Falls 3NW",
+        "lng": -91.33133,
+        "lat": 45.08272,
+        "date": "2027-01-01",
+        "depth_in": 4.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Ladysmith 2.8 WNW",
+        "lng": -91.1468,
+        "lat": 45.4818,
+        "date": "2027-01-01",
+        "depth_in": 5.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Clam Lake 4W",
+        "lng": -90.9808,
+        "lat": 46.1694,
+        "date": "2027-01-01",
+        "depth_in": 6.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Hayward 9.2 NNE",
+        "lng": -91.40497,
+        "lat": 46.13255,
+        "date": "2027-01-01",
+        "depth_in": 7.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Mather 3 NW",
+        "lng": -90.3482,
+        "lat": 44.1746,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Marshfield 6.5 S",
+        "lng": -90.18387,
+        "lat": 44.57003,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Phillips 1.3 S",
+        "lng": -90.39543,
+        "lat": 45.67677,
+        "date": "2027-01-01",
+        "depth_in": 2.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Medford 0.8 ENE",
+        "lng": -90.3335,
+        "lat": 45.14421,
+        "date": "2027-01-01",
+        "depth_in": 2.0,
+        "new_snow_in": 0.0
       },
       {
         "name": "Phillips 4.8 NW",
@@ -1584,18 +1360,10 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Rosholt",
-        "lng": -89.30603,
-        "lat": 44.62715,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "Wausau Asos",
         "lng": -89.62528,
         "lat": 44.9275,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1603,7 +1371,7 @@
         "name": "Wausau Wsaw Tv",
         "lng": -89.6222,
         "lat": 44.9464,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1656,14 +1424,6 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Merrill",
-        "lng": -89.66154,
-        "lat": 45.17849,
-        "date": "2026-12-31",
-        "depth_in": 1.0,
-        "new_snow_in": null
-      },
-      {
         "name": "Rhinelander",
         "lng": -89.45081,
         "lat": 45.59852,
@@ -1675,23 +1435,15 @@
         "name": "Rhinelander Oneida County Airport",
         "lng": -89.4824,
         "lat": 45.63143,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Rice Reservoir Tomahawk-2",
-        "lng": -89.7322,
-        "lat": 45.5377,
-        "date": "2026-12-31",
-        "depth_in": 2.0,
         "new_snow_in": 0.0
       },
       {
         "name": "Rhinelander Wjfw Tv-12",
         "lng": -89.41,
         "lat": 45.6222,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "depth_in": 0.0,
         "new_snow_in": 0.0
       },
@@ -1768,94 +1520,6 @@
         "new_snow_in": 0.0
       },
       {
-        "name": "Shawano 2SSW",
-        "lng": -88.61838,
-        "lat": 44.76306,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Amherst 2.6 SSE",
-        "lng": -89.26315,
-        "lat": 44.41345,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "White Lake 1 SE",
-        "lng": -88.7416,
-        "lat": 45.1452,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Argonne 1.5-NW",
-        "lng": -88.90426,
-        "lat": 45.67347,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Bryant 5.5 NE",
-        "lng": -88.94881,
-        "lat": 45.26694,
-        "date": "2027-01-01",
-        "depth_in": 2.0,
-        "new_snow_in": null
-      },
-      {
-        "name": "Stambaugh 2SSE",
-        "lng": -88.6275,
-        "lat": 46.0555,
-        "date": "2027-01-01",
-        "depth_in": 1.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Lac Vieux Desert",
-        "lng": -89.0758,
-        "lat": 46.1211,
-        "date": "2026-12-31",
-        "depth_in": 1.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Watersmeet 5.0 SE",
-        "lng": -89.13167,
-        "lat": 46.20333,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Chilton",
-        "lng": -88.14683,
-        "lat": 44.03279,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Oshkosh",
-        "lng": -88.55783,
-        "lat": 44.02055,
-        "date": "2027-01-01",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Brillion",
-        "lng": -88.0802,
-        "lat": 44.1613,
-        "date": "2026-12-31",
-        "depth_in": 0.0,
-        "new_snow_in": 0.0
-      },
-      {
         "name": "Trempealeau Dam 6",
         "lng": -91.4378,
         "lat": 43.9994,
@@ -1875,25 +1539,9 @@
         "name": "Chippewa Valley Regional Airport",
         "lng": -91.48809,
         "lat": 44.86654,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "depth_in": 5.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Chippewa Falls",
-        "lng": -91.4081,
-        "lat": 44.9277,
-        "date": "2026-12-31",
-        "depth_in": 5.0,
-        "new_snow_in": 0.0
-      },
-      {
-        "name": "Eau Claire 3SW",
-        "lng": -91.51639,
-        "lat": 44.78778,
-        "date": "2026-12-31",
-        "depth_in": 5.0,
-        "new_snow_in": 0.0
+        "new_snow_in": null
       },
       {
         "name": "Elk Mound 1.3 NE",
@@ -1955,7 +1603,7 @@
         "name": "Couderay 7 W",
         "lng": -91.4594,
         "lat": 45.8003,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "depth_in": 8.0,
         "new_snow_in": 0.0
       },
@@ -1974,16 +1622,216 @@
         "date": "2027-01-01",
         "depth_in": 6.0,
         "new_snow_in": 0.0
+      },
+      {
+        "name": "Shawano 2SSW",
+        "lng": -88.61838,
+        "lat": 44.76306,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Amherst 2.6 SSE",
+        "lng": -89.26315,
+        "lat": 44.41345,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "White Lake 1 SE",
+        "lng": -88.7416,
+        "lat": 45.1452,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Argonne 1.5-NW",
+        "lng": -88.90426,
+        "lat": 45.67347,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Bryant 5.5 NE",
+        "lng": -88.94881,
+        "lat": 45.26694,
+        "date": "2027-01-01",
+        "depth_in": 2.0,
+        "new_snow_in": null
+      },
+      {
+        "name": "Stambaugh 2SSE",
+        "lng": -88.6275,
+        "lat": 46.0555,
+        "date": "2027-01-01",
+        "depth_in": 1.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Watersmeet 5.0 SE",
+        "lng": -89.13167,
+        "lat": 46.20333,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Chilton",
+        "lng": -88.14683,
+        "lat": 44.03279,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Oshkosh",
+        "lng": -88.55783,
+        "lat": 44.02055,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Mountain 1.1 SW",
+        "lng": -88.48989,
+        "lat": 45.17239,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Florence 5.6 ESE",
+        "lng": -88.14151,
+        "lat": 45.8937,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Iron Mountain 1.1 W",
+        "lng": -88.08416,
+        "lat": 45.82719,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Aurora 0.7 E",
+        "lng": -88.08582,
+        "lat": 45.78401,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Kingsford 1.4 SE",
+        "lng": -88.07603,
+        "lat": 45.79613,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Denmark Wwtp",
+        "lng": -87.812,
+        "lat": 44.3514,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Appleton",
+        "lng": -88.43772,
+        "lat": 44.27703,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Neenah 1.1 ENE",
+        "lng": -88.4513,
+        "lat": 44.1737,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Valders 3.3 WSW",
+        "lng": -87.94202,
+        "lat": 44.03991,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Neenah 0.8 SE",
+        "lng": -88.46184,
+        "lat": 44.16142,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Green Bay Wfo",
+        "lng": -88.11205,
+        "lat": 44.49824,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Green Bay A S Intl Airport",
+        "lng": -88.1371,
+        "lat": 44.47958,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": null
+      },
+      {
+        "name": "Shiocton",
+        "lng": -88.58385,
+        "lat": 44.43887,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Pulaski 3.7 W",
+        "lng": -88.31156,
+        "lat": 44.6678,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Wrightstown 0.4 ENE",
+        "lng": -88.16669,
+        "lat": 44.32735,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
+      },
+      {
+        "name": "Howard 1.7 SSW",
+        "lng": -88.09457,
+        "lat": 44.5518,
+        "date": "2027-01-01",
+        "depth_in": 0.0,
+        "new_snow_in": 0.0
       }
     ]
   },
   "scoring_context": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
-    "forecast_temp_f": 36,
+    "forecast_temp_f": 34,
     "forecast_wind_mph": 10.0,
     "forecast_precip_chance": 0,
-    "daylight_remaining_minutes": 0,
+    "daylight_remaining_minutes": 625,
     "snow_depth_in": 0.0,
     "active_closure_ids": []
   },
@@ -1995,8 +1843,8 @@
       "start_time": "2027-01-02T06:00:00-06:00",
       "end_time": "2027-01-02T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 36,
-      "wind_mph_low": 5.0,
+      "temp_f": 34,
+      "wind_mph_low": 3.0,
       "wind_mph_high": 10.0,
       "precip_chance": 0,
       "short_forecast": "Mostly Cloudy"
@@ -2008,7 +1856,7 @@
     "scoring_context": {
       "recent_precip_in_24h": 0.0,
       "recent_precip_in_72h": 0.0,
-      "forecast_temp_f": 36,
+      "forecast_temp_f": 34,
       "forecast_wind_mph": 10.0,
       "forecast_precip_chance": 0,
       "daylight_remaining_minutes": 520,
