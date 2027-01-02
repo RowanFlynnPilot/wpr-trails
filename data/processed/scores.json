@@ -1,10 +1,10 @@
 {
-  "computed_at": "2027-01-01T23:06:09.271907+00:00",
+  "computed_at": "2027-01-02T04:24:50.514331+00:00",
   "conditions_summary": {
     "recent_precip_in_24h": 0.0,
     "recent_precip_in_72h": 0.0,
-    "forecast_temp_f": 35,
-    "forecast_wind_mph": 1.0,
+    "forecast_temp_f": 36,
+    "forecast_wind_mph": 10.0,
     "forecast_precip_chance": 0,
     "daylight_remaining_minutes": 0,
     "snow_depth_in": 0.0,
@@ -57,11 +57,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Winter",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 36,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 8.0,
@@ -126,17 +126,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 254 days ago"
+          "note": "Verified 255 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -191,17 +191,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 246 days ago"
+          "note": "Verified 247 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tomahawk",
-        "period": "New Year's Day",
-        "temp_f": 32,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -256,17 +256,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 245 days ago"
+          "note": "Verified 246 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -321,17 +321,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 254 days ago"
+          "note": "Verified 255 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -386,17 +386,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 261 days ago"
+          "note": "Verified 262 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -445,17 +445,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 246 days ago"
+          "note": "Verified 247 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -510,17 +510,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 261 days ago"
+          "note": "Verified 262 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -569,17 +569,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 261 days ago"
+          "note": "Verified 262 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -628,17 +628,17 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 261 days ago"
+          "note": "Verified 262 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -675,7 +675,7 @@
           "name": "seasonality",
           "value": 0.7,
           "weight": 0.15,
-          "note": "Thin snow cover (1 in.)"
+          "note": "No snow cover"
         },
         {
           "name": "scenery_match",
@@ -687,23 +687,23 @@
           "name": "freshness",
           "value": 0.85,
           "weight": 0.1,
-          "note": "Verified 261 days ago"
+          "note": "Verified 262 days ago"
         }
       ],
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
-        "depth_in": 1.0,
+        "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Wausau 2.4 W",
-        "date": "2027-01-01",
+        "station": "Wausau Asos",
+        "date": "2026-12-31",
         "readiness": []
       }
     },
@@ -752,11 +752,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -817,11 +817,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -882,11 +882,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 33,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -947,11 +947,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1012,11 +1012,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1077,11 +1077,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Summit Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1142,11 +1142,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Nelsonville",
-        "period": "New Year's Day",
-        "temp_f": 36,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1207,11 +1207,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1272,11 +1272,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1337,11 +1337,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1402,11 +1402,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1467,11 +1467,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1532,11 +1532,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Nelsonville",
-        "period": "New Year's Day",
-        "temp_f": 36,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1597,11 +1597,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 33,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1662,11 +1662,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1727,11 +1727,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1792,11 +1792,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1857,11 +1857,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -1922,11 +1922,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -1987,11 +1987,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2052,11 +2052,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 33,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2117,11 +2117,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2182,11 +2182,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -2247,11 +2247,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2312,11 +2312,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 33,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2377,11 +2377,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2436,11 +2436,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -2495,11 +2495,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2554,11 +2554,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 1.0,
@@ -2613,11 +2613,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lake Tomahawk",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 5.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2672,9 +2672,9 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 32,
+        "wind_mph": 7.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
       },
@@ -2731,11 +2731,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2790,11 +2790,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2849,11 +2849,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2908,11 +2908,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -2967,11 +2967,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 3.0,
@@ -3032,11 +3032,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -3091,11 +3091,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 1.0,
@@ -3150,11 +3150,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 1.0,
@@ -3209,11 +3209,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 3.0,
@@ -3274,11 +3274,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3339,11 +3339,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tomahawk",
-        "period": "New Year's Day",
-        "temp_f": 32,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -3398,11 +3398,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3457,11 +3457,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -3516,11 +3516,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3575,9 +3575,9 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 32,
+        "wind_mph": 7.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
       },
@@ -3634,11 +3634,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3693,11 +3693,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -3758,11 +3758,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3823,11 +3823,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3888,11 +3888,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -3947,11 +3947,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -4006,11 +4006,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Crandon",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 31,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4065,11 +4065,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4124,11 +4124,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4183,11 +4183,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Tomahawk",
-        "period": "New Year's Day",
-        "temp_f": 32,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4242,11 +4242,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4301,11 +4301,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Port Edwards",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 38,
-        "wind_mph": 2.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4360,16 +4360,16 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
-        "station": "Wausau Wsaw Tv",
+        "station": "Wausau Asos",
         "date": "2026-12-31",
         "readiness": []
       }
@@ -4419,11 +4419,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Fenwood",
-        "period": "New Year's Day",
-        "temp_f": 34,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 35,
+        "wind_mph": 12.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -4478,11 +4478,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4537,11 +4537,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4596,11 +4596,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4655,11 +4655,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4714,11 +4714,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4773,11 +4773,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -4838,11 +4838,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4897,11 +4897,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -4956,11 +4956,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5015,11 +5015,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5074,11 +5074,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5133,11 +5133,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5192,11 +5192,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5251,11 +5251,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5310,11 +5310,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5369,11 +5369,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5428,11 +5428,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5487,11 +5487,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Gilman",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5546,11 +5546,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -5605,9 +5605,9 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 32,
+        "wind_mph": 7.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
       },
@@ -5664,11 +5664,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 1.0,
@@ -5723,11 +5723,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "New Year's Day",
-        "temp_f": 34,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5782,11 +5782,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "New Year's Day",
-        "temp_f": 34,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5841,11 +5841,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 1.0,
@@ -5900,11 +5900,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Mosinee",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -5959,9 +5959,9 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 32,
+        "wind_mph": 7.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
       },
@@ -6018,11 +6018,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6077,11 +6077,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6136,11 +6136,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6195,11 +6195,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -6254,11 +6254,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 1.0,
@@ -6313,11 +6313,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -6372,11 +6372,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -6431,11 +6431,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Mountain",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -6490,11 +6490,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -6549,11 +6549,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6608,11 +6608,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Crandon",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 32,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6667,11 +6667,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6726,11 +6726,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -6785,11 +6785,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6844,11 +6844,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 3.0,
@@ -6909,11 +6909,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -6968,11 +6968,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -7027,11 +7027,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 5.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Patchy Fog then Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7086,11 +7086,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7145,11 +7145,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 1.0,
@@ -7204,11 +7204,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -7263,11 +7263,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7328,11 +7328,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -7387,9 +7387,9 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 32,
+        "wind_mph": 7.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Cloudy"
       },
@@ -7446,11 +7446,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -7511,11 +7511,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7576,11 +7576,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -7635,11 +7635,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -7694,11 +7694,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -7753,11 +7753,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7818,11 +7818,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7877,11 +7877,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Arpin",
-        "period": "New Year's Day",
-        "temp_f": 36,
-        "wind_mph": 5.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 13.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -7936,11 +7936,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -7995,11 +7995,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8054,11 +8054,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8113,11 +8113,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -8172,11 +8172,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8231,11 +8231,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8290,11 +8290,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8349,11 +8349,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8408,11 +8408,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -8467,11 +8467,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8526,11 +8526,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8585,11 +8585,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8644,11 +8644,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8703,11 +8703,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8768,11 +8768,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -8827,11 +8827,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "New Year's Day",
-        "temp_f": 34,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -8886,11 +8886,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Ogema",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 1,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -8945,11 +8945,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9010,11 +9010,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -9069,11 +9069,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -9128,11 +9128,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -9187,11 +9187,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 1,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 3.0,
@@ -9246,11 +9246,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9305,11 +9305,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9364,11 +9364,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9429,11 +9429,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Port Edwards",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 38,
-        "wind_mph": 2.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9488,11 +9488,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9547,11 +9547,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9606,11 +9606,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -9665,11 +9665,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Park Falls",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 0.0,
-        "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 10.0,
+        "precip_chance": 2,
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -9730,11 +9730,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9789,11 +9789,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9854,11 +9854,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -9919,11 +9919,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -9978,11 +9978,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatfield",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10037,11 +10037,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -10102,11 +10102,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Fenwood",
-        "period": "New Year's Day",
-        "temp_f": 34,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 35,
+        "wind_mph": 12.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10161,11 +10161,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -10220,11 +10220,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10279,11 +10279,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Arpin",
-        "period": "New Year's Day",
-        "temp_f": 36,
-        "wind_mph": 5.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 13.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10344,11 +10344,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10403,11 +10403,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Whittlesey",
-        "period": "New Year's Day",
-        "temp_f": 30,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -10462,11 +10462,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "New Year's Day",
-        "temp_f": 34,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10521,11 +10521,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10580,11 +10580,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10639,11 +10639,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10698,11 +10698,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -10757,9 +10757,9 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Neillsville",
-        "period": "New Year's Day",
-        "temp_f": 33,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 12.0,
         "precip_chance": 0,
         "short_forecast": "Mostly Sunny"
       },
@@ -10816,11 +10816,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elcho",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -10875,11 +10875,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rhinelander",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10940,11 +10940,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Hatley",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 35,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -10999,11 +10999,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lac du Flambeau",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 5.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Patchy Fog then Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11058,11 +11058,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Arpin",
-        "period": "New Year's Day",
-        "temp_f": 36,
-        "wind_mph": 5.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 13.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11123,11 +11123,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Three Lakes",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 3.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11182,11 +11182,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -11241,11 +11241,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11306,11 +11306,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Lake Tomahawk",
-        "period": "New Year's Day",
-        "temp_f": 31,
-        "wind_mph": 5.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Cloudy"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11381,11 +11381,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11451,17 +11451,17 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wabeno",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
         "new_snow_in": 0.0,
         "station": "Mountain 1.1 SW",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "readiness": [
           {
             "activity": "snowshoe",
@@ -11526,11 +11526,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Manawa",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11601,11 +11601,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "White Lake",
-        "period": "New Year's Day",
-        "temp_f": 34,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 6.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -11676,11 +11676,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 2.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -11735,11 +11735,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -11794,11 +11794,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Post Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -11853,11 +11853,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 33,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11912,11 +11912,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 33,
-        "wind_mph": 1.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -11971,11 +11971,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12030,11 +12030,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12089,11 +12089,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -12148,11 +12148,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12207,11 +12207,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Summit Lake",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 32,
-        "wind_mph": 0.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Partly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -12266,11 +12266,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Antigo",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 1.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 2.0,
@@ -12325,11 +12325,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stanley",
-        "period": "New Year's Day",
-        "temp_f": 34,
-        "wind_mph": 5.0,
-        "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "period": "Saturday",
+        "temp_f": 35,
+        "wind_mph": 10.0,
+        "precip_chance": 1,
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 4.0,
@@ -12384,11 +12384,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12443,11 +12443,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Rib Lake",
-        "period": "New Year's Day",
-        "temp_f": 29,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 33,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 2.0,
@@ -12502,11 +12502,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12561,11 +12561,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Aniwa",
-        "period": "New Year's Day",
-        "temp_f": 35,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 34,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12620,11 +12620,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -12679,11 +12679,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Chain O' Lakes",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12738,11 +12738,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Elderon",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 1.0,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12797,11 +12797,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wisconsin Rapids",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12856,11 +12856,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Wisconsin Rapids",
-        "period": "New Year's Day",
-        "temp_f": 37,
-        "wind_mph": 2.0,
+        "period": "Saturday",
+        "temp_f": 38,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12915,11 +12915,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Arpin",
-        "period": "New Year's Day",
-        "temp_f": 36,
-        "wind_mph": 5.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 13.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -12974,11 +12974,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Marshfield",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 5.0,
+        "wind_mph": 12.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13033,11 +13033,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13092,11 +13092,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13151,11 +13151,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Stevens Point",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 1.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13210,11 +13210,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Merrill",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 33,
-        "wind_mph": 3.0,
+        "wind_mph": 8.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Patchy Fog then Mostly Cloudy"
       },
       "snow": {
         "depth_in": 1.0,
@@ -13269,11 +13269,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Nelsonville",
-        "period": "New Year's Day",
-        "temp_f": 36,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13328,11 +13328,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Marshfield",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 36,
-        "wind_mph": 5.0,
+        "wind_mph": 12.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13387,9 +13387,9 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Pittsville",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 38,
-        "wind_mph": 3.0,
+        "wind_mph": 10.0,
         "precip_chance": 0,
         "short_forecast": "Partly Sunny"
       },
@@ -13446,11 +13446,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Leopolis",
-        "period": "New Year's Day",
+        "period": "Saturday",
         "temp_f": 37,
-        "wind_mph": 2.0,
+        "wind_mph": 7.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Mostly Cloudy"
       },
       "snow": {
         "depth_in": 0.0,
@@ -13521,11 +13521,11 @@
       "hard_filters_failed": [],
       "forecast": {
         "place": "Nelsonville",
-        "period": "New Year's Day",
-        "temp_f": 36,
-        "wind_mph": 0.0,
+        "period": "Saturday",
+        "temp_f": 37,
+        "wind_mph": 9.0,
         "precip_chance": 0,
-        "short_forecast": "Mostly Sunny"
+        "short_forecast": "Partly Sunny"
       },
       "snow": {
         "depth_in": 0.0,
